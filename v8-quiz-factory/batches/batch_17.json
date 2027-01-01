@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0321",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Hoạt động hai tiếng quen thuộc trong trường lớp nào nói lái lại hóa thành lời xúi bại trận?",
+    "options": [
+      "Thi đấu",
+      "Thi đua",
+      "Trả bài",
+      "Chào cờ"
+    ],
+    "answer": 1,
+    "explain": "Đảo vần thi đua thành thua đi, phong trào nghe oai mà nói lái xong chỉ muốn đầu hàng."
+  },
+  {
+    "id": "v8_mh_0322",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Bố anh Tuấn có em trai ruột tên Dũng, hỏi bố ruột của con ruột ông Dũng là gì của Tuấn?",
+    "options": [
+      "Bố ruột của Tuấn",
+      "Bác ruột của Tuấn",
+      "Chú ruột của Tuấn",
+      "Anh họ của Tuấn"
+    ],
+    "answer": 2,
+    "explain": "Bố ruột của con ruột ông Dũng chính là ông Dũng, tức chú ruột Tuấn, tự rối não rồi đúng không?"
+  },
+  {
+    "id": "v8_mh_0323",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Chốt đơn lớn thì khen mình tài, trượt chỉ tiêu liền đổ lỗi tại thị trường là thiên kiến gì?",
+    "options": [
+      "Thiên kiến xác nhận",
+      "Thiên kiến neo đậu",
+      "Thiên kiến kẻ sống sót",
+      "Thiên kiến tự phục vụ"
+    ],
+    "answer": 3,
+    "explain": "Thiên kiến tự phục vụ giúp cái tôi luôn đúng, thắng do năng lực còn thua chắc chắn tại phong thủy."
+  },
+  {
+    "id": "v8_mh_0324",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Quán hủ tiếu gõ cứ mua 2 tặng 1, muốn lấy đủ 6 tô thì trả tiền mấy tô?",
+    "options": [
+      "Trả đúng 4 tô",
+      "Trả đúng 3 tô",
+      "Trả đúng 5 tô",
+      "Trả đủ cả 6 tô"
+    ],
+    "answer": 0,
+    "explain": "Cứ 3 tô chỉ trả tiền 2 tô nên lấy 6 tô trả 4 tô, ai chia đôi là tính hớ."
+  },
+  {
+    "id": "v8_mh_0325",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Tiệm A tỷ lệ khen cao hơn B cả sáng lẫn tối, gộp chung ngày B có vượt được không?",
+    "options": [
+      "Vô lý, A chắc chắn thắng",
+      "Chỉ có thể hòa nhau thôi",
+      "Được, nếu lệch lượng khách",
+      "Không thể, trừ khi đếm sai"
+    ],
+    "answer": 2,
+    "explain": "Nghịch lý Simpson chứng minh lệch lượng khách làm tỷ lệ gộp đảo ngược, toán học cũng thích bẻ lái lắm."
+  },
+  {
+    "id": "v8_mh_0326",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Chạy nhanh trên đường nhựa, bóp phanh khóa cứng bánh cho trượt lết sẽ làm xe dừng lại thế nào?",
+    "options": [
+      "Dừng nhanh hơn bánh lăn",
+      "Trượt xa hơn bánh còn lăn",
+      "Dừng đúng bằng bánh còn lăn",
+      "Dừng tức thì tại chỗ ngay"
+    ],
+    "answer": 1,
+    "explain": "Ma sát nghỉ mạnh hơn ma sát trượt nên khóa bánh dễ trôi xa hơn, phanh kiểu phim hành động dễ toang."
+  },
+  {
+    "id": "v8_mh_0327",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên loài cây nào mang thanh ngang, chỉ cần đổi sang dấu ngã là biến thành thức uống màu trắng?",
+    "options": [
+      "Cây sung",
+      "Cây mai",
+      "Cây sen",
+      "Cây sưa"
+    ],
+    "answer": 3,
+    "explain": "Chữ sưa thêm dấu ngã lập tức thành sữa, biến gỗ quý bạc tỷ thành món uống mỗi sáng quá hời."
+  },
+  {
+    "id": "v8_mh_0328",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tai nghe bluetooth giá 1 triệu, shop tăng 20% rồi giảm 20% trên giá mới thì còn bao nhiêu tiền?",
+    "options": [
+      "Đúng 1 triệu đồng",
+      "Còn 960 nghìn đồng",
+      "Còn 980 nghìn đồng",
+      "Lên 1 triệu 040 nghìn"
+    ],
+    "answer": 1,
+    "explain": "Tăng lên 1,2 triệu rồi giảm 20% là trừ 240 nghìn nên còn 960 nghìn, tưởng hòa vốn là sai bét."
+  },
+  {
+    "id": "v8_mh_0329",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Động từ chỉ sự di chuyển nào hễ bỏ dấu sắc đi liền hóa thành nhân vật cõi trời?",
+    "options": [
+      "Động từ tiến",
+      "Động từ tránh",
+      "Động từ phóng",
+      "Động từ trốn"
+    ],
+    "answer": 0,
+    "explain": "Chữ tiến bỏ dấu sắc thành tiên, bước tới một chút thôi mà thăng hạng lên hẳn cõi trời quá ảo."
+  },
+  {
+    "id": "v8_mh_0330",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Muốn diễn đạt ý nói tóm lại hay suy cho cùng, cụm từ nào viết đúng chính tả chuẩn từ điển?",
+    "options": [
+      "Tự trung",
+      "Tụ trung",
+      "Tựu trung",
+      "Tụ chung"
+    ],
+    "answer": 2,
+    "explain": "Chuẩn từ điển là tựu trung, nghĩa là gom vào cốt lõi, viết tụ hay chung là mất điểm văn liền."
+  },
+  {
+    "id": "v8_mh_0331",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Lốp xe đạp đang 0 vạch, bơm mỗi nhịp lên 2 rồi xì 1, mấy nhịp lần đầu chạm 5?",
+    "options": [
+      "Đúng 5 nhịp bơm",
+      "Đúng 3 nhịp bơm",
+      "Phải 6 nhịp bơm",
+      "Chỉ 4 nhịp bơm"
+    ],
+    "answer": 3,
+    "explain": "Sau 3 nhịp lốp giữ 3 vạch, nhịp thứ 4 bơm lên 2 là chạm 5 luôn, rút vòi kịp khỏi xì."
+  },
+  {
+    "id": "v8_mh_0332",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Góp quà sếp 600k chia đều 3 bạn, Lan ứng 400k, Minh ứng 200k, Hùng chuyển Minh bao nhiêu?",
+    "options": [
+      "Chuyển đúng 100 nghìn",
+      "Chuyển đúng 200 nghìn",
+      "Chuyển khoảng 67 nghìn",
+      "Không chuyển đồng nào"
+    ],
+    "answer": 3,
+    "explain": "Mỗi người góp 200k nên Minh đã đóng đủ phần mình, Hùng chỉ chuyển 200k cho Lan, Minh đòi nữa là gian."
+  },
+  {
+    "id": "v8_mh_0333",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Nỗi ám ảnh hai tiếng nào của dân văn phòng hễ nói lái lại hóa thành lời than bị áp lực?",
+    "options": [
+      "Tăng ca",
+      "Chạy số",
+      "Họp nhóm",
+      "Họp gấp"
+    ],
+    "answer": 0,
+    "explain": "Nói lái tăng ca lập tức thành ta căng, tiếng Việt thâm thúy báo trước nỗi khổ dân văn phòng luôn rồi."
+  },
+  {
+    "id": "v8_mh_0334",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Tin chắc người yêu sắp chán nên ghen tuông kiểm soát khiến họ chia tay thật gọi là hiện tượng gì?",
+    "options": [
+      "Lời tiên tri tự ứng nghiệm",
+      "Hiệu ứng hào quang tình cảm",
+      "Thiên kiến xác nhận cảm xúc",
+      "Hiệu ứng cánh bướm tình yêu"
+    ],
+    "answer": 0,
+    "explain": "Lời tiên tri tự ứng nghiệm làm bạn vô thức biến nỗi lo thành thật, tự viết kịch bản rồi kêu khổ."
+  },
+  {
+    "id": "v8_mh_0335",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Ba hộp Dâu, Dừa, Hỗn hợp đều dán sai nhãn, bốc 1 viên ở hộp nào là suy ra cả ba?",
+    "options": [
+      "Hộp dán nhãn vị Dâu",
+      "Hộp dán nhãn Hỗn hợp",
+      "Hộp dán nhãn vị Dừa",
+      "Hộp nào cũng đoán được"
+    ],
+    "answer": 1,
+    "explain": "Nhãn Hỗn hợp bị dán sai nên hộp đó chỉ một vị, bốc một viên là lộ sạch ba hộp quá đỉnh."
+  },
+  {
+    "id": "v8_mh_0336",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Thành ngữ nào khen lối sống biết điều, ý tứ quan sát hoàn cảnh và nghĩ cho người xung quanh?",
+    "options": [
+      "Gió chiều nào che chiều ấy",
+      "Đứng núi này trông núi nọ",
+      "Ăn trông nồi, ngồi trông hướng",
+      "Trống đánh xuôi, kèn thổi ngược"
+    ],
+    "answer": 2,
+    "explain": "Ăn trông nồi, ngồi trông hướng dạy sự ý tứ biết điều, ăn hết nồi mà ngồi chắn lối dễ mất bạn."
+  },
+  {
+    "id": "v8_mh_0337",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Loài thú lớn nhất đại dương thở bằng phổi làm sao để ngủ giữa biển mà không bị chết đuối?",
+    "options": [
+      "Ngủ luân phiên nửa não",
+      "Nín thở suốt tám tiếng",
+      "Trồi lên bờ nằm ngủ tạm",
+      "Thở qua mang khi đã ngủ"
+    ],
+    "answer": 0,
+    "explain": "Cá voi dùng giấc ngủ đơn bán cầu, nghỉ từng nửa não để canh ngoi thở, dân chạy deadline ghen tị lắm."
+  },
+  {
+    "id": "v8_mh_0338",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thấy sàn bán hàng ghi chỉ còn 1 suất cuối liền vội bấm mua ngay là đang dính hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng đám đông",
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng chim mồi",
+      "Hiệu ứng mỏ neo"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng khan hiếm thổi phồng giá trị món đồ sắp hết, chốt xong quay lại vẫn thấy ghi còn một suất."
+  },
+  {
+    "id": "v8_mh_0339",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Một bên đường chợ đêm dài 20 mét, cứ 5 mét treo 1 đèn tính cả hai đầu là mấy đèn?",
+    "options": [
+      "Đúng 4 chiếc đèn",
+      "Đúng 6 chiếc đèn",
+      "Đúng 5 chiếc đèn",
+      "Tổng 10 chiếc đèn"
+    ],
+    "answer": 2,
+    "explain": "Bốn khoảng 5 mét tính cả hai đầu phải cộng 1 thành 5 chiếc đèn, chia vội ra 4 là sập bẫy."
+  },
+  {
+    "id": "v8_mh_0340",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Xếp chồng 3 viên xúc xắc chuẩn trên bàn, mặt trên cùng là 4, tổng chấm bị che khuất là mấy?",
+    "options": [
+      "Không đủ dữ kiện tính",
+      "Tổng đúng 14 chấm",
+      "Tổng đúng 21 chấm",
+      "Tổng đúng 17 chấm"
+    ],
+    "answer": 3,
+    "explain": "Mặt đối luôn tổng 7 nên 5 mặt che bằng 7 cộng 7 cộng 3 ra 17, khỏi kêu thiếu dữ kiện."
+  }
+]

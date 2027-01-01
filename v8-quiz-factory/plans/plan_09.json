@@ -1,0 +1,135 @@
+{
+  "batch_num": 9,
+  "batch_file": "batch_09.json",
+  "id_range": "v8_mh_0161..v8_mh_0180",
+  "theme_brief": {
+    "reflex": "mua giày sneaker, đóng tiền điện mùa nóng, ăn bánh tráng trộn, đi bơi hồ, thuê xe đạp đôi",
+    "wordplay": "đổi thanh ngang sang hỏi thực phẩm, bỏ phụ âm đầu từ chỉ hiện tượng, nói lái mùa màng/thời tiết",
+    "logic": "quan hệ vợ chồng - anh em ruột (rõ giới tính), đồng hồ bấm giờ/chuông reo, chia nước bằng 2 bình",
+    "paradox": "sinh học vị giác/khứu giác, vật lý tốc độ/âm thanh trong nước, địa lý sông/biển bất ngờ",
+    "psych": "hiệu ứng Pygmalion sếp kỳ vọng cao làm tốt hơn, ác cảm mất mát (loss aversion) đau vì rơi 100k hơn vui khi nhặt 100k, hiệu ứng tâm lý giá lẻ 99k",
+    "prag": "chính tả s/x từ Hán Việt, câu cà khịa/mỉa mai chốn họp lớp"
+  },
+  "slots": [
+    {
+      "id": "v8_mh_0161",
+      "level": "medium",
+      "topic": "Tâm lý & Kinh tế cà khịa",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0162",
+      "level": "medium",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0163",
+      "level": "hard",
+      "topic": "Kiến thức ngược đời",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0164",
+      "level": "hard",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0165",
+      "level": "hard",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0166",
+      "level": "medium",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0167",
+      "level": "medium",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0168",
+      "level": "medium",
+      "topic": "Kiến thức ngược đời",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0169",
+      "level": "hard",
+      "topic": "Tâm lý & Kinh tế cà khịa",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0170",
+      "level": "hard",
+      "topic": "Tâm lý & Kinh tế cà khịa",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0171",
+      "level": "hard",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0172",
+      "level": "medium",
+      "topic": "Ngữ dụng & Đời thực",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0173",
+      "level": "medium",
+      "topic": "Kiến thức ngược đời",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0174",
+      "level": "hard",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0175",
+      "level": "hard",
+      "topic": "Ngữ dụng & Đời thực",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0176",
+      "level": "hard",
+      "topic": "Suy luận xoắn não",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0177",
+      "level": "medium",
+      "topic": "Suy luận xoắn não",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0178",
+      "level": "medium",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0179",
+      "level": "medium",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0180",
+      "level": "hard",
+      "topic": "Suy luận xoắn não",
+      "answer": 3
+    }
+  ]
+}

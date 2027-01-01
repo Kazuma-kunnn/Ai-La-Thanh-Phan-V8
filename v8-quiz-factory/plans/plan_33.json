@@ -1,0 +1,135 @@
+{
+  "batch_num": 33,
+  "batch_file": "batch_33.json",
+  "id_range": "v8_mh_0641..v8_mh_0660",
+  "theme_brief": {
+    "reflex": "ăn bún thịt nướng, mua loa mini, đi gửi tiết kiệm, đặt hộp cơm trưa văn phòng, chạy bộ tiếp sức",
+    "wordplay": "đổi dấu huyền sang hỏi từ chỉ địa hình, bỏ chữ cái đầu từ chỉ món ăn, nói lái chuyện thời sự/đời sống",
+    "logic": "quan hệ bố - con trai - cháu ngoại (rõ giới tính), bài toán đếm số đường cắt bánh pizza tối đa, xếp thứ tự đi làm",
+    "paradox": "vật lý nam châm mất từ tính khi nung nóng, sinh học cây tre là cỏ khổng lồ, toán học xác suất chọn 2 quả bóng cùng màu",
+    "psych": "hiệu ứng hiệu ứng hào quang ngoại hình, hiệu ứng thiên kiến hiện diện (salience) nhớ mãi 1 bình luận chê giữa 99 lời khen, hiệu ứng hiệu ứng kéo dây (Ringelmann) làm nhóm càng đông mỗi người càng lười",
+    "prag": "chính tả s/x trong đời sống, tục ngữ về cách đối nhân xử thế"
+  },
+  "slots": [
+    {
+      "id": "v8_mh_0641",
+      "level": "medium",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0642",
+      "level": "medium",
+      "topic": "Tâm lý & Kinh tế cà khịa",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0643",
+      "level": "hard",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0644",
+      "level": "hard",
+      "topic": "Ngữ dụng & Đời thực",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0645",
+      "level": "hard",
+      "topic": "Tâm lý & Kinh tế cà khịa",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0646",
+      "level": "medium",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0647",
+      "level": "medium",
+      "topic": "Kiến thức ngược đời",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0648",
+      "level": "medium",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0649",
+      "level": "medium",
+      "topic": "Ngữ dụng & Đời thực",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0650",
+      "level": "hard",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0651",
+      "level": "medium",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0652",
+      "level": "medium",
+      "topic": "Kiến thức ngược đời",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0653",
+      "level": "medium",
+      "topic": "Suy luận xoắn não",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0654",
+      "level": "hard",
+      "topic": "Suy luận xoắn não",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0655",
+      "level": "hard",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0656",
+      "level": "hard",
+      "topic": "Tâm lý & Kinh tế cà khịa",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0657",
+      "level": "medium",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0658",
+      "level": "hard",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0659",
+      "level": "hard",
+      "topic": "Suy luận xoắn não",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0660",
+      "level": "hard",
+      "topic": "Kiến thức ngược đời",
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0561",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Gửi tin nhắn cho sếp mà lẫn hai âm đầu rất dễ mất điểm, cụm nào viết đúng chính tả?",
+    "options": [
+      "Nấp liếm sự thật",
+      "Lắn lót nét chữ",
+      "Nẽo đẽo bám đuôi",
+      "Nấn ná bên thềm"
+    ],
+    "answer": 3,
+    "explain": "Chỉ nấn ná chuẩn từ điển, còn lại là lấp liếm, nắn nót, lẽo đẽo; ngọng L-N là sếp trừ lương ngay!"
+  },
+  {
+    "id": "v8_mh_0562",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Anh Tuấn có chị gái cùng cha mẹ, vậy con trai chú ruột Tuấn gọi bố chị gái Tuấn là gì?",
+    "options": [
+      "Gọi bác ruột",
+      "Gọi chú ruột",
+      "Gọi là anh họ",
+      "Gọi cậu ruột"
+    ],
+    "answer": 0,
+    "explain": "Bố chị gái Tuấn là bố Tuấn, anh trai của chú ruột, nên con chú gọi bác ruột; xoắn phết đấy!"
+  },
+  {
+    "id": "v8_mh_0563",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cuối tháng cháy túi mà đồng nghiệp cứ tủm tỉm đố nói lái cụm vượn may thành chuyện tiền nong gì?",
+    "options": [
+      "Chuyện mượn váy",
+      "Chuyện may vận",
+      "Chuyện vay mượn",
+      "Chuyện vắng tiền"
+    ],
+    "answer": 2,
+    "explain": "Đổi vần kèm thanh của vượn may thành vay mượn chuẩn từng dấu; cuối tháng nghe câu này là thấy ví run!"
+  },
+  {
+    "id": "v8_mh_0564",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món đồ quen thuộc vốn chuyên để cắt giấy nhưng bỏ dấu sắc lại hóa thứ dán dính, là món gì?",
+    "options": [
+      "Là cái thước",
+      "Là dao rọc",
+      "Là cái kéo",
+      "Là cái chén"
+    ],
+    "answer": 2,
+    "explain": "Từ kéo bỏ dấu sắc thành keo chuyên dùng dán dính, đảo ngược công dụng luôn; đúng kiểu tự làm tự sửa!"
+  },
+  {
+    "id": "v8_mh_0565",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Áo len phóng vài nghìn vôn vẫn vô hại, vậy thứ trực tiếp gây tử vong khi điện giật là gì?",
+    "options": [
+      "Cường độ dòng điện",
+      "Hiệu điện thế nguồn",
+      "Công suất máy phát",
+      "Tần số tia lửa điện"
+    ],
+    "answer": 0,
+    "explain": "Điện áp cao mà dòng cực nhỏ vẫn vô hại, cường độ dòng điện qua tim mới nguy; đừng nhìn số vôn!"
+  },
+  {
+    "id": "v8_mh_0566",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Bình cao hơn Cường, thấp hơn An, còn Dũng cao nhất; xếp từ thấp lên cao thì ai đứng thứ ba?",
+    "options": [
+      "Chính là bạn Bình",
+      "Chính là bạn Cường",
+      "Chính là bạn An",
+      "Chính là bạn Dũng"
+    ],
+    "answer": 2,
+    "explain": "Xếp từ thấp lên cao là Cường, Bình, An, Dũng nên An đứng thứ ba; đếm ngược từ cao xuống là toang!"
+  },
+  {
+    "id": "v8_mh_0567",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Hai bạn ăn đều bằng nhau xong hai tô cháo lòng mất 10 phút, họ ăn bốn tô mất bao lâu?",
+    "options": [
+      "Vẫn đúng 10 phút",
+      "Mất đúng 40 phút",
+      "Mất đúng 15 phút",
+      "Mất đúng 20 phút"
+    ],
+    "answer": 3,
+    "explain": "Mỗi người ăn một tô mất 10 phút nên bốn tô cần 20 phút; quen kiểu đố mẹo là hớ ngay!"
+  },
+  {
+    "id": "v8_mh_0568",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Hai shop bán cùng áo nhưng bạn cứ chốt nơi hiện 10 nghìn lượt mua, đó là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng đám đông",
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng hào quang",
+      "Hiệu ứng chim mồi"
+    ],
+    "answer": 0,
+    "explain": "Đó là hiệu ứng đám đông, thấy nhiều lượt mua liền tin ngay; coi chừng gặp đúng shop bơm đơn ảo!"
+  },
+  {
+    "id": "v8_mh_0569",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Đo từ tâm hành tinh ra, ngọn núi trên mặt đất nằm gần không gian nhất thực chất là đỉnh nào?",
+    "options": [
+      "Đỉnh núi Everest",
+      "Đỉnh Chimborazo",
+      "Đỉnh Mauna Kea",
+      "Đỉnh Kilimanjaro"
+    ],
+    "answer": 1,
+    "explain": "Trái Đất phình xích đạo nên Chimborazo xa tâm hơn Everest hai cây số; đôi khi chọn đúng chỗ quan trọng hơn!"
+  },
+  {
+    "id": "v8_mh_0570",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Dây nhảy giá 60 nghìn được giảm 50%, hôm sau tăng 50% trên giá mới thì bán bao nhiêu?",
+    "options": [
+      "Vẫn giá 60 nghìn",
+      "Còn giá 45 nghìn",
+      "Còn giá 50 nghìn",
+      "Lên giá 75 nghìn"
+    ],
+    "answer": 1,
+    "explain": "Giảm 50% còn 30 nghìn, tăng 50% từ đó chỉ thêm 15 nghìn thành 45 nghìn; tưởng hòa vốn là sập bẫy!"
+  },
+  {
+    "id": "v8_mh_0571",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đứng hai chân lên cân thấy 60 ký, giờ co một chân đứng yên trên cân thì kim chỉ bao nhiêu?",
+    "options": [
+      "Giảm còn 30 ký",
+      "Tăng lên 120 ký",
+      "Giảm còn 55 ký",
+      "Vẫn đúng 60 ký"
+    ],
+    "answer": 3,
+    "explain": "Co chân chỉ tăng áp suất chứ trọng lượng vẫn 60 ký; định co chân giảm cân thì hơi bị ngây thơ!"
+  },
+  {
+    "id": "v8_mh_0572",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Ngoài họ hàng linh trưởng, loài thú chuyên ăn lá nào sở hữu dấu vân tay gần giống hệt con người?",
+    "options": [
+      "Con lười ba ngón",
+      "Con gấu túi Úc",
+      "Con gấu trúc lớn",
+      "Con chuột túi đỏ"
+    ],
+    "answer": 1,
+    "explain": "Nhờ tiến hóa hội tụ để bám cành, gấu túi Koala có vân tay giống người; cẩn thận bị nó vu oan!"
+  },
+  {
+    "id": "v8_mh_0573",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Trà chanh giã tay đổi 3 cốc rỗng lấy 1 cốc mới, mua 9 cốc thì uống tối đa bao nhiêu?",
+    "options": [
+      "Tối đa 12 cốc",
+      "Tối đa 10 cốc",
+      "Tối đa 13 cốc",
+      "Tối đa 14 cốc"
+    ],
+    "answer": 2,
+    "explain": "9 cốc đầu đổi được 3 cốc, uống xong đổi tiếp 1 cốc nữa thành 13 cốc; chốt 12 là mất lãi!"
+  },
+  {
+    "id": "v8_mh_0574",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Hành động che kín miệng nồi, đổi dấu nặng sang huyền lại thành hết chỗ chứa, là từ nào?",
+    "options": [
+      "Là từ đậy",
+      "Là từ đầy",
+      "Là từ dậy",
+      "Là từ chặn"
+    ],
+    "answer": 0,
+    "explain": "Đậy đổi dấu nặng sang huyền thành đầy là hết chỗ chứa; chọn chữ đầy là dính bẫy đọc lướt ngay!"
+  },
+  {
+    "id": "v8_mh_0575",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Chấm 6 điểm phân biệt trên cùng một đường thẳng, hỏi có thể nối thành tất cả bao nhiêu đoạn thẳng?",
+    "options": [
+      "Đúng 5 đoạn thẳng",
+      "Đúng 15 đoạn thẳng",
+      "Đúng 12 đoạn thẳng",
+      "Đúng 30 đoạn thẳng"
+    ],
+    "answer": 1,
+    "explain": "Cứ hai điểm tạo một đoạn nên 6 nhân 5 chia 2 bằng 15; ai đếm 5 đoạn là sập bẫy!"
+  },
+  {
+    "id": "v8_mh_0576",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Việc trao hàng lấy tiền, đổi dấu sắc sang dấu nặng lại biến thành người thân quen, đó là từ gì?",
+    "options": [
+      "Là từ bán",
+      "Là từ bạn",
+      "Là từ tính",
+      "Là từ mua"
+    ],
+    "answer": 0,
+    "explain": "Chữ bán đổi dấu sắc sang nặng thành bạn; mở shop mà gặp toàn bạn thân là dễ phải bán lỗ!"
+  },
+  {
+    "id": "v8_mh_0577",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Nghe con số lớn vô nghĩa trước lúc mặc cả khiến bạn chịu mua đắt hơn, đó là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng đóng khung",
+      "Hiệu ứng sở hữu"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng mỏ neo khiến não bám con số đầu dù vô nghĩa; đi chợ nhớ giữ cái đầu lạnh nhé!"
+  },
+  {
+    "id": "v8_mh_0578",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Để tả người bộc trực, nghĩ sao nói vậy chẳng giấu giếm trong lòng, người Việt dùng thành ngữ nào?",
+    "options": [
+      "Bụng làm dạ chịu",
+      "Khẩu phật tâm xà",
+      "Vòng vo tam quốc",
+      "Ruột để ngoài da"
+    ],
+    "answer": 3,
+    "explain": "Ruột để ngoài da chỉ người thật thà không giấu bụng; sống vậy rất quý nhưng nhớ cẩn thận lỡ lời!"
+  },
+  {
+    "id": "v8_mh_0579",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Tới 80% tài xế khi khảo sát đều nhận mình lái giỏi hơn mức trung bình, đó là thiên kiến gì?",
+    "options": [
+      "Thiên kiến xác nhận",
+      "Thiên kiến sống sót",
+      "Thiên kiến hiện trạng",
+      "Thiên kiến quá tự tin"
+    ],
+    "answer": 3,
+    "explain": "Đó là thiên kiến quá tự tin, hay tự chấm mình vượt chuẩn; ra đường ai cũng tưởng mình là tay đua!"
+  },
+  {
+    "id": "v8_mh_0580",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Taxi hết 100 nghìn chia đôi, Minh trả 70 nghìn, Hùng trả 30 nghìn; Hùng gửi Minh bao nhiêu là đều?",
+    "options": [
+      "Gửi thêm 40 nghìn",
+      "Gửi thêm 50 nghìn",
+      "Gửi thêm 20 nghìn",
+      "Gửi thêm 35 nghìn"
+    ],
+    "answer": 2,
+    "explain": "Mỗi người chịu 50 nghìn nên Hùng chỉ cần bù Minh 20 nghìn là huề; gửi 40 nghìn là đảo kèo ngay!"
+  }
+]

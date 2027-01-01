@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0201",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Từ đúng 1 giờ sáng nay đến 1 giờ sáng mai, kim giờ và kim phút chồng khít mấy lần?",
+    "options": [
+      "Đúng 24 lần tròn",
+      "Chính xác 22 lần",
+      "Tổng cộng 23 lần",
+      "Tròn trĩnh 21 lần"
+    ],
+    "answer": 1,
+    "explain": "Kim phút quay 24 vòng trừ kim giờ 2 vòng nên gặp nhau 22 lần, ai chọn 24 là dính bẫy ngay."
+  },
+  {
+    "id": "v8_mh_0202",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Chị Hoa có em trai ruột tên Nam, chồng chị Hoa là Bình. Vợ Nam gọi anh Bình là gì?",
+    "options": [
+      "Anh rể bên chồng",
+      "Anh chồng ruột thịt",
+      "Anh bạn cột chèo",
+      "Em rể nhà chồng"
+    ],
+    "answer": 0,
+    "explain": "Bình là chồng của chị chồng nên vợ Nam gọi bằng anh rể, nhầm sang cột chèo là mất điểm oan."
+  },
+  {
+    "id": "v8_mh_0203",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tiệm spa tăng giá làm móng 20% dịp Tết rồi giảm 20% giá mới, hỏi giá sau cùng thế nào?",
+    "options": [
+      "Giữ nguyên mức giá cũ",
+      "Đắt hơn 4% ban đầu",
+      "Rẻ hơn 4% ban đầu",
+      "Rẻ hơn 2% ban đầu"
+    ],
+    "answer": 2,
+    "explain": "100 nghìn tăng 20% thành 120 nghìn, giảm 20% còn 96 nghìn tức rẻ đi 4%, tưởng huề vốn là toang."
+  },
+  {
+    "id": "v8_mh_0204",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Thả quả tạ sắt và lông gà cùng lúc từ trần buồng hút cạn khí, vật nào chạm sàn trước?",
+    "options": [
+      "Hai vật chạm cùng lúc",
+      "Quả tạ chạm sàn trước",
+      "Lông gà lơ lửng không rơi",
+      "Quả tạ rơi nhanh gấp mười"
+    ],
+    "answer": 0,
+    "explain": "Trong chân không mất lực cản nên mọi vật rơi cùng gia tốc Galileo, tin tạ nặng hơn là dính bẫy."
+  },
+  {
+    "id": "v8_mh_0205",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Muốn đồng nghiệp đang ghét mình bỗng quý bạn hơn, tâm lý học khuyên làm chiêu ngược đời nào?",
+    "options": [
+      "Mua đồ ăn tặng họ suốt",
+      "Khen ngợi họ trước mặt sếp",
+      "Chủ động làm hộ việc họ",
+      "Nhờ họ giúp một việc nhỏ"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng Ben Franklin chứng minh nhờ giúp việc nhỏ khiến họ tự quý bạn hơn, tặng quà mãi chỉ hao ví."
+  },
+  {
+    "id": "v8_mh_0206",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Mua hộp xôi sáng 15 nghìn, bạn đưa 50 nghìn kèm 5 nghìn lẻ, cô bán trả lại bao nhiêu?",
+    "options": [
+      "Trả lại đúng 35 nghìn",
+      "Thối lại đúng 30 nghìn",
+      "Trả lại đúng 40 nghìn",
+      "Trả lại đúng 45 nghìn"
+    ],
+    "answer": 2,
+    "explain": "Tổng đưa 55 nghìn trừ 15 nghìn xôi còn 40 nghìn chẵn, sáng ngái ngủ tính nhầm là mất oan tiền."
+  },
+  {
+    "id": "v8_mh_0207",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Trang phục nữ mặc đi tiệc, đổi dấu huyền sang sắc liền thành cú ra đòn mạnh, là cặp nào?",
+    "options": [
+      "Quần đổi sang quấn",
+      "Váy đổi sang vấy",
+      "Giày đổi sang giãy",
+      "Đầm đổi sang đấm"
+    ],
+    "answer": 3,
+    "explain": "Chiếc đầm đổi dấu huyền sang sắc ra ngay cú đấm, chị em diện đẹp mà trêu nhầm là ăn đòn liền."
+  },
+  {
+    "id": "v8_mh_0208",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Hộp tối có 6 chiếc tất đen, 8 trắng, 10 xám, bốc ít nhất mấy chiếc mới chắc có đôi đen?",
+    "options": [
+      "Chắc chắn 4 chiếc tất",
+      "Ít nhất 20 chiếc tất",
+      "Tối thiểu 19 chiếc tất",
+      "Ít nhất 14 chiếc tất"
+    ],
+    "answer": 1,
+    "explain": "Xui nhất bốc hết 18 chiếc trắng xám cộng 2 chiếc đen thành 20 chiếc, chọn 4 là đọc ẩu rồi."
+  },
+  {
+    "id": "v8_mh_0209",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Khi phơi khô cây cổ thụ nặng hàng tấn, phần lớn khối lượng gỗ thực chất được tạo từ đâu?",
+    "options": [
+      "Khí CO2 trong không khí",
+      "Đất mùn và khoáng chất",
+      "Nước ngầm rễ cây hút lên",
+      "Ánh sáng nắng mặt trời"
+    ],
+    "answer": 0,
+    "explain": "Nhờ quang hợp, hơn 90% gỗ khô lấy từ CO2 khí quyển, ai tưởng cây ăn đất mà lớn là hố to."
+  },
+  {
+    "id": "v8_mh_0210",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Xe gửi bưu kiện đi 60 km/h, về đường cũ 40 km/h, tốc độ trung bình cả chuyến bao nhiêu?",
+    "options": [
+      "Đúng tròn 50 km/h",
+      "Tầm khoảng 45 km/h",
+      "Chính xác 48 km/h",
+      "Gần bằng 52 km/h"
+    ],
+    "answer": 2,
+    "explain": "Lượt về chậm tốn nhiều giờ hơn nên tốc độ trung bình là 48 km/h, cộng chia đôi 50 là sập bẫy."
+  },
+  {
+    "id": "v8_mh_0211",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Sếp cực giỏi đang thuyết trình lỡ vấp nhẹ, nghiên cứu tâm lý thấy mọi người đánh giá sếp sao?",
+    "options": [
+      "Mất điểm uy tín nặng nề",
+      "Kém tin cậy hơn hẳn trước",
+      "Gần gũi và đáng mến hơn",
+      "Không thay đổi chút cảm xúc"
+    ],
+    "answer": 2,
+    "explain": "Hiệu ứng Pratfall cho thấy người giỏi vấp nhẹ lại dễ mến hơn, còn vốn kém mà vấp thì bay màu ngay."
+  },
+  {
+    "id": "v8_mh_0212",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cày hăng 10 tháng đầu nhưng tháng 12 lỡ sai khiến sếp chấm KPI kém, sếp mắc bẫy nào?",
+    "options": [
+      "Hiệu ứng hào quang",
+      "Thiên kiến xác nhận",
+      "Hiệu ứng neo nhận thức",
+      "Thiên kiến gần nhất"
+    ],
+    "answer": 3,
+    "explain": "Thiên kiến gần nhất làm sếp chỉ nhớ lỗi tháng 12 mà quên cả năm, cuối năm bung sức lấy thưởng thôi."
+  },
+  {
+    "id": "v8_mh_0213",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Bay từ Nhật sang Mỹ qua Thái Bình Dương sáng thứ Ba, giờ nơi hạ cánh sẽ báo lúc nào?",
+    "options": [
+      "Muộn hơn hẳn hai ngày",
+      "Trễ đúng nửa ngày sau",
+      "Trùng khớp giờ cất cánh",
+      "Sớm hơn giờ cất cánh"
+    ],
+    "answer": 3,
+    "explain": "Vượt đường đổi ngày từ Tây sang Đông bị lùi lịch nên đến sớm hơn giờ đi, xuyên không hợp pháp luôn."
+  },
+  {
+    "id": "v8_mh_0214",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Giải cầu lông đơn 65 người đấu loại trực tiếp không tranh hạng ba, cần đánh mấy trận?",
+    "options": [
+      "Chính xác 64 trận",
+      "Tổng cộng 63 trận",
+      "Khoảng 65 trận đấu",
+      "Tối thiểu 66 trận"
+    ],
+    "answer": 0,
+    "explain": "Mỗi trận loại 1 người nên muốn giữ 1 nhà vô địch phải đánh 64 trận, khỏi vẽ nhánh chi cho rối."
+  },
+  {
+    "id": "v8_mh_0215",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tiếng chỉ người làm nghề tay chân, bỏ dấu nặng hóa thể loại văn chương bay bổng, là cặp nào?",
+    "options": [
+      "Họa bỏ nặng ra hoa",
+      "Thợ bỏ nặng ra thơ",
+      "Nghệ bỏ nặng ra nghe",
+      "Phụ bỏ nặng ra phu"
+    ],
+    "answer": 1,
+    "explain": "Bác thợ bỏ dấu nặng hóa thành thơ bay bổng, làm nghề mệt quá thì quay xe làm thi sĩ luôn."
+  },
+  {
+    "id": "v8_mh_0216",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Đi du lịch sóng nước gọi bằng cụm nào mà nói lái chuẩn vần liền hóa cuốn sách bí kíp?",
+    "options": [
+      "Sông nước thành sước nông",
+      "Bãi biển thành biến bãi",
+      "Thác nước thành thước nác",
+      "Biển đảo thành bảo điển"
+    ],
+    "answer": 3,
+    "explain": "Biển đảo tráo vần iên và ao giữ thanh hỏi ra bảo điển, đi chơi biển mà có bí kíp hời to."
+  },
+  {
+    "id": "v8_mh_0217",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Thứ sáng trên trời đêm, bỏ chữ đầu liền hóa bộ phận dùng nhai cơm, là cặp từ nào?",
+    "options": [
+      "Cặp trời và rời",
+      "Cặp trăng và răng",
+      "Cặp sương và ương",
+      "Cặp chớp và hớp"
+    ],
+    "answer": 1,
+    "explain": "Chữ trăng bỏ chữ t ở đầu biến thành răng để nhai cơm, ngắm trăng mà quên ăn là đói meo râu."
+  },
+  {
+    "id": "v8_mh_0218",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Quán trà đào cam sả mua 2 tặng 1, đặt đủ 9 ly cho nhóm thì trả tiền mấy ly?",
+    "options": [
+      "Chỉ trả tiền 6 ly",
+      "Phải trả tiền 8 ly",
+      "Cần trả tiền 7 ly",
+      "Phải trả tiền 5 ly"
+    ],
+    "answer": 0,
+    "explain": "Trả 2 ly nhận 3 ly nên lấy 9 ly chỉ trả 6 ly, bấm 8 ly là tự biếu tiền quán."
+  },
+  {
+    "id": "v8_mh_0219",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Trong bốn cụm từ láy hay bị gõ nhầm sau đây, duy nhất cụm nào viết đúng chuẩn chính tả?",
+    "options": [
+      "Vùng vẫy dãy dụa",
+      "Liên tục giục giã",
+      "Tiền bạc dư giả",
+      "Nhớ nhung gia giết"
+    ],
+    "answer": 1,
+    "explain": "Chỉ giục giã đúng chuẩn, ba từ kia phải là giãy giụa, dư dả và da diết, nhầm là cô Văn khóc."
+  },
+  {
+    "id": "v8_mh_0220",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Rủ đồng nghiệp đi chơi, họ đáp 'để tôi xem lại đã' rồi đổi chuyện, câu này hàm ý gì?",
+    "options": [
+      "Đang háo hức kiểm tra lịch",
+      "Đòi bạn bao trọn chi phí",
+      "Từ chối khéo giữ thể diện",
+      "Chờ chốt thêm đông người đi"
+    ],
+    "answer": 2,
+    "explain": "Nói để tôi xem lại đã rồi né chuyện là từ chối khéo giữ thể diện, ngồi đợi thật tới mùa quýt."
+  }
+]

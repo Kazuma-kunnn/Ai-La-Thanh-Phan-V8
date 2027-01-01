@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0641",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ đơn chỉ khu đất nhô cao thấp hơn núi, thay dấu huyền bằng dấu hỏi sẽ thành việc gì?",
+    "options": [
+      "Gõ mạnh cửa nhà",
+      "Đổi lấy đồ mới",
+      "Đổ đầy mặt đất",
+      "Hỏi thăm đường đi"
+    ],
+    "answer": 1,
+    "explain": "Đồi là đất nhô cao, đổi dấu huyền sang hỏi thành đổi. Suy luận non thế thì chịu rồi!"
+  },
+  {
+    "id": "v8_mh_0642",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thấy đồng nghiệp mới rất điển trai, cả phòng mặc định anh ta làm việc giỏi là hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng đám đông",
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng cánh bướm",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng hào quang khiến ta suy diễn năng lực từ ngoại hình đẹp. Nhan sắc không gánh được deadline đâu!"
+  },
+  {
+    "id": "v8_mh_0643",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đặt 3 hộp cơm 50 nghìn một hộp, giảm 20% rồi trừ 15 nghìn cả đơn, mỗi hộp còn bao nhiêu?",
+    "options": [
+      "Đúng 25 nghìn đồng",
+      "Đúng 36 nghìn đồng",
+      "Đúng 40 nghìn đồng",
+      "Đúng 35 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Tổng 150 nghìn giảm 20% còn 120 nghìn, trừ 15 nghìn chia 3 ra 35 nghìn. Chia bill sai là mất bạn!"
+  },
+  {
+    "id": "v8_mh_0644",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Khi viết báo cáo hay tin nhắn công sở hằng ngày, cụm từ nào dưới đây đúng chính tả tiếng Việt?",
+    "options": [
+      "Cọ xát thực tế",
+      "Tương lai sán lạn",
+      "Báo cáo xúc tích",
+      "Kiểm tra xát sao"
+    ],
+    "answer": 0,
+    "explain": "Chỉ cọ xát đúng chuẩn, còn lại phải là xán lạn, súc tích, sát sao. Gõ sai sếp trừ KPI đó!"
+  },
+  {
+    "id": "v8_mh_0645",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Nhận 99 lời khen nhưng đầu bạn chỉ ghim mãi 1 bình luận chê lạc lõng là thiên kiến nào?",
+    "options": [
+      "Thiên kiến kẻ sống sót",
+      "Thiên kiến xác nhận",
+      "Thiên kiến hiện diện",
+      "Thiên kiến đồng thuận"
+    ],
+    "answer": 2,
+    "explain": "Thiên kiến hiện diện hay Salience khiến não bám chặt thứ nổi bật nhất. Kệ antifan đi, ngủ ngon mới lãi!"
+  },
+  {
+    "id": "v8_mh_0646",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Vỉ bún thịt nướng xếp được 2 miếng, nướng 2 mặt hết 4 phút, nướng 3 miếng nhanh nhất mấy phút?",
+    "options": [
+      "Tốn đúng 8 phút",
+      "Tốn đúng 12 phút",
+      "Tốn đúng 10 phút",
+      "Tốn đúng 6 phút"
+    ],
+    "answer": 3,
+    "explain": "Mỗi mặt 2 phút, luân phiên 3 lượt cho 6 mặt chỉ tốn 6 phút. Chọn 8 phút ăn bún nguội nhé!"
+  },
+  {
+    "id": "v8_mh_0647",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Dù thân cao vút và cứng như gỗ, về mặt sinh học thì cây tre thực chất thuộc họ nào?",
+    "options": [
+      "Họ dầu thân gỗ",
+      "Họ cau và dừa",
+      "Họ cỏ hòa thảo",
+      "Họ thông lá kim"
+    ],
+    "answer": 2,
+    "explain": "Tre thuộc họ Hòa thảo Poaceae nên là cỏ khổng lồ hóa gỗ. Trông cứng thế mà mang hộ khẩu cỏ đấy!"
+  },
+  {
+    "id": "v8_mh_0648",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chiếc loa mini giá 200 nghìn vừa tăng 20% rồi lại giảm 20% trên giá mới, nay bán bao nhiêu?",
+    "options": [
+      "Giữ nguyên 200 nghìn",
+      "Tăng lên 208 nghìn",
+      "Còn đúng 192 nghìn",
+      "Giảm còn 180 nghìn"
+    ],
+    "answer": 2,
+    "explain": "Tăng 20% thành 240 nghìn, giảm 20% của 240 còn 192 nghìn. Tưởng huề vốn là dính bẫy phần trăm ngay!"
+  },
+  {
+    "id": "v8_mh_0649",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Khi hùn vốn làm ăn với bạn thân, câu tục ngữ nào khuyên nên thỏa thuận rõ tiền bạc từ đầu?",
+    "options": [
+      "Một điều nhịn chín điều lành",
+      "Mất lòng trước được lòng sau",
+      "Ăn trông nồi ngồi trông hướng",
+      "Lời chào cao hơn mâm cỗ"
+    ],
+    "answer": 1,
+    "explain": "Mất lòng trước được lòng sau khuyên nói rõ ràng từ đầu. Cả nể phút đầu là cạch mặt phút cuối!"
+  },
+  {
+    "id": "v8_mh_0650",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Khi mua đồ gia dụng thông minh, nói lái cụm từ hai tiếng nào sẽ ra cảnh báo rất tốn điện?",
+    "options": [
+      "Tiết kiệm",
+      "Tiện nghi",
+      "Bền vững",
+      "Hiện đại"
+    ],
+    "answer": 3,
+    "explain": "Hiện đại đổi vần iên và ai thành hại điện, giữ nguyên thanh nặng. Đồ xịn thì hóa đơn cũng xịn!"
+  },
+  {
+    "id": "v8_mh_0651",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Gửi tiết kiệm 60 triệu kỳ hạn nửa năm với lãi suất 6% một năm, đáo hạn bạn lãi bao nhiêu?",
+    "options": [
+      "Nhận 3,6 triệu đồng",
+      "Nhận 2,4 triệu đồng",
+      "Nhận 1,8 triệu đồng",
+      "Nhận 3,0 triệu đồng"
+    ],
+    "answer": 2,
+    "explain": "Lãi 6% mỗi năm của 60 triệu là 3,6 triệu, nửa năm còn 1,8 triệu. Đọc thiếu chữ năm dễ vỡ mộng!"
+  },
+  {
+    "id": "v8_mh_0652",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Khi bị nung nóng vượt ngưỡng nhiệt đặc trưng, thanh nam châm vĩnh cửu sẽ gặp hiện tượng gì?",
+    "options": [
+      "Hút sắt mạnh hơn",
+      "Đảo ngược hai cực",
+      "Mất hết từ tính",
+      "Phóng ra tia lửa"
+    ],
+    "answer": 2,
+    "explain": "Vượt nhiệt độ Curie, dao động nhiệt phá vỡ miền từ làm nam châm mất từ tính. Nóng quá là hết hút!"
+  },
+  {
+    "id": "v8_mh_0653",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Anh Minh là con trai út ruột của ông Hùng, vậy cháu ngoại ruột của ông gọi anh Minh là gì?",
+    "options": [
+      "Gọi là chú ruột",
+      "Gọi là cậu ruột",
+      "Gọi là dượng út",
+      "Gọi là bố ruột"
+    ],
+    "answer": 1,
+    "explain": "Cháu ngoại là con chị gái anh Minh, nên em trai mẹ là cậu ruột. Gọi nhầm chú là mất lì xì!"
+  },
+  {
+    "id": "v8_mh_0654",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Không xếp chồng hay xê dịch bánh, dùng 4 nhát cắt thẳng chia chiếc pizza phẳng được tối đa mấy miếng?",
+    "options": [
+      "Tối đa 8 miếng",
+      "Tối đa 10 miếng",
+      "Tối đa 12 miếng",
+      "Tối đa 11 miếng"
+    ],
+    "answer": 3,
+    "explain": "Bốn nhát cắt không đồng quy tạo tối đa 1+1+2+3+4 bằng 11 miếng. Cắt qua tâm mãi chỉ được 8 thôi!"
+  },
+  {
+    "id": "v8_mh_0655",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Nỗi ám ảnh công sở hai tiếng nào khi nói lái lại sẽ ra ngay cụm từ than thở ta căng?",
+    "options": [
+      "Tăng ca",
+      "Trừ lương",
+      "Họp gấp",
+      "Trễ hạn"
+    ],
+    "answer": 0,
+    "explain": "Tăng ca đổi vần ăng và a giữ nguyên thanh ngang ra ta căng. Sếp báo ở lại là hết muốn thở!"
+  },
+  {
+    "id": "v8_mh_0656",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Làm dự án nhóm càng đông người thì mỗi thành viên lại càng ỷ lại lười biếng là hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng Ringelmann",
+      "Hiệu ứng Hawthorne",
+      "Hiệu ứng Zeigarnik",
+      "Hiệu ứng Dunning-Kruger"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng kéo dây Ringelmann nói nhóm càng đông mỗi người càng bớt sức. Team mười người tám đứa ngồi hóng!"
+  },
+  {
+    "id": "v8_mh_0657",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ đơn chỉ món ăn làm từ lúa nếp non mùa thu, bỏ chữ cái đầu sẽ ra tình trạng gì?",
+    "options": [
+      "Bị ôi thiu ngay",
+      "Bị ốm nằm nhà",
+      "Bị ẩm mốc ngay",
+      "Bị ế khách luôn"
+    ],
+    "answer": 1,
+    "explain": "Món lúa nếp non mùa thu là cốm, bỏ chữ c thành ốm. Chọn ôi là bạn ăn nhầm đĩa xôi rồi!"
+  },
+  {
+    "id": "v8_mh_0658",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chạy tiếp sức hai chặng bằng nhau với tốc độ 10 và 15 km/giờ, tốc độ trung bình cả đội là?",
+    "options": [
+      "Đúng 12,5 km/giờ",
+      "Đúng 12 km/giờ",
+      "Đúng 11,5 km/giờ",
+      "Đúng 13 km/giờ"
+    ],
+    "answer": 1,
+    "explain": "Tốc độ trung bình bằng 2x10x15 chia 25 ra 12 km/giờ, không phải trung bình cộng. Cộng chia đôi là rớt đài!"
+  },
+  {
+    "id": "v8_mh_0659",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Bốn người đến làm khác giờ: Chi sau An trước Bình, Dũng sau Chi nhưng không chót. Ai đến thứ ba?",
+    "options": [
+      "Đồng nghiệp Dũng",
+      "Đồng nghiệp Bình",
+      "Đồng nghiệp Chi",
+      "Đồng nghiệp An"
+    ],
+    "answer": 0,
+    "explain": "Sau Chi có cả Bình và Dũng nên thứ tự là An, Chi, Dũng, Bình. Xếp nhanh quá coi chừng đi muộn!"
+  },
+  {
+    "id": "v8_mh_0660",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Hộp gồm 2 bóng đỏ, 2 bóng xanh, bốc ngẫu nhiên cùng lúc 2 quả, xác suất cùng màu bằng mấy?",
+    "options": [
+      "Bằng đúng 1/3",
+      "Bằng đúng 1/2",
+      "Bằng đúng 1/4",
+      "Bằng đúng 2/3"
+    ],
+    "answer": 0,
+    "explain": "Theo xác suất điều kiện, sau quả đầu còn 1 trong 3 quả cùng màu ra 1/3. Trực giác 50-50 sập bẫy!"
+  }
+]

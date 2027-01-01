@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0721",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tô bánh ướt lòng gà 48 nghìn giảm 25% rồi cộng 25% phụ thu theo giá mới, tổng bao nhiêu?",
+    "options": [
+      "Đúng 48 nghìn đồng",
+      "Chỉ 45 nghìn đồng",
+      "Hết 42 nghìn đồng",
+      "Lên 51 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Giảm 25% còn 36 nghìn, cộng thêm 25% thành 45 nghìn; tưởng hòa vốn 48 nghìn là quán thích bạn lắm."
+  },
+  {
+    "id": "v8_mh_0722",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Mua giá đỡ điện thoại 70 nghìn, bạn đưa 100 rồi đưa thêm 20 nghìn cho chẵn, quán thối mấy?",
+    "options": [
+      "Tổng cộng 30 nghìn",
+      "Trả lại 50 nghìn",
+      "Còn thừa 10 nghìn",
+      "Thối thêm 40 nghìn"
+    ],
+    "answer": 1,
+    "explain": "Tổng đưa 120 nghìn trừ 70 nghìn còn 50 nghìn; ai ra 10 nghìn là vừa tự boa cho chủ quán."
+  },
+  {
+    "id": "v8_mh_0723",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Trong 8 viên bi có 1 viên nặng hơn, cân đĩa tối đa 2 lần, lượt đầu chia nhóm thế nào?",
+    "options": [
+      "Cân 3-3, chừa ngoài 2",
+      "Cân 4-4, không chừa bi",
+      "Cân 2-2, chừa ngoài 4",
+      "Cân 1-1, chừa ngoài 6"
+    ],
+    "answer": 0,
+    "explain": "Chia 3-3-2 giúp lượt sau còn tối đa 3 bi; ai quen chia đôi 4-4 là hết lượt vẫn chưa ra."
+  },
+  {
+    "id": "v8_mh_0724",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thấy anh đeo kính liền đoán làm lập trình, bỏ quên nhân viên sale đông gấp mười là lỗi gì?",
+    "options": [
+      "Hiệu ứng hào quang",
+      "Thiên kiến kẻ sống sót",
+      "Thiên kiến xác suất nền",
+      "Thiên kiến xác nhận chủ quan"
+    ],
+    "answer": 2,
+    "explain": "Bỏ quên tỷ lệ gốc là thiên kiến xác suất nền; đừng cứ thấy đeo kính là nhờ cài Win dạo nhé."
+  },
+  {
+    "id": "v8_mh_0725",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Cô Lan bảo: mẹ bé kia là con gái duy nhất của mẹ ruột tôi. Cô Lan là gì của bé?",
+    "options": [
+      "Mẹ ruột của bé",
+      "Dì ruột của bé",
+      "Chị gái của bé",
+      "Bà ngoại của bé"
+    ],
+    "answer": 0,
+    "explain": "Con gái duy nhất của mẹ ruột Lan là chính Lan, nên cô là mẹ bé; nói vòng vo hại não quá."
+  },
+  {
+    "id": "v8_mh_0726",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Trong buổi kiểm tra, giấy tờ nào có tên hai tiếng nói lái chuẩn vần và thanh thành đi thề?",
+    "options": [
+      "Tờ bài thi",
+      "Tờ đáp án",
+      "Thẻ dự thi",
+      "Tờ đề thi"
+    ],
+    "answer": 3,
+    "explain": "Đề thi đổi vần và thanh thành đi thề cực chuẩn; hèn gì nhận tờ này ai cũng thề kỳ sau học."
+  },
+  {
+    "id": "v8_mh_0727",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Câu chỉ công sức uổng phí mượn hình ảnh loài cua nhỏ bãi biển, cách viết nào chuẩn từ điển?",
+    "options": [
+      "Giã tràng xe cát",
+      "Rã tràng xe cát",
+      "Dã tràng xe cát",
+      "Giã tràng se cát"
+    ],
+    "answer": 2,
+    "explain": "Dã tràng là loài cua nhỏ, xe cát là vê viên; viết giã tràng nghe như đem cua đi nấu canh."
+  },
+  {
+    "id": "v8_mh_0728",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Xứ lạnh hay rắc muối lên đường đóng băng mùa đông, vì sao lớp băng lại tan nhanh hơn?",
+    "options": [
+      "Hạ nhiệt độ đóng băng",
+      "Tỏa nhiệt làm nóng băng",
+      "Hút sạch nước trong băng",
+      "Phản ứng tạo axit nhẹ"
+    ],
+    "answer": 0,
+    "explain": "Muối gây hạ điểm đóng băng nên băng tan ở độ âm; tưởng muối tự sinh nhiệt là nhầm với vôi sống."
+  },
+  {
+    "id": "v8_mh_0729",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Loài vật nào tên một tiếng, đổi dấu sắc sang dấu huyền liền thành vật dài để phơi quần áo?",
+    "options": [
+      "Con cáo",
+      "Con báo",
+      "Chim sáo",
+      "Chim khướu"
+    ],
+    "answer": 2,
+    "explain": "Sáo đổi dấu sắc sang huyền thành cây sào phơi đồ; còn cáo thành cào chỉ hợp đi cào phím thôi."
+  },
+  {
+    "id": "v8_mh_0730",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lướt mạng thấy ai cũng khoe giàu rồi tự ti dù cuộc sống vẫn ổn, bạn đang dính hiệu ứng nào?",
+    "options": [
+      "Sợ bị bỏ lỡ cơ hội",
+      "Tâm lý bầy đàn mạng",
+      "Đối chiếu xã hội",
+      "Ám ảnh hoàn hảo giả"
+    ],
+    "answer": 2,
+    "explain": "Đối chiếu xã hội khiến ta so hậu trường đời mình với ảnh sống ảo người khác; tắt mạng cho khỏe."
+  },
+  {
+    "id": "v8_mh_0731",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Dắt xe đạp đi sửa 3 km/h, đạp về 6 km/h cùng đường, tốc độ di chuyển trung bình là mấy?",
+    "options": [
+      "Là 4,5 km/giờ",
+      "Là 5 km/giờ",
+      "Là 3,5 km/giờ",
+      "Là 4 km/giờ"
+    ],
+    "answer": 3,
+    "explain": "Đường 6 km thì đi 2 giờ, về 1 giờ, 12 chia 3 bằng 4 km/h; cộng đôi chia hai là toang."
+  },
+  {
+    "id": "v8_mh_0732",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Năm tòa nhà khác chiều cao: C, A, B, E giảm dần và D cao nhì; tòa nào cao thứ ba?",
+    "options": [
+      "Tòa nhà B",
+      "Tòa nhà A",
+      "Tòa nhà D",
+      "Tòa nhà C"
+    ],
+    "answer": 1,
+    "explain": "D chen vị trí hai nên thứ tự là C-D-A-B-E; tòa A đứng ba, ai chọn B là bỏ quên D."
+  },
+  {
+    "id": "v8_mh_0733",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ tốc độ rùa bò nào bỏ dấu nặng liền biến thành động tác mồi lửa đốt nến?",
+    "options": [
+      "Chữ chậm",
+      "Chữ muộn",
+      "Chữ nặng",
+      "Chữ nguội"
+    ],
+    "answer": 0,
+    "explain": "Chậm bỏ dấu nặng thành châm lửa đốt nến; ai hay đi làm trễ chắc phản xạ ngay chữ muộn rồi."
+  },
+  {
+    "id": "v8_mh_0734",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Bạn khoe kiểu tóc mới, đồng nghiệp nhìn lâu rồi khen hơi lạ nhưng cũng cá tính, ý thật là gì?",
+    "options": [
+      "Chê khéo vì thấy hơi xấu",
+      "Khen thật lòng rất sành điệu",
+      "Muốn đi cắt giống hệt bạn",
+      "Đang giận nên mới nói dỗi"
+    ],
+    "answer": 0,
+    "explain": "Khen cá tính kèm chữ hơi lạ là chiêu chê khéo cho đỡ mất lòng; tốt nhất nên đội mũ ra đường."
+  },
+  {
+    "id": "v8_mh_0735",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Cà phê trứng 40 nghìn, cứ mua 3 tặng 1; nhóm 8 người lấy đủ 8 ly phải trả bao nhiêu?",
+    "options": [
+      "Tổng 280 nghìn đồng",
+      "Đúng 320 nghìn đồng",
+      "Hết 200 nghìn đồng",
+      "Trả 240 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Trả 3 được 4 nên 8 ly chỉ tính 6 ly bằng 240 nghìn; ra 280 nghìn là quán khoái lắm."
+  },
+  {
+    "id": "v8_mh_0736",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Đô thị đông dân nhất nằm vắt qua châu Âu lẫn châu Á nhưng không giữ vai trò nào?",
+    "options": [
+      "Trung tâm kinh tế lớn",
+      "Cửa ngõ cảng biển lớn",
+      "Thủ đô của quốc gia",
+      "Trung tâm văn hóa lịch sử"
+    ],
+    "answer": 2,
+    "explain": "Đó là Istanbul của Thổ Nhĩ Kỳ, rất nổi tiếng nhưng thủ đô thật là Ankara; bị lừa đẹp luôn nhé."
+  },
+  {
+    "id": "v8_mh_0737",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lướt video ngắn lúc hay lúc chán mà vẫn vuốt thâu đêm không dứt, app đã dùng chiêu tâm lý nào?",
+    "options": [
+      "Hiệu ứng tiếp xúc lặp lại",
+      "Phần thưởng biến thiên",
+      "Áp lực đồng trang lứa",
+      "Hiệu ứng khan hiếm ảo"
+    ],
+    "answer": 1,
+    "explain": "Phần thưởng biến thiên kích não nghiện cảm giác hên xui như máy kéo xèng; bảo sao hai giờ sáng vẫn lướt."
+  },
+  {
+    "id": "v8_mh_0738",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đi khu vui chơi chung, An trả vé 240 nghìn, Bình trả nước 60 nghìn; chia đều, Bình đưa An mấy?",
+    "options": [
+      "Đưa 180 nghìn đồng",
+      "Đưa 90 nghìn đồng",
+      "Đưa 120 nghìn đồng",
+      "Đưa 150 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Tổng 300 nghìn chia đôi là 150, Bình trả 60 rồi chỉ đưa thêm 90 nghìn; đưa 180 là thành đại gia."
+  },
+  {
+    "id": "v8_mh_0739",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cụm từ hai tiếng quen thuộc thời đi học nào khi nói lái chuẩn vần liền hóa thành nhường trà?",
+    "options": [
+      "Sân trường",
+      "Cổng trường",
+      "Hội trường",
+      "Nhà trường"
+    ],
+    "answer": 3,
+    "explain": "Nhà trường đổi vần thành nhường trà chuẩn từng dấu huyền; ai chọn sân trường là quên mất vần a."
+  },
+  {
+    "id": "v8_mh_0740",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Trong các loài thú khổng lồ trên cạn dưới đây, loài nào hoàn toàn không có khả năng bật nhảy?",
+    "options": [
+      "Hươu cao cổ",
+      "Gấu Bắc Cực",
+      "Bò rừng lớn",
+      "Voi châu Á"
+    ],
+    "answer": 3,
+    "explain": "Voi quá nặng và xương chân như cột trụ nên chịu thua vụ nhảy; chứ hươu cao cổ vẫn nhảy rào ngon."
+  }
+]

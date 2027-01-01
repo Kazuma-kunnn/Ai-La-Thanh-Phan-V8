@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0481",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Ông Ba có hai con ruột gồm một trai một gái, mỗi người sinh hai bé, ông có mấy cháu nội?",
+    "options": [
+      "Bốn người cháu nội",
+      "Ba người cháu nội",
+      "Một người cháu nội",
+      "Hai người cháu nội"
+    ],
+    "answer": 3,
+    "explain": "Con của con gái là cháu ngoại, chỉ hai bé nhà con trai là cháu nội, tính ẩu mất tiền lì xì!"
+  },
+  {
+    "id": "v8_mh_0482",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ba khách cùng ăn ba tô bún mắm đều hết 10 phút, sáu khách cùng ăn sáu tô hết mấy phút?",
+    "options": [
+      "Tròn hai mươi phút",
+      "Tròn ba mươi phút",
+      "Vẫn đúng mười phút",
+      "Giảm còn năm phút"
+    ],
+    "answer": 2,
+    "explain": "Mỗi người tự ăn phần mình cùng lúc vẫn tốn 10 phút, gấp đôi số khách đâu có cộng dồn thời gian!"
+  },
+  {
+    "id": "v8_mh_0483",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Một phi hành gia 60 kg đáp xuống Mặt Trăng, hỏi khối lượng cơ thể người đó lúc này bao nhiêu?",
+    "options": [
+      "Giảm mạnh còn 10 kg",
+      "Giảm hẳn xuống 0 kg",
+      "Vẫn giữ mức 60 kg",
+      "Tăng nhẹ lên 70 kg"
+    ],
+    "answer": 2,
+    "explain": "Chỉ trọng lượng giảm sáu lần vì lực hút yếu, còn khối lượng vẫn 60 kg, lên đó chẳng gầy đâu!"
+  },
+  {
+    "id": "v8_mh_0484",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Xưa đi học sợ kiểm tra miệng phát khóc, giờ nhớ lại chỉ thấy toàn niềm vui là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng hào quang",
+      "Hồi tưởng hồng hào",
+      "Thiên kiến xác nhận",
+      "Ảo giác kiểm soát"
+    ],
+    "answer": 1,
+    "explain": "Rosy retrospection làm não tự xóa bớt nỗi đau cũ, nên đứa từng sợ kiểm tra lại đòi về cấp ba!"
+  },
+  {
+    "id": "v8_mh_0485",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Đun một nồi nước tinh khiết mở nắp ngay trên đỉnh Everest, nước sẽ sôi ở nhiệt độ nào?",
+    "options": [
+      "Chỉ khoảng 70 độ C",
+      "Giữ nguyên 100 độ C",
+      "Vượt ngưỡng 120 độ C",
+      "Chạm ngưỡng 150 độ C"
+    ],
+    "answer": 0,
+    "explain": "Áp suất khí quyển trên Everest cực thấp khiến nước sôi quanh 70 độ C, luộc trứng dễ bị sống nhăn!"
+  },
+  {
+    "id": "v8_mh_0486",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Quạt tích điện giá 500 nghìn, đầu hè tăng 20%, cuối hè giảm 20% giá mới, giá cuối bao nhiêu?",
+    "options": [
+      "Còn đúng 480 nghìn",
+      "Vẫn nguyên 500 nghìn",
+      "Tăng lên 520 nghìn",
+      "Giảm còn 460 nghìn"
+    ],
+    "answer": 0,
+    "explain": "Tăng 20% lên 600 nghìn, giảm 20% của 600 là bớt 120 nghìn còn 480 nghìn, ngỡ hòa vốn là toang!"
+  },
+  {
+    "id": "v8_mh_0487",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ tính chất đồ dùng lâu năm, đổi dấu ngã sang sắc thành chim thức đêm là cặp nào?",
+    "options": [
+      "Sẵn đổi sang sắn",
+      "Vỡ đổi sang vớ",
+      "Cũ đổi sang cú",
+      "Kỹ đổi sang ký"
+    ],
+    "answer": 2,
+    "explain": "Chữ cũ chỉ đồ lâu năm, đổi dấu ngã sang sắc thành cú là chim thức đêm, chuẩn hội cú đêm!"
+  },
+  {
+    "id": "v8_mh_0488",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Soạn tin nhắn gửi sếp mà sợ sai chính tả âm đầu, bạn chọn cụm nào mới viết đúng chuẩn?",
+    "options": [
+      "Nghi nghờ chuyện cũ",
+      "Nghe nghóng tin mới",
+      "Kiên kường bám trụ",
+      "Ngô nghê dễ thương"
+    ],
+    "answer": 3,
+    "explain": "Chỉ trước e, ê, i mới dùng k và ngh, nên ngô nghê đúng chuẩn, gửi nhầm là sếp trừ lương!"
+  },
+  {
+    "id": "v8_mh_0489",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Khi bị thương hay già yếu, sinh vật biển nào tự đảo ngược cơ thể về giai đoạn sơ khai?",
+    "options": [
+      "Một loài rùa biển",
+      "Một loài sứa biển",
+      "Một loài tôm hùm",
+      "Một loài sao biển"
+    ],
+    "answer": 1,
+    "explain": "Sứa bất tử Turritopsis dohrnii chuyển biệt hóa tế bào quay về dạng thủy tức, ước gì ví tiền cũng reset được!"
+  },
+  {
+    "id": "v8_mh_0490",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Giải cờ tướng loại trực tiếp có 20 kỳ thủ, cần đúng mấy trận để tìm duy nhất nhà vô địch?",
+    "options": [
+      "Cần đúng 10 trận",
+      "Cần đúng 20 trận",
+      "Cần đúng 15 trận",
+      "Cần đúng 19 trận"
+    ],
+    "answer": 3,
+    "explain": "Mỗi trận loại một người, từ 20 chọn 1 nhà vô địch phải loại 19 người là 19 trận, đỡ lập bảng!"
+  },
+  {
+    "id": "v8_mh_0491",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Chữ chỉ nơi buôn bán, bỏ dấu nặng thành thao tác trẻ sợ nhất khi khám bệnh là cặp nào?",
+    "options": [
+      "Chợ bỏ thành chơ",
+      "Trại bỏ thành trai",
+      "Viện bỏ thành viên",
+      "Tiệm bỏ thành tiêm"
+    ],
+    "answer": 3,
+    "explain": "Tiệm là cửa hàng buôn bán, bỏ dấu nặng thành tiêm là chích thuốc, nghe thôi đã thấy nhói cánh tay!"
+  },
+  {
+    "id": "v8_mh_0492",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Mới quen nhau hai ngày đã sợ sau này chia tài sản ly hôn, thành ngữ nào tả đúng nhất?",
+    "options": [
+      "Đứng ngồi không yên",
+      "Lo bò trắng răng",
+      "Đẽo cày giữa đường",
+      "Rút dây động rừng"
+    ],
+    "answer": 1,
+    "explain": "Lo bò trắng răng chỉ người lo xa chuyện viển vông không đâu, mới quen mà nghĩ tới ly hôn thì chịu!"
+  },
+  {
+    "id": "v8_mh_0493",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tiệm bánh flan ưu đãi mua hai tặng một không giới hạn, muốn lấy đúng 9 hũ phải trả mấy hũ?",
+    "options": [
+      "Trả tiền đúng 6 hũ",
+      "Trả tiền đúng 8 hũ",
+      "Trả tiền đúng 7 hũ",
+      "Trả tiền đúng 5 hũ"
+    ],
+    "answer": 0,
+    "explain": "Cứ trả tiền 2 hũ sẽ nhận 3 hũ, lấy 9 hũ chỉ trả 6 hũ, săn sale phải tỉnh nhé!"
+  },
+  {
+    "id": "v8_mh_0494",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Nếu viết liên tiếp các số tự nhiên từ 1 đến 100, bạn phải viết chữ số 9 mấy lần?",
+    "options": [
+      "Chỉ đúng mười lần",
+      "Đúng mười chín lần",
+      "Đúng hai mươi lần",
+      "Đúng mười một lần"
+    ],
+    "answer": 2,
+    "explain": "Hàng đơn vị có 10 chữ số 9, hàng chục từ 90 đến 99 thêm 10 nữa là 20, quên 99 rồi!"
+  },
+  {
+    "id": "v8_mh_0495",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món ăn Việt nào khi nói lái chuẩn lại ra con giáp xác kèm quả hay vắt vào phở?",
+    "options": [
+      "Món canh măng",
+      "Món canh chua",
+      "Món bánh tráng",
+      "Món cháo sườn"
+    ],
+    "answer": 1,
+    "explain": "Canh chua đổi vần thành cua chanh, khớp chuẩn con cua và quả chanh vắt phở, nghe xong tự dưng đói bụng!"
+  },
+  {
+    "id": "v8_mh_0496",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thấy người mặc áo blouse trắng quảng cáo thuốc liền tin mua ngay chẳng kiểm chứng là hiệu ứng gì?",
+    "options": [
+      "Thiên kiến quyền uy",
+      "Thiên kiến hiện trạng",
+      "Hiệu ứng chim mồi",
+      "Hiệu ứng khan hiếm"
+    ],
+    "answer": 0,
+    "explain": "Thiên kiến quyền uy khiến ta tin mù quáng vẻ ngoài chuyên gia, coi chừng chỉ là diễn viên thuê áo!"
+  },
+  {
+    "id": "v8_mh_0497",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cứ thấy shop có nghìn đánh giá năm sao là chốt đơn ngay, đây là nguyên lý tâm lý nào?",
+    "options": [
+      "Bằng chứng xã hội",
+      "Thiên kiến lạc quan",
+      "Hiệu ứng đóng khung",
+      "Nghịch lý lựa chọn"
+    ],
+    "answer": 0,
+    "explain": "Nguyên lý Bằng chứng xã hội khiến ta tin số đông, dễ dính bẫy review năm sao ảo rồi ôm hàng dỏm!"
+  },
+  {
+    "id": "v8_mh_0498",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tốn 20 nghìn phí làm thẻ xe buýt, nạp thêm 50 nghìn, đi hết 30 nghìn số dư còn mấy nghìn?",
+    "options": [
+      "Còn đúng 40 nghìn",
+      "Còn đúng 30 nghìn",
+      "Còn đúng 20 nghìn",
+      "Còn đúng 10 nghìn"
+    ],
+    "answer": 2,
+    "explain": "20 nghìn là phí làm thẻ không tính số dư, nạp 50 trừ 30 còn đúng 20 nghìn, cộng nhầm rồi nhé!"
+  },
+  {
+    "id": "v8_mh_0499",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ trời oi bức mùa hè, bỏ chữ cái cuối lại thành vật đội đầu che nắng là cặp nào?",
+    "options": [
+      "Nắng bỏ thành nắn",
+      "Đóng bỏ thành đón",
+      "Bóng bỏ thành bón",
+      "Nóng bỏ thành nón"
+    ],
+    "answer": 3,
+    "explain": "Chữ nóng chỉ trời oi bức, bỏ chữ g cuối thành nón là đồ đội đầu, mùa hè nhớ mang nón nhé!"
+  },
+  {
+    "id": "v8_mh_0500",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Hàng 12 ghế rạp phim, An thứ 8 từ trái, Bình thứ 9 từ phải, giữa hai bạn có mấy ghế?",
+    "options": [
+      "Có đúng 5 ghế",
+      "Có đúng 3 ghế",
+      "Có đúng 4 ghế",
+      "Có đúng 2 ghế"
+    ],
+    "answer": 1,
+    "explain": "An ở ghế số 8, Bình tính từ phải ở ghế 4, ở giữa còn 3 ghế, xa thế khỏi ké bắp!"
+  }
+]

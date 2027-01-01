@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0221",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Mẹt bún đậu kèm trà tắc tổng 60 nghìn, mẹt đắt hơn trà 40 nghìn, hỏi riêng mẹt giá mấy?",
+    "options": [
+      "50 nghìn đồng",
+      "10 nghìn đồng",
+      "40 nghìn đồng",
+      "30 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Trà 10 nghìn còn mẹt 50 nghìn mới đúng chênh 40 nghìn, vội đáp 10 nghìn là dính bẫy ngược rồi."
+  },
+  {
+    "id": "v8_mh_0222",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Lúc nhận bưu phẩm hay làm một việc, nói lái cụm càng hiểm là ra ngay thao tác nào?",
+    "options": [
+      "Kiệm hàng",
+      "Khui hàng",
+      "Thanh toán",
+      "Kiểm hàng"
+    ],
+    "answer": 3,
+    "explain": "Đổi vần và thanh của càng hiểm thành kiểm hàng, nhận hàng mà quên bước này dễ khui ra cục gạch."
+  },
+  {
+    "id": "v8_mh_0223",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Ra quầy mua đồ quên tiền mặt, nói lái cụm trẻ thả sẽ ra cách thanh toán nào?",
+    "options": [
+      "Quẹt thẻ",
+      "Trả góp",
+      "Trả sau",
+      "Trả thẻ"
+    ],
+    "answer": 3,
+    "explain": "Trẻ thả đổi vần giữ dấu hỏi ra trả thẻ, quẹt sướng tay nhưng cuối tháng nhìn sao kê thì muốn xỉu."
+  },
+  {
+    "id": "v8_mh_0224",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lúc đầu nghe bài nhạc thấy thường, quán bật cả tuần bỗng thấy cuốn, đó là hiệu ứng gì?",
+    "options": [
+      "Tiếp xúc đơn thuần",
+      "Chạy theo đám đông",
+      "Thiên kiến xác nhận",
+      "Tương phản cảm xúc"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng tiếp xúc đơn thuần khiến não dễ mến thứ quen mặt, thảo nào nhắn tin mỗi sáng dễ đổ gục."
+  },
+  {
+    "id": "v8_mh_0225",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bàn phím cơ 2 triệu tăng 25% rồi giảm 20% khi xả kho, giá mới so giá cũ ra sao?",
+    "options": [
+      "Đắt hơn 100 nghìn",
+      "Rẻ hơn 100 nghìn",
+      "Đắt hơn 200 nghìn",
+      "Bằng đúng giá cũ"
+    ],
+    "answer": 3,
+    "explain": "2 triệu tăng 25% thành 2,5 triệu, giảm 20% mất đúng 500 nghìn về giá gốc, săn sale kiểu này lỗ công."
+  },
+  {
+    "id": "v8_mh_0226",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Xe đổ nhớt lần đầu tại mốc 0, cứ 2.000 cây thay một lần, xong mốc 10.000 là mấy lần?",
+    "options": [
+      "Tổng 5 lần đổ",
+      "Tổng 4 lần đổ",
+      "Tổng 7 lần đổ",
+      "Tổng 6 lần đổ"
+    ],
+    "answer": 3,
+    "explain": "Đếm đủ mốc 0, 2, 4, 6, 8 và 10 nghìn cây là 6 lần, chia vội quên mốc đầu là toang."
+  },
+  {
+    "id": "v8_mh_0227",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Đi làm trễ gặp sếp trong thang máy, diễn tả nỗi lo hồi hộp thì viết từ láy nào chuẩn?",
+    "options": [
+      "Lơm lớp",
+      "Nơm lớp",
+      "Nơm nớp",
+      "Lơm nớp"
+    ],
+    "answer": 2,
+    "explain": "Từ điển chuẩn chỉ ghi nơm nớp đều âm n, viết lơm lớp coi chừng sếp trừ lương vì sai chính tả."
+  },
+  {
+    "id": "v8_mh_0228",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Leo tháp chùa đều bậc đều sức, tầng 1 lên 3 mất 4 phút, tầng 1 lên 6 mất mấy phút?",
+    "options": [
+      "Đúng 10 phút",
+      "Đúng 8 phút",
+      "Đúng 6 phút",
+      "Đúng 12 phút"
+    ],
+    "answer": 0,
+    "explain": "Tầng 1 lên 3 có 2 nhịp, lên 6 có 5 nhịp nên hết 10 phút, nhân đôi là toang ngay."
+  },
+  {
+    "id": "v8_mh_0229",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Ở sát nguồn nhiệt chưa hẳn nóng nhất, hỏi hành tinh nào có bề mặt nóng nhất Hệ Mặt Trời?",
+    "options": [
+      "Sao Thủy",
+      "Sao Kim",
+      "Sao Hỏa",
+      "Sao Mộc"
+    ],
+    "answer": 1,
+    "explain": "Sao Kim giữ nhiệt khủng nhờ hiệu ứng nhà kính cực dày, sao Thủy sát Mặt Trời vẫn đành ngửi khói."
+  },
+  {
+    "id": "v8_mh_0230",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Gấp đôi sợi dây thẳng 2 lần rồi cắt 1 nhát ngang giữa đứt hết, đếm được mấy đoạn?",
+    "options": [
+      "Đúng 8 đoạn",
+      "Đúng 4 đoạn",
+      "Đúng 5 đoạn",
+      "Đúng 6 đoạn"
+    ],
+    "answer": 2,
+    "explain": "Gấp 2 lần tạo 4 lớp, cắt giữa tạo 4 vết đứt nên ra 5 đoạn rời, đoán 8 là hớ nặng."
+  },
+  {
+    "id": "v8_mh_0231",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Loại quả giàu vitamin C hay ép nước uống, thêm dấu hỏi liền hóa thành chứng bệnh quen thuộc?",
+    "options": [
+      "Quả bưởi",
+      "Quả cam",
+      "Quả chanh",
+      "Quả quýt"
+    ],
+    "answer": 1,
+    "explain": "Cam thêm dấu hỏi ra ngay chữ cảm, đã bị cảm còn lười uống nước cam là nằm bẹp cả tuần."
+  },
+  {
+    "id": "v8_mh_0232",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Bốn túi hàng khác cân, Đỏ nặng hơn Xanh, Xanh hơn Vàng, Tím kém đúng 1 túi, túi nào nhẹ nhì?",
+    "options": [
+      "Túi màu xanh",
+      "Túi màu tím",
+      "Túi màu vàng",
+      "Túi màu đỏ"
+    ],
+    "answer": 0,
+    "explain": "Thứ tự nặng tới nhẹ là Đỏ, Tím, Xanh, Vàng nên Xanh nhẹ nhì, vội chốt Tím là não bị lú."
+  },
+  {
+    "id": "v8_mh_0233",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đặt bánh sinh nhật hình trụ, muốn chia thành 8 phần bằng nhau cần ít nhất mấy nhát dao thẳng?",
+    "options": [
+      "Đúng 4 nhát dao",
+      "Đúng 3 nhát dao",
+      "Đúng 7 nhát dao",
+      "Đúng 6 nhát dao"
+    ],
+    "answer": 1,
+    "explain": "Cắt 2 nhát chữ thập rồi xẻ ngang thân bánh là đủ 8 phần, chọn 4 nhát là quên chiều cao bánh."
+  },
+  {
+    "id": "v8_mh_0234",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "4 bạn mất 1, 2, 6, 9 phút qua cầu đêm 1 đèn, tối đa 2 người, nhanh nhất mấy phút?",
+    "options": [
+      "Ít nhất 19 phút",
+      "Ít nhất 18 phút",
+      "Ít nhất 17 phút",
+      "Ít nhất 16 phút"
+    ],
+    "answer": 3,
+    "explain": "1-2 qua, 1 về, 6-9 đi chung, 2 về đón 1 hết 16 phút, bắt người nhanh gánh team lại chậm."
+  },
+  {
+    "id": "v8_mh_0235",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Múc cốc nước biển thấy trong veo, còn ngoài khơi sâu lại xanh thẳm, nguyên nhân chính là gì?",
+    "options": [
+      "Nước hấp thụ tia đỏ",
+      "Mặt biển soi bóng trời",
+      "Muối biển tán sắc sáng",
+      "Rong tảo phủ đáy biển"
+    ],
+    "answer": 0,
+    "explain": "Nước hấp thụ mạnh bước sóng đỏ cam giữ lại màu xanh lam, đổ do soi bóng trời là bị lừa."
+  },
+  {
+    "id": "v8_mh_0236",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Điều ngược đời nào xảy ra khi lập cây gia phả cho con đực của loài ong mật?",
+    "options": [
+      "Không có mẹ nhưng có bà",
+      "Không có bố nhưng có ông",
+      "Không có ông nhưng có bố",
+      "Không có bà nhưng có mẹ"
+    ],
+    "answer": 1,
+    "explain": "Nhờ sinh sản đơn tính, ong đực không có bố nhưng vẫn có ông ngoại từ ong chúa, gia phả hơi lú."
+  },
+  {
+    "id": "v8_mh_0237",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Xếp hàng 2 tiếng lấy đồ miễn phí 30 nghìn rồi khen hời, họ đã quên khái niệm kinh tế nào?",
+    "options": [
+      "Chi phí cố định",
+      "Chi phí cận biên",
+      "Chi phí cơ hội",
+      "Chi phí khấu hao"
+    ],
+    "answer": 2,
+    "explain": "Hai tiếng đánh đổi chính là chi phí cơ hội, tưởng săn đồ miễn phí hóa ra trả giá bằng thời gian."
+  },
+  {
+    "id": "v8_mh_0238",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Hành động bọc kín hộp quà cho đẹp, đổi dấu sắc sang dấu hỏi liền hóa thành món ăn gì?",
+    "options": [
+      "Món nộm",
+      "Món gỏi",
+      "Món chả",
+      "Món phở"
+    ],
+    "answer": 1,
+    "explain": "Động từ gói đổi dấu sắc sang hỏi thành món gỏi, gói quà tặng người yêu xong nhớ mời ăn gỏi cuốn."
+  },
+  {
+    "id": "v8_mh_0239",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "CV viết ưu điểm trước khuyết điểm được chấm cao hơn khi đảo ngược thứ tự, đó là hiệu ứng gì?",
+    "options": [
+      "Ấn tượng cuối cùng",
+      "Hào quang cá nhân",
+      "Ấn tượng đầu tiên",
+      "Ánh đèn sân khấu"
+    ],
+    "answer": 2,
+    "explain": "Hiệu ứng Primacy khiến não ưu ái thông tin mở màn, phỏng vấn chớ dại khoe tật xấu ngay phút đầu."
+  },
+  {
+    "id": "v8_mh_0240",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Không ôn chữ nào, khoanh bừa vẫn điểm cao chót vót, thành ngữ nào mỉa đúng kiểu ăn may này?",
+    "options": [
+      "Ôm cây đợi thỏ",
+      "Há miệng chờ sung",
+      "Mèo mù vớ cá rán",
+      "Chết đuối vớ cọc"
+    ],
+    "answer": 2,
+    "explain": "Mèo mù vớ cá rán chỉ kẻ thiếu năng lực nhưng bất ngờ vớ hời, khoanh lụi trúng tủ chớ vội gáy."
+  }
+]

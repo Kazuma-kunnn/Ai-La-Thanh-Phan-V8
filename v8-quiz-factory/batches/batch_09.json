@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0161",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Khách thấy món đồ rẻ hơn hẳn khi giá bớt đúng một nghìn xuống 299k do mắc hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng đám đông mua sắm",
+      "Hiệu ứng khan hiếm giả tạo",
+      "Hiệu ứng chữ số bên trái",
+      "Hiệu ứng hào quang sản phẩm"
+    ],
+    "answer": 2,
+    "explain": "Não đọc số 2 ở đầu nên tưởng rẻ cả trăm nghìn, đúng kiểu shop lừa nhẹ mà ví vẫn tự mở."
+  },
+  {
+    "id": "v8_mh_0162",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Hùng mua sneaker 800k bán 900k, rồi mua lại 1 triệu bán 1,1 triệu thì chung cuộc lời bao nhiêu?",
+    "options": [
+      "Lời đúng 100 nghìn đồng",
+      "Lời đúng 200 nghìn đồng",
+      "Lời đúng 300 nghìn đồng",
+      "Hòa vốn không lời đồng nào"
+    ],
+    "answer": 1,
+    "explain": "Tổng chi 1,8 triệu thu 2 triệu nên lời 200 nghìn, mấy pha tính nhẩm huề vốn nghe là biết dễ lỗ."
+  },
+  {
+    "id": "v8_mh_0163",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Ta tưởng lưỡi đang nếm vị đậm đà nhưng chất trong quả ớt thực ra kích hoạt cảm giác nào?",
+    "options": [
+      "Đau rát vì bỏng nhiệt",
+      "Ngứa râm ran trên lưỡi",
+      "Co thắt tuyến vị giác",
+      "Tê cứng vùng vòm miệng"
+    ],
+    "answer": 0,
+    "explain": "Capsaicin kích hoạt thụ thể đau nhiệt TRPV1 báo bỏng rát, hóa ra hội mê ớt toàn thích tự hành xác."
+  },
+  {
+    "id": "v8_mh_0164",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tiền điện mùa nóng tăng 25% rồi tháng sau giảm 20% trên mức mới thì so ban đầu ra sao?",
+    "options": [
+      "Vẫn cao hơn ban đầu 5%",
+      "Thấp hơn mức ban đầu 5%",
+      "Bằng đúng mức ban đầu",
+      "Vẫn cao hơn ban đầu 10%"
+    ],
+    "answer": 2,
+    "explain": "Từ 100 tăng 25% thành 125 rồi giảm 20% lại về đúng 100, ai trừ nhẩm 25 trừ 20 là toang ngay."
+  },
+  {
+    "id": "v8_mh_0165",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Chuyện giữa ngày rủ bạn thân sang ăn cơm gọi gọn là 'trưa mời', nói lái ra thời tiết nào?",
+    "options": [
+      "Trời nắng",
+      "Trời mây",
+      "Trời mưa",
+      "Trời giông"
+    ],
+    "answer": 2,
+    "explain": "Đổi vần và thanh điệu của 'trưa mời' ta được 'trời mưa', hẹn ăn trưa mà dính quả này là hủy kèo."
+  },
+  {
+    "id": "v8_mh_0166",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Loại quả giàu vitamin C giúp ngừa ốm vặt nhưng thêm dấu hỏi lại biến thành bệnh sổ mũi là gì?",
+    "options": [
+      "Quả chanh",
+      "Quả cam",
+      "Quả nho",
+      "Quả dâu"
+    ],
+    "answer": 1,
+    "explain": "'Cam' đổi thanh ngang sang thanh hỏi thành 'cảm', đúng kiểu bổ sung vitamin C xong vẫn nằm bẹp vì dính dấu."
+  },
+  {
+    "id": "v8_mh_0167",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ba người ăn đồng tốc 3 bịch bánh tráng trộn hết 10 phút, 6 người ăn 6 bịch hết bao lâu?",
+    "options": [
+      "Vẫn đúng 10 phút",
+      "Tăng lên 20 phút",
+      "Mất khoảng 15 phút",
+      "Giảm xuống 5 phút"
+    ],
+    "answer": 0,
+    "explain": "Mỗi người ăn 1 bịch mất 10 phút nên 6 người cùng ăn vẫn 10 phút, đừng vội nhân đôi mà quê."
+  },
+  {
+    "id": "v8_mh_0168",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Xuống nước ta bơi chậm rì vì lực cản lớn, vậy âm thanh truyền trong nước so không khí ra sao?",
+    "options": [
+      "Chậm hơn khoảng bốn lần",
+      "Bị cản nên chậm gấp đôi",
+      "Nhanh bằng đúng ngoài trời",
+      "Nhanh gấp hơn bốn lần"
+    ],
+    "answer": 3,
+    "explain": "Sóng cơ học trong nước đạt gần 1500 m/s, gấp hơn bốn lần không khí, lặn xuống vẫn nghe sếp gọi đều."
+  },
+  {
+    "id": "v8_mh_0169",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Nhân viên mới bỗng làm tốt vượt bậc chỉ vì được sếp đặt kỳ vọng cao nhờ hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng Golem",
+      "Hiệu ứng Pygmalion",
+      "Hiệu ứng Hawthorne",
+      "Hiệu ứng Dunning-Kruger"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng Pygmalion cho thấy kỳ vọng tích cực tạo động lực vượt trội, sếp nào hay chê lại dính Golem thôi."
+  },
+  {
+    "id": "v8_mh_0170",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cùng tờ 100k nhưng nỗi tiếc lúc đánh rơi lại gấp đôi niềm vui khi nhặt được là tâm lý gì?",
+    "options": [
+      "Ác cảm mất mát",
+      "Bẫy chi phí chìm",
+      "Tâm lý bầy đàn",
+      "Hiệu ứng mỏ neo"
+    ],
+    "answer": 0,
+    "explain": "Ác cảm mất mát làm nỗi đau rơi tiền gấp đôi niềm vui nhặt tiền, rớt 100k là cay cả ngày."
+  },
+  {
+    "id": "v8_mh_0171",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ hiện tượng thời tiết vốn rất dữ dội nhưng bỏ phụ âm đầu lại thành con vật bò chậm?",
+    "options": [
+      "Chữ giông",
+      "Chữ bão",
+      "Chữ gió",
+      "Chữ lốc"
+    ],
+    "answer": 3,
+    "explain": "Từ 'lốc' bỏ phụ âm đầu 'l' thành 'ốc', từ siêu tốc độ chuyển sang chế độ bò từng milimet luôn."
+  },
+  {
+    "id": "v8_mh_0172",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Gửi mail xin lỗi sếp vì quên đính kèm tệp do bất cẩn, từ Hán Việt nào viết đúng chính tả?",
+    "options": [
+      "Sơ suất",
+      "Sơ xuất",
+      "Xơ suất",
+      "Xơ xuất"
+    ],
+    "answer": 0,
+    "explain": "'Sơ suất' viết cả hai chữ s nghĩa là bất cẩn, xin lỗi sếp mà sai chính tả nữa thì hết cứu."
+  },
+  {
+    "id": "v8_mh_0173",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nằm lọt giữa đại dương, vùng biển duy nhất trên Trái Đất được xếp là biển nhưng thiếu thứ gì?",
+    "options": [
+      "Độ mặn của nước",
+      "Đường bờ đất liền",
+      "Các loài sinh vật",
+      "Thủy triều lên xuống"
+    ],
+    "answer": 1,
+    "explain": "Biển Sargasso chỉ bao bọc bởi bốn hải lưu nên không có bờ đất liền, đi tắm ở đây khỏi lên bờ."
+  },
+  {
+    "id": "v8_mh_0174",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đi bơi hồ, An bơi lượt đi 1,5 m/s còn lượt về 0,5 m/s thì tốc độ trung bình bao nhiêu?",
+    "options": [
+      "Đúng 1,00 mét/giây",
+      "Đúng 0,85 mét/giây",
+      "Đúng 0,75 mét/giây",
+      "Đúng 1,25 mét/giây"
+    ],
+    "answer": 2,
+    "explain": "Lượt về mất thời gian gấp ba nên trung bình còn 0,75 m/s, ai cộng chia đôi là chìm nghỉm ngay."
+  },
+  {
+    "id": "v8_mh_0175",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Họp lớp nghe bạn nói 'cậu khiêm tốn thật, cả bàn thuộc luôn biển số xe rồi' hàm ý gì?",
+    "options": [
+      "Khen bạn rất khiêm nhường",
+      "Khen cả bàn nhớ rất dai",
+      "Hỏi thăm chuyện mua xe mới",
+      "Mỉa mai bạn khoe khoang"
+    ],
+    "answer": 3,
+    "explain": "Đây là lối nói ngược cà khịa chuyện khoe xe quá đà, họp lớp nghe câu này chắc chỉ muốn độn thổ."
+  },
+  {
+    "id": "v8_mh_0176",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Chuông đồng hồ điểm đều, từ tiếng 1 tới tiếng 4 mất 12 giây, vậy tới tiếng 8 mất mấy giây?",
+    "options": [
+      "Mất đúng 28 giây",
+      "Mất đúng 24 giây",
+      "Mất đúng 32 giây",
+      "Mất đúng 26 giây"
+    ],
+    "answer": 0,
+    "explain": "4 tiếng có 3 khoảng tức mỗi khoảng 4 giây, 8 tiếng gồm 7 khoảng là 28 giây, nhân đôi là toang."
+  },
+  {
+    "id": "v8_mh_0177",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Ông Ba có đúng hai con trai ruột là anh Phong và em Tài, vợ anh lớn là gì của Phong?",
+    "options": [
+      "Chị dâu anh Phong",
+      "Vợ của anh Phong",
+      "Em dâu anh Phong",
+      "Chị vợ anh Phong"
+    ],
+    "answer": 1,
+    "explain": "Phong chính là anh lớn nên vợ anh lớn là vợ anh Phong, ai hô chị dâu là ngủ ngoài sofa."
+  },
+  {
+    "id": "v8_mh_0178",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món quà từ trên trời rơi xuống nghe tên rất lạnh là 'mưa đá', đem nói lái chuẩn thành gì?",
+    "options": [
+      "Đưa má",
+      "Mẹ đưa",
+      "Đá mài",
+      "Má đưa"
+    ],
+    "answer": 3,
+    "explain": "'Mưa đá' đổi vần và thanh điệu thành 'má đưa', trời đổ mưa này đau đầu chứ má đưa tiền lại sướng."
+  },
+  {
+    "id": "v8_mh_0179",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Hai bạn đi chung một xe đạp đôi hết vòng hồ 8 km trong 40 phút, mỗi bạn đi mấy km?",
+    "options": [
+      "Mỗi người 4 km",
+      "Mỗi người 16 km",
+      "Mỗi người 8 km",
+      "Mỗi người 12 km"
+    ],
+    "answer": 2,
+    "explain": "Ngồi chung một xe thì cả hai cùng vượt đủ 8 km, ai chia đôi 4 km chắc bỏ bạn giữa hồ."
+  },
+  {
+    "id": "v8_mh_0180",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Chỉ dùng hai bình rỗng 10 lít và 6 lít không vạch chia, lượng nước nào không thể đong chính xác?",
+    "options": [
+      "Đúng 2 lít nước",
+      "Đúng 4 lít nước",
+      "Đúng 8 lít nước",
+      "Đúng 5 lít nước"
+    ],
+    "answer": 3,
+    "explain": "Cả 10 và 6 đều chẵn nên rót kiểu gì cũng chỉ ra số chẵn, mơ đi mà đong đúng 5 lít."
+  }
+]

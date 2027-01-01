@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0501",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Có 9 đồng xu gồm 1 đồng giả nhẹ hơn, cân đĩa tối thiểu mấy lần chắc chắn tìm ra?",
+    "options": [
+      "Đúng 2 lần cân",
+      "Đúng 3 lần cân",
+      "Đúng 4 lần cân",
+      "Cần tới 5 lần cân"
+    ],
+    "answer": 0,
+    "explain": "Chia đều 3 nhóm cân một lượt, rồi cân hai xu nhóm nhẹ là xong, cân từng cặp chi cho khổ!"
+  },
+  {
+    "id": "v8_mh_0502",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Bị cả phòng gọi mãi là đứa hậu đậu nên bạn càng hay làm vỡ đồ, đây là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng đám đông",
+      "Hiệu ứng mỏ neo giá",
+      "Hiệu ứng chim mồi",
+      "Hiệu ứng gán nhãn"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng gán nhãn khiến bạn sống đúng theo cái mác bị đặt, mai tự dán mác đại gia liền nhé!"
+  },
+  {
+    "id": "v8_mh_0503",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Muốn khuyên bạn đừng che đậy chuyện riêng nữa, câu nào dưới đây viết đúng chính tả tiếng Việt?",
+    "options": [
+      "Đừng giấu giếm nữa",
+      "Đừng giấu diếm nữa",
+      "Đừng dấu giếm nữa",
+      "Đừng dấu diếm nữa"
+    ],
+    "answer": 0,
+    "explain": "Giấu giếm là từ láy phụ âm đầu gi chuẩn từ điển, ai hay gõ dấu diếm nhớ sửa kẻo mất điểm!"
+  },
+  {
+    "id": "v8_mh_0504",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Nhiều người chọn nhận ngay 500k hôm nay thay vì chờ tháng sau lấy 700k, kinh tế học gọi là gì?",
+    "options": [
+      "Thiên kiến xác nhận",
+      "Chiết khấu hyperbol",
+      "Thiên kiến sợ mất mát",
+      "Hiệu ứng khan hiếm"
+    ],
+    "answer": 1,
+    "explain": "Chiết khấu hyperbol khiến ta định giá phần thưởng ngay lập tức quá cao, bảo sao tháng nào cũng cháy túi sớm!"
+  },
+  {
+    "id": "v8_mh_0505",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Gối công thái học 400 nghìn được tăng 20% rồi giảm 20% giá mới, giá cuối là bao nhiêu?",
+    "options": [
+      "Đúng 384 nghìn đồng",
+      "Vẫn 400 nghìn đồng",
+      "Đúng 392 nghìn đồng",
+      "Đúng 416 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Tăng 20% lên 480 nghìn, rồi giảm 20% của 480 nghìn còn 384 nghìn, bẫy phần trăm lừa nhẹ cái cổ!"
+  },
+  {
+    "id": "v8_mh_0506",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ màu tối nào trong tiếng Việt hễ thêm đúng một dấu huyền liền hóa thành vật chiếu sáng?",
+    "options": [
+      "Từ xám thành xàm",
+      "Từ nâu thành nầu",
+      "Từ ghi thành ghì",
+      "Từ đen thành đèn"
+    ],
+    "answer": 3,
+    "explain": "Đen thêm dấu huyền thành đèn phát sáng rực rỡ, cuộc đời đang tối thui chỉ cần thêm chút huyền diệu thôi!"
+  },
+  {
+    "id": "v8_mh_0507",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Cùng độ dày, 1 bánh pizza đường kính 30 cm so với 2 bánh 20 cm thì phần nào nhiều hơn?",
+    "options": [
+      "Hai bánh 20 cm nhiều hơn",
+      "Một bánh 30 cm nhiều hơn",
+      "Cả hai phần bằng hệt nhau",
+      "Hai bánh nhỏ gấp rưỡi lớn"
+    ],
+    "answer": 1,
+    "explain": "Nghịch lý diện tích pizza: 1 bánh 30 cm là 225 pi, ăn đứt 2 bánh 20 cm chỉ 200 pi nhé!"
+  },
+  {
+    "id": "v8_mh_0508",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ hướng nào khi đổi dấu sắc sang dấu nặng liền biến thành nơi dựng lều sinh hoạt tập thể?",
+    "options": [
+      "Từ Bắc thành Bặc",
+      "Từ Trước thành Trược",
+      "Từ Dưới thành Dượi",
+      "Từ Trái thành Trại"
+    ],
+    "answer": 3,
+    "explain": "Trái đổi sắc sang nặng thành Trại dùng để cắm trại, rẽ nhầm hướng này là đi dã ngoại luôn khỏi về!"
+  },
+  {
+    "id": "v8_mh_0509",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cụm từ quen thuộc nào trong phòng kiểm tra khi nói lái lại hóa thành hành động lập lời nguyền?",
+    "options": [
+      "Cụm từ bài thi",
+      "Cụm từ đề thi",
+      "Cụm từ điểm thi",
+      "Cụm từ giám thị"
+    ],
+    "answer": 1,
+    "explain": "Đề thi nói lái chuẩn vần thành đi thề, cứ thi xong là sinh viên lại thề kỳ sau học chăm!"
+  },
+  {
+    "id": "v8_mh_0510",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Trong cơn giông, luồng chớp sáng chói lòa của tia sét đánh đất thực chất chạy theo chiều nào?",
+    "options": [
+      "Từ trên mây xuống đất",
+      "Từ giữa trời tỏa ra",
+      "Từ dưới đất lên mây",
+      "Chạy ngang dọc tầng mây"
+    ],
+    "answer": 2,
+    "explain": "Luồng phóng điện hồi quy phóng từ đất lên mây lúc nối mạch, mắt thường bị tốc độ lừa một vố đau!"
+  },
+  {
+    "id": "v8_mh_0511",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên môn học nào chỉ cần bỏ một chữ cái ở giữa là hóa thành động từ cưa cẩm người thích?",
+    "options": [
+      "Môn Hóa bỏ chữ o",
+      "Môn Địa bỏ chữ i",
+      "Môn Sinh bỏ chữ n",
+      "Môn Toán bỏ chữ o"
+    ],
+    "answer": 3,
+    "explain": "Chữ Toán bỏ chữ o còn chữ Tán, thảo nào nhiều bạn ngồi giờ Toán toàn lo tán gẫu với bàn bên!"
+  },
+  {
+    "id": "v8_mh_0512",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Mua 2 tô mì Quảng thường và 1 tô đắt hơn 15 nghìn hết 120 nghìn, giá mỗi tô thường là?",
+    "options": [
+      "Đúng 40 nghìn đồng",
+      "Đúng 25 nghìn đồng",
+      "Đúng 35 nghìn đồng",
+      "Đúng 45 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "Trừ phần chênh 15 nghìn còn 105 nghìn chia ba ra 35 nghìn, chia vội thành 40 là bạn phải bù lỗ!"
+  },
+  {
+    "id": "v8_mh_0513",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Nếm bát canh bạn nấu, khách khen món này rất hợp người cao huyết áp, hàm ý thực sự là gì?",
+    "options": [
+      "Chê canh nấu quá nhạt",
+      "Chê canh nấu quá mặn",
+      "Khen canh nấu rất bổ",
+      "Chê canh quá nhiều dầu"
+    ],
+    "answer": 0,
+    "explain": "Người cao huyết áp phải ăn nhạt, nên lời khen khéo này chính là chê canh quên nêm muối, nghe cay thật!"
+  },
+  {
+    "id": "v8_mh_0514",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Hai vòi chảy đầy bể cạn mất 3 và 6 giờ, vòi xả hết 6 giờ, mở chung mấy giờ đầy?",
+    "options": [
+      "Sau đúng 2 giờ",
+      "Sau đúng 3 giờ",
+      "Sau đúng 4 giờ",
+      "Phải mất 6 giờ"
+    ],
+    "answer": 1,
+    "explain": "Vòi chảy và vòi xả cùng 6 giờ triệt tiêu nhau, còn vòi 3 giờ gánh đội nên đầy sau 3 giờ!"
+  },
+  {
+    "id": "v8_mh_0515",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Thuê thuyền vịt 80 nghìn một giờ mỗi chiếc, bốn bạn đi 2 chiếc trong 1,5 giờ trả tổng bao nhiêu?",
+    "options": [
+      "Tổng 120 nghìn đồng",
+      "Tổng 480 nghìn đồng",
+      "Tổng 240 nghìn đồng",
+      "Tổng 320 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "Tiền tính theo 2 chiếc chứ không theo 4 người: 80 nghìn nhân 1,5 nhân 2 bằng 240 nghìn, suýt trả hố!"
+  },
+  {
+    "id": "v8_mh_0516",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Mê điện thoại hãng lớn nên thấy họ bán khăn lau đắt đỏ bạn vẫn mặc định xịn, đây là gì?",
+    "options": [
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng chim mồi",
+      "Hiệu ứng hào quang",
+      "Hiệu ứng mỏ neo giá"
+    ],
+    "answer": 2,
+    "explain": "Hiệu ứng hào quang thương hiệu mượn uy tín món cũ làm mờ mắt khách, thế là ví bay màu êm ru!"
+  },
+  {
+    "id": "v8_mh_0517",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Nước ép dứa 30 nghìn mỗi ly đang mua 3 tặng 1, lấy đủ 8 ly phải trả bao nhiêu?",
+    "options": [
+      "Đúng 210 nghìn đồng",
+      "Đúng 180 nghìn đồng",
+      "Đúng 240 nghìn đồng",
+      "Đúng 150 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Chỉ cần mua 6 ly là được tặng 2 ly thành 8 ly, tốn đúng 180 nghìn, tính 210 là biếu quán!"
+  },
+  {
+    "id": "v8_mh_0518",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tiền rác thu 30 nghìn vào mùng 1 hàng tháng, từ 1/3 đến hết 1/9 cùng năm đóng tổng bao nhiêu?",
+    "options": [
+      "Tổng 180 nghìn đồng",
+      "Tổng 240 nghìn đồng",
+      "Tổng 150 nghìn đồng",
+      "Tổng 210 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Từ 1/3 đến hết 1/9 có 7 lần mùng 1 nên hết 210 nghìn, lấy 9 trừ 3 dính bẫy đếm mốc!"
+  },
+  {
+    "id": "v8_mh_0519",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Xếp 4 đèn ngang: Đỏ sát trái Vàng, Xanh tránh hai đầu, Tím bên phải Vàng. Đèn đầu bên trái là?",
+    "options": [
+      "Chiếc đèn màu đỏ",
+      "Chiếc đèn màu tím",
+      "Chiếc đèn màu vàng",
+      "Chiếc đèn màu xanh"
+    ],
+    "answer": 0,
+    "explain": "Thứ tự duy nhất là Đỏ, Vàng, Xanh, Tím mới thỏa ba điều kiện, xếp loạn lên là chập mạch não ngay!"
+  },
+  {
+    "id": "v8_mh_0520",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nhờ khớp vai xoay cánh tạo lực nâng hai chiều, loài chim duy nhất nào có thể bay lùi ổn định?",
+    "options": [
+      "Loài chim bói cá",
+      "Loài chim yến nhỏ",
+      "Loài chim ruồi",
+      "Loài chim sáo đá"
+    ],
+    "answer": 2,
+    "explain": "Chim ruồi vỗ cánh hình số 8 tạo lực nâng hai chiều nên bay lùi siêu mượt, trình quay xe đỉnh cao!"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0101",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Thả một cục rắn nguyên chất vào chậu nước lọc ở nhiệt độ phòng, thứ nào nổi trên mặt nước?",
+    "options": [
+      "Kim loại natri",
+      "Kim loại nhôm",
+      "Kim loại magie",
+      "Kim loại bạch kim"
+    ],
+    "answer": 0,
+    "explain": "Natri thuộc nhóm kim loại kiềm, khối lượng riêng nhỏ hơn nước nên nổi, chọn nhôm là chìm nghỉm ngay."
+  },
+  {
+    "id": "v8_mh_0102",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thiếu nước là chết khát mà giá siêu rẻ, còn viên đá lấp lánh lại đắt cắt cổ do đâu?",
+    "options": [
+      "Chi phí khai thác cực đắt",
+      "Chiêu trò làm giá độc quyền",
+      "Tâm lý khoe giàu của đại gia",
+      "Lợi ích cận biên cao hơn"
+    ],
+    "answer": 3,
+    "explain": "Nghịch lý nước và kim cương: giá đo bằng lợi ích cận biên, cứ hiếm là ví lại bay màu."
+  },
+  {
+    "id": "v8_mh_0103",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ nghề nghiệp nào khi thêm đúng một dấu nặng sẽ biến thành người thu tiền trên xe khách?",
+    "options": [
+      "Nghề phu xe",
+      "Nghề lái xe",
+      "Nghề trông xe",
+      "Nghề sửa xe"
+    ],
+    "answer": 0,
+    "explain": "Phu xe thêm dấu nặng thành phụ xe thu vé, thêm mỗi chấm nhỏ mà lên đời ngồi ô tô luôn."
+  },
+  {
+    "id": "v8_mh_0104",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Bỏ năm triệu mua viên bổ ngủ ngon, uống thấy khỏe re dù toàn bột mì, đó là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng hào quang",
+      "Hiệu ứng mỏ neo giá",
+      "Hiệu ứng phản giả dược",
+      "Hiệu ứng giả dược"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng giả dược khiến não tự thấy khỏe nhờ niềm tin, shop hốt bạc còn bạn lời mỗi lạc quan."
+  },
+  {
+    "id": "v8_mh_0105",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Nhắn tin vội rất dễ sai quy tắc phụ âm đầu, cụm từ nào sau đây viết đúng chính tả?",
+    "options": [
+      "Con đường gồ ghề",
+      "Lối đi ghập ghềnh",
+      "Hành lý kồng kềnh",
+      "Tính nết kiêu kăng"
+    ],
+    "answer": 0,
+    "explain": "Chữ k và gh chỉ đứng trước i, e, ê nên gồ ghề đúng, sai là về học lại lớp Một nhé."
+  },
+  {
+    "id": "v8_mh_0106",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ việc tiếp tiền cho bạn làm ăn, nói lái lại thành cảnh lén đi chơi giấu nóc nhà?",
+    "options": [
+      "Góp vốn",
+      "Trợ vốn",
+      "Hùn vốn",
+      "Chuyển vốn"
+    ],
+    "answer": 1,
+    "explain": "Trợ vốn đổi vần kèm thanh ra trốn vợ, ông nào hay bảo đi trợ vốn là nóc nhà hiểu luôn."
+  },
+  {
+    "id": "v8_mh_0107",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Vé máy bay đang một triệu, sáng tăng 20%, chiều giảm 20% trên giá mới thì còn bao nhiêu?",
+    "options": [
+      "Tròn 1 triệu đồng",
+      "Còn 980 nghìn đồng",
+      "Còn 960 nghìn đồng",
+      "Tăng 1,04 triệu đồng"
+    ],
+    "answer": 2,
+    "explain": "Sáng lên 1,2 triệu, chiều giảm 20% là trừ 240 nghìn nên còn 960 nghìn, săn sale mà nhẩm ẩu là hớ."
+  },
+  {
+    "id": "v8_mh_0108",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên một nhạc cụ truyền thống có chữ mang thanh ngang, đổi thành thanh sắc lại ra nghĩa né đi?",
+    "options": [
+      "Đàn bầu",
+      "Đàn nguyệt",
+      "Đàn dương cầm",
+      "Đàn tranh"
+    ],
+    "answer": 3,
+    "explain": "Chữ tranh trong đàn tranh đổi sang thanh sắc thành tránh nghĩa là né, gặp chủ nợ là bật chế độ này."
+  },
+  {
+    "id": "v8_mh_0109",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đặt đêm 5 xiên nướng, mỗi xiên chín trong 4 phút, bếp nướng cùng lúc 5 xiên thì mất bao lâu?",
+    "options": [
+      "Mất đúng 20 phút",
+      "Tốn khoảng 10 phút",
+      "Hết tròn 8 phút",
+      "Mất đúng 4 phút"
+    ],
+    "answer": 3,
+    "explain": "Cả 5 xiên nướng song song nên chín sau 4 phút, ai nhân thành 20 phút là ngồi đợi đói meo."
+  },
+  {
+    "id": "v8_mh_0110",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Phòng có 9 con mèo, nghe máy hút bụi tất cả trừ 3 con chạy mất, phòng còn mấy con?",
+    "options": [
+      "Còn đúng 6 con",
+      "Chạy sạch 0 con",
+      "Còn đúng 3 con",
+      "Còn nguyên 9 con"
+    ],
+    "answer": 2,
+    "explain": "Tất cả trừ 3 con chạy mất tức còn 3 con ở lại, ai vội lấy 9 trừ 3 là dính bẫy."
+  },
+  {
+    "id": "v8_mh_0111",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Gặp ai hay thề thốt vẽ tương lai màu hồng nhưng chẳng làm, dân gian dùng thành ngữ nào?",
+    "options": [
+      "Đánh trống bỏ dùi",
+      "Thả mồi bắt bóng",
+      "Hứa hươu hứa vượn",
+      "Bán bò tậu ễnh ương"
+    ],
+    "answer": 2,
+    "explain": "Hứa hươu hứa vượn là thành ngữ chuẩn chỉ kẻ hứa suông, nghe xong nhớ lưu tin nhắn kẻo bị bùng kèo."
+  },
+  {
+    "id": "v8_mh_0112",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thấy bạn bè khoe lãi coin rầm rộ, chưa hiểu gì đã vội dồn tiền đu đỉnh là tâm lý gì?",
+    "options": [
+      "Ảo tưởng kiểm soát",
+      "Hiệu ứng đám đông",
+      "Thiên kiến xác nhận",
+      "Ác cảm mất mát"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng đám đông kèm tâm lý FOMO sợ bỏ lỡ, lao theo hội bạn là dễ lên đỉnh hóng gió lắm."
+  },
+  {
+    "id": "v8_mh_0113",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên loại văn bản kể rõ sự việc nộp sếp, nói lái lại thành chốn yêu đương là gì?",
+    "options": [
+      "Giải trình",
+      "Tường trình",
+      "Thuyết trình",
+      "Tường thuật"
+    ],
+    "answer": 1,
+    "explain": "Tường trình đổi vần thành tình trường cùng thanh huyền, lỡ thất tình nhớ viết tường trình cho sếp duyệt."
+  },
+  {
+    "id": "v8_mh_0114",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "4 bạn tập yoga như nhau đốt tổng 60 calo trong 6 phút, 8 bạn đốt 120 calo mất bao lâu?",
+    "options": [
+      "Hết đúng 6 phút",
+      "Hết đúng 12 phút",
+      "Hết đúng 3 phút",
+      "Hết đúng 18 phút"
+    ],
+    "answer": 0,
+    "explain": "Mỗi người đốt 15 calo trong 6 phút nên 8 người đốt 120 calo vẫn 6 phút, nhân đôi là hớ ngay."
+  },
+  {
+    "id": "v8_mh_0115",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "An trực 2 ngày một lần, Bình 3 ngày một lần, Thứ Hai trùng lịch, lần trùng tới vào hôm nào?",
+    "options": [
+      "Vào ngày Thứ Bảy",
+      "Sang Thứ Hai tuần sau",
+      "Vào ngày Chủ Nhật",
+      "Vào ngày Thứ Sáu"
+    ],
+    "answer": 2,
+    "explain": "Bội chung của 2 và 3 là 6 ngày, Thứ Hai cộng 6 ra Chủ Nhật, ai cộng 5 là trật lất."
+  },
+  {
+    "id": "v8_mh_0116",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Để khỏi chết đuối lúc nghỉ dưới biển, một số loài thú biển đã tiến hóa kiểu ngủ kỳ lạ nào?",
+    "options": [
+      "Nín thở suốt tám tiếng",
+      "Tắt luân phiên nửa não",
+      "Hấp thụ oxy qua lớp da",
+      "Cả đàn thay nhau cõng nổi"
+    ],
+    "answer": 1,
+    "explain": "Cá heo dùng cơ chế ngủ đơn bán cầu não để vừa ngủ vừa thở, đỉnh hơn cả dân chạy deadline."
+  },
+  {
+    "id": "v8_mh_0117",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Xếp hàng siêu thị, đếm từ đầu bạn đứng thứ 7, từ cuối lên cũng thứ 7, hàng có mấy người?",
+    "options": [
+      "Hàng có 13 người",
+      "Hàng tròn 14 người",
+      "Hàng đủ 15 người",
+      "Hàng gồm 12 người"
+    ],
+    "answer": 0,
+    "explain": "Bạn bị đếm lặp nên lấy 7 cộng 7 trừ 1 bằng 13 người, ai chọn 14 là phân thân đấy."
+  },
+  {
+    "id": "v8_mh_0118",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Chạy ngược vòng tròn từ cùng vạch, Nam đủ 3 vòng đúng lúc Minh 2 vòng, họ gặp lại mấy lần?",
+    "options": [
+      "Tổng cộng 6 lần",
+      "Gặp lại 5 lần",
+      "Chỉ đúng 3 lần",
+      "Chỉ đúng 4 lần"
+    ],
+    "answer": 1,
+    "explain": "Chạy ngược chiều nên tổng hai người đi đủ 5 vòng, suy ra gặp lại 5 lần, nhân thành 6 là toang."
+  },
+  {
+    "id": "v8_mh_0119",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Bệnh hiếm chỉ 1% dân mắc, máy đo đúng 99% mọi ca báo dương tính, tỷ lệ bệnh thật bao nhiêu?",
+    "options": [
+      "Tỷ lệ đúng 99%",
+      "Khoảng chừng 90%",
+      "Tỷ lệ đúng 50%",
+      "Chỉ khoảng 1%"
+    ],
+    "answer": 2,
+    "explain": "Theo định lý Bayes, dương tính thật và giả bằng nhau nên xác suất đúng 50%, khoan viết di chúc nhé."
+  },
+  {
+    "id": "v8_mh_0120",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Hai hộp kín một đựng vàng một đựng bạc, nhãn Vàng và Bạc đều sai, cần mở tối thiểu mấy hộp?",
+    "options": [
+      "Cần mở ít nhất 1 hộp",
+      "Mở kiểm tra cả 2 hộp",
+      "Lắc nghe thử cả 2 hộp",
+      "Không cần mở hộp nào"
+    ],
+    "answer": 3,
+    "explain": "Chỉ có 2 hộp mà hai nhãn đều sai nên chắc chắn tráo ngược nhau, khỏi mở hộp nào vẫn đoán trúng."
+  }
+]

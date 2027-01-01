@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0421",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bình giữ nhiệt giá 200 nghìn giảm 50%, rồi giảm tiếp 50% trên giá mới thì còn bao nhiêu?",
+    "options": [
+      "Miễn phí không đồng",
+      "Một trăm nghìn đồng",
+      "Hai mươi lăm nghìn",
+      "Năm mươi nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Lần đầu giảm còn 100 nghìn, lần hai giảm tiếp còn 50 nghìn. Đòi 0 đồng thì shop đóng cửa sớm!"
+  },
+  {
+    "id": "v8_mh_0422",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Vỉ bún chả chỉ vừa 2 miếng, mỗi mặt nướng 2 phút, làm chín 3 miếng nhanh nhất hết mấy phút?",
+    "options": [
+      "Mất đúng tám phút",
+      "Mất đúng sáu phút",
+      "Mất đúng bốn phút",
+      "Mất đúng mười phút"
+    ],
+    "answer": 1,
+    "explain": "Ghép luân phiên 6 mặt thành 3 lượt nên chỉ mất 6 phút. Đợi 8 phút là khách đói lả rồi!"
+  },
+  {
+    "id": "v8_mh_0423",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Tia sáng đi tới Trái Đất mất 8 phút, nhưng chui từ lõi Mặt Trời ra bề mặt mất bao lâu?",
+    "options": [
+      "Chưa đầy hai giây",
+      "Khoảng tám phút rưỡi",
+      "Hàng trăm nghìn năm",
+      "Hơn một tháng trời"
+    ],
+    "answer": 2,
+    "explain": "Photon va đập liên tục trong lõi đặc mất hàng trăm nghìn năm thoát ra. Tắc hơn cả giờ tan tầm!"
+  },
+  {
+    "id": "v8_mh_0424",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Xếp 4 sách thành hàng: Lý đầu trái, Sử tránh hai đầu, Toán sát trái Hóa. Cuốn nào cuối bên phải?",
+    "options": [
+      "Cuốn sách Lịch sử",
+      "Cuốn sách Hóa học",
+      "Cuốn sách Toán học",
+      "Cuốn sách Vật lý"
+    ],
+    "answer": 1,
+    "explain": "Thứ tự chuẩn là Lý, Sử, Toán, Hóa vì Sử tránh hai đầu. Bốn cuốn còn loạn thì dọn kệ sao nổi!"
+  },
+  {
+    "id": "v8_mh_0425",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Nhảy dây đều, từ nhịp 1 tới nhịp 5 mất 4 giây, từ nhịp 1 tới nhịp 10 mất mấy giây?",
+    "options": [
+      "Đúng tám giây tròn",
+      "Đúng mười giây tròn",
+      "Đúng năm giây tròn",
+      "Đúng chín giây tròn"
+    ],
+    "answer": 3,
+    "explain": "Nhịp 1 tới 10 có 9 khoảng, mỗi khoảng 1 giây nên hết 9 giây. Nhân đôi vội là vấp dây ngay!"
+  },
+  {
+    "id": "v8_mh_0426",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Lưới ô vuông đều gồm 4 cột và 3 hàng, tính đủ mọi cỡ theo nét kẻ có mấy hình vuông?",
+    "options": [
+      "Mười hai hình vuông",
+      "Mười tám hình vuông",
+      "Hai mươi hình vuông",
+      "Hai mươi hai hình vuông"
+    ],
+    "answer": 2,
+    "explain": "Cộng 12 hình cỡ 1, 6 cỡ 2 và 2 cỡ 3 bằng 20. Đếm 12 là mới nhìn lướt!"
+  },
+  {
+    "id": "v8_mh_0427",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Mình mê họp sớm 8 giờ rồi tưởng cả công ty ai cũng thích giống mình, đây là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng đồng thuận giả",
+      "Hiệu ứng tâm lý đám đông",
+      "Hiệu ứng mỏ neo tâm lý",
+      "Hiệu ứng bàng quan tập thể"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng đồng thuận giả khiến ta phóng đại số người cùng gu. Hèn chi sếp tưởng ai cũng mê họp sớm!"
+  },
+  {
+    "id": "v8_mh_0428",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Hành động gây tiếng động nào khi nói lái chuẩn sẽ biến thành cảnh vác đồ vị chanh me?",
+    "options": [
+      "Hành động đánh chiêng",
+      "Hành động rung chuông",
+      "Hành động khua chiêng",
+      "Hành động gióng chuông"
+    ],
+    "answer": 2,
+    "explain": "Khua chiêng nói lái chuẩn vần thành khiêng chua, đúng cảnh vác chanh me. Chưa ăn đã thấy ê răng!"
+  },
+  {
+    "id": "v8_mh_0429",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Từ Hán Việt chỉ việc trao lại bí kíp võ học chính thống đời trước nào viết đúng chính tả?",
+    "options": [
+      "Bí kíp trân truyền",
+      "Bí kíp chân chuyền",
+      "Bí kíp trân chuyền",
+      "Bí kíp chân truyền"
+    ],
+    "answer": 3,
+    "explain": "Chân là thật, truyền là trao lại nên viết chân truyền mới chuẩn. Viết trân chuyền chắc sư phụ thu bí kíp!"
+  },
+  {
+    "id": "v8_mh_0430",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nối thông một bong bóng xà phòng to với một cái nhỏ qua ống hút rỗng, chuyện gì sẽ xảy ra?",
+    "options": [
+      "Hai bóng tự cân bằng cỡ",
+      "Bóng to xẹp đẩy bóng nhỏ",
+      "Cả hai giữ nguyên kích cỡ",
+      "Bóng nhỏ xẹp đẩy bóng to"
+    ],
+    "answer": 3,
+    "explain": "Sức căng bề mặt làm bóng nhỏ áp suất cao hơn nên thổi bóng to. Đúng kiểu cá lớn nuốt cá bé!"
+  },
+  {
+    "id": "v8_mh_0431",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Sinh nhật Minh ngày 10 tháng 5 năm 2027 là Thứ Hai, vậy đúng ngày đó năm 2028 rơi thứ mấy?",
+    "options": [
+      "Rơi vào Thứ Ba",
+      "Rơi vào Thứ Hai",
+      "Rơi vào Thứ Tư",
+      "Rơi vào Thứ Năm"
+    ],
+    "answer": 2,
+    "explain": "Năm 2028 nhuận có 29/2 nên nhảy 2 thứ từ Thứ Hai sang Thứ Tư. Quên năm nhuận là hụt tiệc ngay!"
+  },
+  {
+    "id": "v8_mh_0432",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ một tiếng chỉ bộ phận cơ thể nào đổi dấu nặng sang hỏi liền thành tình trạng đồ bị hư?",
+    "options": [
+      "Từ họng ở cổ",
+      "Từ bụng ở thân",
+      "Từ ngực ở thân",
+      "Từ ruột ở bụng"
+    ],
+    "answer": 0,
+    "explain": "Họng đổi dấu nặng sang hỏi thành hỏng, đúng cảnh đồ đạc hư hại. Đừng để mic hỏng lúc đang live!"
+  },
+  {
+    "id": "v8_mh_0433",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đặt ốp lưng 40 nghìn cộng ship 20 nghìn, áp mã giảm 50% riêng giá ốp thì trả bao nhiêu?",
+    "options": [
+      "Tổng ba mươi nghìn",
+      "Tổng hai mươi nghìn",
+      "Tổng bốn mươi nghìn",
+      "Tổng năm mươi nghìn"
+    ],
+    "answer": 2,
+    "explain": "Ốp giảm một nửa còn 20 nghìn, cộng 20 nghìn ship thành 40 nghìn. Săn sale quên đọc điều kiện là toang!"
+  },
+  {
+    "id": "v8_mh_0434",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Hiện tượng thời tiết nào chỉ cần thêm một dấu sắc là biến thành cảm giác khoái chí?",
+    "options": [
+      "Chữ mây trên trời",
+      "Chữ sương ban mai",
+      "Chữ mưa đầu mùa",
+      "Chữ dông cuối chiều"
+    ],
+    "answer": 1,
+    "explain": "Sương thêm dấu sắc thành sướng, đúng cảm giác sung sướng tột đỉnh. Trả lời đúng câu này thấy sướng chưa!"
+  },
+  {
+    "id": "v8_mh_0435",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Để vừa nghỉ vừa kịp ngoi lên thở và canh kẻ thù, loài cá heo có cách ngủ dị biệt nào?",
+    "options": [
+      "Ngủ đứng sát đáy biển",
+      "Ngủ nửa não mở một mắt",
+      "Nhịn thở ngủ suốt đêm",
+      "Thức trắng suốt mùa đông"
+    ],
+    "answer": 1,
+    "explain": "Cá heo ngủ đơn bán cầu, tắt nửa não mở một mắt để ngoi thở. Dân chạy deadline rất thèm chiêu này!"
+  },
+  {
+    "id": "v8_mh_0436",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Ngồi yên mới lời nhưng ta cứ ngứa tay mua bán liên tục cho đỡ bất lực là thiên kiến gì?",
+    "options": [
+      "Thiên kiến hành động",
+      "Thiên kiến lạc quan",
+      "Thiên kiến sống sót",
+      "Thiên kiến sợ mất mát"
+    ],
+    "answer": 0,
+    "explain": "Thiên kiến hành động khiến ta thà làm sai còn hơn ngồi yên. Ngứa tay bấm lệnh là ví bốc hơi ngay!"
+  },
+  {
+    "id": "v8_mh_0437",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Gặp bạn cũ sau Tết, người ta bảo 'nhìn bạn dạo này có da có thịt hơn đó' là ý gì?",
+    "options": [
+      "Nhắc khéo bạn tăng cân",
+      "Khen bạn vừa đi dưỡng da",
+      "Đoán bạn hay ăn nhiều thịt",
+      "Lo bạn dạo này sụt cân"
+    ],
+    "answer": 0,
+    "explain": "Cách nói giảm kiểu Việt để bảo bạn vừa tăng cân sau Tết. Nghe êm tai nhưng sát thương cực mạnh!"
+  },
+  {
+    "id": "v8_mh_0438",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Sửa khóa xong có 3 chìa lẫn cho 3 ổ khác nhau, xui nhất thử mấy lần biết chắc từng cặp?",
+    "options": [
+      "Tối đa sáu lần thử",
+      "Tối đa ba lần thử",
+      "Tối đa chín lần thử",
+      "Tối đa bốn lần thử"
+    ],
+    "answer": 1,
+    "explain": "Loại trừ dần: ổ đầu 2 lần, ổ hai 1 lần là rõ hết, tổng 3 lần. Thử 9 lần gãy chìa!"
+  },
+  {
+    "id": "v8_mh_0439",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Người yêu đổi kiểu tóc ngồi đối diện cả buổi mà nhìn mãi không nhận ra là hiện tượng gì?",
+    "options": [
+      "Hiệu ứng mù khuôn mặt",
+      "Hiệu ứng quá tải thị giác",
+      "Hiệu ứng chọn lọc chú ý",
+      "Hiệu ứng mù thay đổi"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng mù thay đổi khiến não bỏ sót chi tiết lớn trước mắt. Không khen tóc mới dễ ngủ sofa lắm!"
+  },
+  {
+    "id": "v8_mh_0440",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Nhạc cụ phát tiếng du dương nào khi nói lái sẽ ra vị trí ngồi của sếp trong phòng họp?",
+    "options": [
+      "Chiếc đàn bầu",
+      "Chiếc đàn tranh",
+      "Chiếc đàn nguyệt",
+      "Chiếc sáo trúc"
+    ],
+    "answer": 0,
+    "explain": "Đàn bầu nói lái chuẩn vần thành đầu bàn, đúng ghế VIP của sếp. Gảy nhẹ một dây là thêm việc!"
+  }
+]

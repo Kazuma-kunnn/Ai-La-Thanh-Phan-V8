@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0281",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nối thêm đúng một mét vào dây ôm sát xích đạo Trái Đất, kéo đều mọi phía thì hở cỡ nào?",
+    "options": [
+      "Nhỏ hơn nửa milimét",
+      "Chỉ cỡ 1,6 milimét",
+      "Chừng 16 centimét",
+      "Cao đúng 1 mét tròn"
+    ],
+    "answer": 2,
+    "explain": "Theo bài toán dây thừng quanh Trái Đất, khe hở bằng 1/(2π) mét tức gần 16 cm, trực giác lại thua đậm."
+  },
+  {
+    "id": "v8_mh_0282",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Quán bia hơi vỉa hè cứ trả 4 cốc tặng 1 cốc, bàn uống đủ 20 cốc phải trả mấy cốc?",
+    "options": [
+      "Trả tiền 15 cốc",
+      "Trả tiền 17 cốc",
+      "Trả tiền 16 cốc",
+      "Trả tiền 18 cốc"
+    ],
+    "answer": 2,
+    "explain": "Mỗi cụm 5 cốc gồm 4 trả và 1 tặng nên 20 cốc chỉ trả 16, chưa kịp say đã tính hớ tiền bia."
+  },
+  {
+    "id": "v8_mh_0283",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Bà An chỉ sinh đôi nam Khánh và nữ Hoa. Bố chồng Hoa gọi con gái ruột của bà là gì?",
+    "options": [
+      "Gọi là chị dâu",
+      "Gọi là con dâu",
+      "Gọi là con gái",
+      "Gọi là cháu dâu"
+    ],
+    "answer": 1,
+    "explain": "Bà An chỉ có một con gái là Hoa nên bố chồng gọi là con dâu, đọc xong não xoay vòng chưa?"
+  },
+  {
+    "id": "v8_mh_0284",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "8 hộp nặng bằng nhau và 1 hộp nhẹ hơn, cân đĩa cần tối thiểu mấy lần để chắc tìm ra?",
+    "options": [
+      "Cần 2 lần cân",
+      "Cần 3 lần cân",
+      "Cần 4 lần cân",
+      "Cần 5 lần cân"
+    ],
+    "answer": 0,
+    "explain": "Chia ba nhóm 3 hộp cân lần một, rồi cân 1 với 1 là ra sau 2 lần, chia đôi là hớ."
+  },
+  {
+    "id": "v8_mh_0285",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Để một thanh sắt và một khúc gỗ cùng phòng lạnh suốt đêm, sờ thấy sắt buốt hơn là vì sao?",
+    "options": [
+      "Sắt có nhiệt độ thấp hơn",
+      "Gỗ tự giữ nhiệt ấm hơn",
+      "Sắt hút nhiệt tay nhanh",
+      "Sắt tích hơi lạnh nhiều hơn"
+    ],
+    "answer": 2,
+    "explain": "Hai vật cùng cân bằng nhiệt nhưng sắt dẫn nhiệt cao nên hút nhiệt tay nhanh, giác quan lại bị lừa."
+  },
+  {
+    "id": "v8_mh_0286",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Máy lọc không khí tăng 25% mùa bụi mịn rồi giảm 20% giá mới, giá cuối so với gốc thế nào?",
+    "options": [
+      "Bằng đúng giá gốc",
+      "Đắt hơn giá gốc 5%",
+      "Rẻ hơn giá gốc 5%",
+      "Đắt hơn giá gốc 4%"
+    ],
+    "answer": 0,
+    "explain": "Giá gốc 100 tăng 25% lên 125, giảm 20% của 125 về đúng 100, ai lấy 25 trừ 20 là toang."
+  },
+  {
+    "id": "v8_mh_0287",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Bám chặt vào đất ẩm và đứng yên một chỗ, nhưng xét về tiến hóa thì nấm gần nhóm nào?",
+    "options": [
+      "Các loài thực vật",
+      "Các loài rêu xanh",
+      "Các loài vi khuẩn",
+      "Các loài động vật"
+    ],
+    "answer": 3,
+    "explain": "Nấm cùng nhánh Opisthokonta với động vật, vách chứa kitin và không quang hợp, vỏ giống rau mà gen gần thú."
+  },
+  {
+    "id": "v8_mh_0288",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Một chàng trai thích ăn chơi lâu dài bị bạn trêu là 'hưởng dai', nói lái ra địa danh nào?",
+    "options": [
+      "Vùng đất Hải Phòng",
+      "Vùng đất Bình Dương",
+      "Vùng đất Hà Giang",
+      "Vùng đất Hải Dương"
+    ],
+    "answer": 3,
+    "explain": "Hoán đổi vần ương với ai, giữ nguyên dấu của 'hưởng dai' ra ngay Hải Dương, bớt ăn chơi đi nhé."
+  },
+  {
+    "id": "v8_mh_0289",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Câu mực đêm đều tay, 5 người câu 5 con mất 5 phút, 10 người câu 10 con mất mấy phút?",
+    "options": [
+      "Mất đúng 10 phút",
+      "Mất đúng 5 phút",
+      "Mất đúng 2,5 phút",
+      "Mất đúng 20 phút"
+    ],
+    "answer": 1,
+    "explain": "Mỗi người tự câu một con hết 5 phút, nên 10 người cùng thả cần vẫn mất 5 phút, bị lừa rồi!"
+  },
+  {
+    "id": "v8_mh_0290",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ đơn vị thời gian nào khi bỏ dấu huyền lại biến thành động tác đưa tay lên cao?",
+    "options": [
+      "Là chữ ngày",
+      "Là chữ tuần",
+      "Là chữ mùa",
+      "Là chữ giờ"
+    ],
+    "answer": 3,
+    "explain": "Chữ 'giờ' chỉ 60 phút, bỏ dấu huyền thành 'giơ' như giơ tay phát biểu, ai chọn nhầm giơ tay luôn!"
+  },
+  {
+    "id": "v8_mh_0291",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chủ quán cơm tấm chặt miếng sườn dài thành 4 khúc không xếp chồng, mỗi nhát 3 giây mất bao lâu?",
+    "options": [
+      "Mất đúng 12 giây",
+      "Mất đúng 9 giây",
+      "Mất đúng 6 giây",
+      "Mất đúng 15 giây"
+    ],
+    "answer": 1,
+    "explain": "Chặt thành 4 khúc chỉ cần 3 nhát dao, nhân 3 giây ra 9 giây, nhát tư là chém thớt rồi!"
+  },
+  {
+    "id": "v8_mh_0292",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Viết trạng thái trên mạng mà nhầm âm ch với tr là mất điểm ngay, tục ngữ nào viết chuẩn?",
+    "options": [
+      "Nước trảy chỗ trũng",
+      "Nước chảy chỗ chũng",
+      "Nước chảy chỗ trũng",
+      "Nước trảy chỗ chũng"
+    ],
+    "answer": 2,
+    "explain": "Nước thì 'chảy' còn chỗ lõm viết 'trũng', chữ 'trảy' dùng khi trảy hội, viết sai là bị soi ngay."
+  },
+  {
+    "id": "v8_mh_0293",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Rất giỏi chuyên môn nhưng khi họp lại gạt mọi góp ý vì nghĩ chẳng ai bằng mình, đó là gì?",
+    "options": [
+      "Thái độ tự tin",
+      "Thái độ tự tôn",
+      "Thái độ tự phụ",
+      "Thái độ tự chủ"
+    ],
+    "answer": 2,
+    "explain": "Tự tin vẫn biết lắng nghe, còn giỏi mà coi thường đồng đội là tự phụ, sớm muộn cũng bị né."
+  },
+  {
+    "id": "v8_mh_0294",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Gửi sửa màn hình điện thoại lúc 9 giờ tối, thợ hẹn đúng 40 tiếng nữa trả, là mấy giờ?",
+    "options": [
+      "Đúng 1 giờ chiều",
+      "Đúng 1 giờ sáng",
+      "Đúng 5 giờ chiều",
+      "Đúng 5 giờ sáng"
+    ],
+    "answer": 0,
+    "explain": "36 tiếng đưa 9 giờ tối sang 9 giờ sáng, cộng 4 tiếng ra 1 giờ chiều, lộn buổi mất ngủ!"
+  },
+  {
+    "id": "v8_mh_0295",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Mơ thấy bầu trời toàn tiền bay lơ lửng gọi là 'mây tiền', nói lái ra vùng đất nào?",
+    "options": [
+      "Vùng đất Miền Bắc",
+      "Vùng đất Miền Nam",
+      "Vùng đất Miền Trung",
+      "Vùng đất Miền Tây"
+    ],
+    "answer": 3,
+    "explain": "Đổi cả vần lẫn dấu giữa 'mây' và 'tiền' ra đúng Miền Tây, mơ thấy tiền hóa ra đi du lịch."
+  },
+  {
+    "id": "v8_mh_0296",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Phỏng vấn cố tình hô lương mở màn thật cao để sếp bị hút theo mốc đó là hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng hào quang",
+      "Hiệu ứng đám đông",
+      "Hiệu ứng khan hiếm"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng mỏ neo khiến sếp bị ghim vào con số đầu tiên, nhưng hô quá đà là rớt gửi xe."
+  },
+  {
+    "id": "v8_mh_0297",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Đi làm hưởng 500 nghìn một ngày, nghỉ bị trừ ngược 200 nghìn. 30 ngày nhận 8 triệu, nghỉ mấy ngày?",
+    "options": [
+      "Nghỉ đúng 14 ngày",
+      "Nghỉ đúng 10 ngày",
+      "Nghỉ đúng 20 ngày",
+      "Nghỉ đúng 12 ngày"
+    ],
+    "answer": 1,
+    "explain": "Làm đủ được 15 triệu, hụt 7 triệu; mỗi ngày nghỉ mất 700 nghìn nên nghỉ 10 ngày, ngủ nướng đắt quá!"
+  },
+  {
+    "id": "v8_mh_0298",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Nhân viên khoe túi 80 triệu trước rồi đưa túi 15 triệu khiến bạn thấy rẻ hẳn là hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng cộng hưởng",
+      "Hiệu ứng tương phản",
+      "Hiệu ứng truyền nhiễm",
+      "Hiệu ứng cánh bướm"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng tương phản khiến món 15 triệu trông hời cạnh món 80 triệu, ví bay màu vẫn tưởng mua hời."
+  },
+  {
+    "id": "v8_mh_0299",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tính từ trái nghĩa với sạch, đổi dấu hỏi sang nặng liền ra lý do né kèo đi chơi là gì?",
+    "options": [
+      "Là chữ hỏng",
+      "Là chữ nhỏ",
+      "Là chữ mỏng",
+      "Là chữ bẩn"
+    ],
+    "answer": 3,
+    "explain": "Chữ 'bẩn' đổi dấu hỏi sang nặng thành 'bận', cái cớ kinh điển mỗi khi bạn thân lười đi chơi."
+  },
+  {
+    "id": "v8_mh_0300",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Biết gói cước khác rẻ và nhiều data hơn nhưng vẫn giữ gói cũ vì ngại đổi là thiên kiến nào?",
+    "options": [
+      "Thiên kiến hiện trạng",
+      "Thiên kiến xác nhận",
+      "Thiên kiến sống sót",
+      "Thiên kiến quá tự tin"
+    ],
+    "answer": 0,
+    "explain": "Thiên kiến trạng thái hiện tại khiến não thích giữ nếp cũ vì ngại đổi, nhà mạng mê khách lười lắm."
+  }
+]

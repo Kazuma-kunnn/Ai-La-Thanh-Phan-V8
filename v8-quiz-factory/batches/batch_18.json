@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0341",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Đồ dùng bày cơm quen thuộc trong bếp, thêm một dấu huyền liền thành phần mọc ra từ hạt?",
+    "options": [
+      "Cái thau thành thầu",
+      "Cái muôi thành muồi",
+      "Cái mâm thành mầm",
+      "Cái khay thành khầy"
+    ],
+    "answer": 2,
+    "explain": "Mâm bày cơm thêm dấu huyền thành mầm nảy từ hạt, ai chọn muôi chắc quên mất chuyện nảy mầm."
+  },
+  {
+    "id": "v8_mh_0342",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bốn bánh trung thu 240 nghìn, mua lẻ hai cái bị tính gấp rưỡi giá từng cái, hết bao nhiêu?",
+    "options": [
+      "120 nghìn đồng",
+      "180 nghìn đồng",
+      "90 nghìn đồng",
+      "360 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Một cái gốc 60 nghìn, nhân rưỡi thành 90 nghìn rồi nhân hai ra 180 nghìn, đừng nhẩm ẩu mất tiền oan."
+  },
+  {
+    "id": "v8_mh_0343",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Đỉnh núi nào thực sự giữ kỷ lục cao nhất hành tinh nếu đo từ chân núi dưới đáy biển?",
+    "options": [
+      "Đỉnh Mauna Kea",
+      "Đỉnh núi Everest",
+      "Đỉnh Chimborazo",
+      "Đỉnh Kilimanjaro"
+    ],
+    "answer": 0,
+    "explain": "Mauna Kea cao hơn 10.200 mét từ đáy biển nên vượt Everest, dân học tủ địa lý phen này hớ nặng."
+  },
+  {
+    "id": "v8_mh_0344",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Đồng nghiệp lỡ nói cộc lốc, bạn chê luôn gu mặc đồ lẫn năng lực, đó là hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng Hào quang",
+      "Hiệu ứng Ánh đèn sân khấu",
+      "Hiệu ứng Hào quang ngược",
+      "Hiệu ứng Người ngoài cuộc"
+    ],
+    "answer": 2,
+    "explain": "Đó là Hiệu ứng Hào quang ngược hay Horn Effect: ghét một điểm thành ghét cả người, công sở ai chẳng dính."
+  },
+  {
+    "id": "v8_mh_0345",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Danh từ chỉ thứ vải mịn dệt từ tơ tằm, đổi dấu nặng sang sắc liền biến thành cây nào?",
+    "options": [
+      "Cây mía đường",
+      "Cây sắn trắng",
+      "Cây lúa nước",
+      "Cây chuối tây"
+    ],
+    "answer": 2,
+    "explain": "Vải tơ tằm là lụa, đổi dấu nặng sang sắc thành lúa, ai nghĩ mãi không ra chắc toàn mặc đồ thun."
+  },
+  {
+    "id": "v8_mh_0346",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Cùng môi trường không khí, sóng âm tần số vượt ngưỡng nghe truyền nhanh cỡ nào so với tiếng nói?",
+    "options": [
+      "Nhanh hơn hẳn nhiều lần",
+      "Nhanh gấp đôi giọng người",
+      "Chậm hơn do bước sóng ngắn",
+      "Tốc độ truyền y hệt nhau"
+    ],
+    "answer": 3,
+    "explain": "Sóng siêu âm chỉ cao tần số, vận tốc cùng môi trường vẫn ngang tiếng nói, đừng nhầm sang siêu thanh nha."
+  },
+  {
+    "id": "v8_mh_0347",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Khen bữa tối dưới ánh nến đầy chất thơ, cách viết nào dưới đây đúng chuẩn chính tả từ điển?",
+    "options": [
+      "Không gian lãng mạn",
+      "Không gian lãng mạng",
+      "Không gian lãn mạn",
+      "Không gian lãn mạng"
+    ],
+    "answer": 0,
+    "explain": "Từ điển chỉ công nhận lãng mạn chứ không có mạng mẽo gì hết, viết lãng mạng là rớt ngôn tình ngay."
+  },
+  {
+    "id": "v8_mh_0348",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tính xấu hay coi mình là nhất, nói lái hai tiếng liền hóa thành thông số nào trên ống kính?",
+    "options": [
+      "Khẩu độ ống kính",
+      "Tốc độ màn trập",
+      "Cảm biến ánh sáng",
+      "Tiêu cự ống kính"
+    ],
+    "answer": 3,
+    "explain": "Tự kiêu nói lái thành tiêu cự do c k cùng âm, ai chọn khẩu độ chắc quên mở nắp máy."
+  },
+  {
+    "id": "v8_mh_0349",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Uống cà phê vợt từ 6h đến 8h, cứ 30 phút gọi một ly tính cả hai mốc, tổng mấy ly?",
+    "options": [
+      "Năm ly cà phê",
+      "Bốn ly cà phê",
+      "Sáu ly cà phê",
+      "Tám ly cà phê"
+    ],
+    "answer": 0,
+    "explain": "Tính đủ năm mốc 6h, 6h30, 7h, 7h30 và 8h là năm ly, uống cỡ này tối thức trắng luôn."
+  },
+  {
+    "id": "v8_mh_0350",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Chiếc đinh sắt để ẩm bị gỉ kín mà không rụng mảnh nào, tổng khối lượng thay đổi thế nào?",
+    "options": [
+      "Giảm đi vì bị mòn",
+      "Tăng lên nặng hơn",
+      "Giữ nguyên không đổi",
+      "Nhẹ hẳn đi một nửa"
+    ],
+    "answer": 1,
+    "explain": "Do phản ứng oxy hóa, sắt gắn thêm oxy và nước từ không khí nên nặng hơn, đừng tưởng mòn là nhẹ."
+  },
+  {
+    "id": "v8_mh_0351",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bảo dưỡng xe tốn 500 nghìn gồm phụ tùng và công, công bằng 1/4 phụ tùng, tiền công bao nhiêu?",
+    "options": [
+      "100 nghìn đồng",
+      "125 nghìn đồng",
+      "400 nghìn đồng",
+      "150 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Công một phần, phụ tùng bốn phần thành năm phần, 500 chia 5 ra 100 nghìn, ai chia 4 là hớ."
+  },
+  {
+    "id": "v8_mh_0352",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Gặp người quen, họ bảo \"rảnh hôm nào cà phê nha\" rồi đi luôn không hẹn ngày, hàm ý là gì?",
+    "options": [
+      "Lời mời chờ bạn chốt ngày",
+      "Lời chào xã giao lịch sự",
+      "Cố tình khoe lịch rất bận",
+      "Ngầm đòi bạn trả tiền nước"
+    ],
+    "answer": 1,
+    "explain": "Không chốt giờ giấc nghĩa là câu chào xã giao lịch sự, ai canh kèo chắc đợi tới mùa quýt."
+  },
+  {
+    "id": "v8_mh_0353",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Xem quảng cáo, bạn tin người khác dễ bị dụ còn riêng mình rất tỉnh táo, đó là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng Tâm lý đám đông",
+      "Hiệu ứng Dunning-Kruger",
+      "Hiệu ứng Mỏ neo tâm lý",
+      "Hiệu ứng Người thứ ba"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng Người thứ ba khiến ai cũng tưởng mình miễn nhiễm quảng cáo, xong nửa đêm tự tay chốt đơn."
+  },
+  {
+    "id": "v8_mh_0354",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chơi cờ tỷ phú, mua đất 200, bán 300, mua lại 400 rồi bán 500 đô, tổng bạn lãi bao nhiêu?",
+    "options": [
+      "Lãi đúng 100 đô",
+      "Lãi đúng 300 đô",
+      "Hòa vốn chẳng lãi",
+      "Lãi đúng 200 đô"
+    ],
+    "answer": 3,
+    "explain": "Hai lượt giao dịch mỗi lượt lời 100 đô nên tổng lãi 200 đô, ai nhẩm 100 đừng đi buôn đất nha."
+  },
+  {
+    "id": "v8_mh_0355",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Xếp hàng mua vé, trước An có 7 người, sau An có 9 người, người ở chính giữa đứng thứ mấy?",
+    "options": [
+      "Đứng vị trí thứ 8",
+      "Đứng vị trí thứ 10",
+      "Đứng vị trí thứ 9",
+      "Đứng vị trí thứ 17"
+    ],
+    "answer": 2,
+    "explain": "Tổng hàng 7 cộng An cộng 9 bằng 17 người nên giữa là thứ 9, ai quên đếm An liền chọn 8."
+  },
+  {
+    "id": "v8_mh_0356",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Sách 80 trang, mỗi ngày chỉ đọc đúng 20 trang, từ ngày hai đọc lại 5 trang cũ, mấy ngày xong?",
+    "options": [
+      "Hết tròn 4 ngày",
+      "Hết tròn 6 ngày",
+      "Hết tròn 5 ngày",
+      "Hết tròn 7 ngày"
+    ],
+    "answer": 2,
+    "explain": "Ngày đầu tiến 20 trang, bốn ngày sau mỗi ngày thêm 15 trang vừa tròn 80, ai chia 15 liền hớ."
+  },
+  {
+    "id": "v8_mh_0357",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Mật mã 3 chữ số: cuối gấp đôi đầu, giữa bằng tổng hai bên, tổng ba số là 12, mã nào?",
+    "options": [
+      "Mật mã 462",
+      "Mật mã 264",
+      "Mật mã 246",
+      "Mật mã 363"
+    ],
+    "answer": 1,
+    "explain": "Đầu x, cuối 2x, giữa 3x nên 6x bằng 12 suy ra mã 264, ai chọn 462 là đọc ngược đề rồi."
+  },
+  {
+    "id": "v8_mh_0358",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bạn đặt Grab giao bánh, tài xế đi 30 km/h, về cùng đường 60 km/h, vận tốc trung bình hai chiều?",
+    "options": [
+      "Đúng 40 km/h",
+      "Đúng 45 km/h",
+      "Đúng 50 km/h",
+      "Đúng 35 km/h"
+    ],
+    "answer": 0,
+    "explain": "Chiều đi tốn gấp đôi thời gian nên vận tốc trung bình chỉ 40 km/h, cộng chia đôi liền sập bẫy."
+  },
+  {
+    "id": "v8_mh_0359",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cùng món đồ, bạn thà mua 180k freeship còn hơn 150k thêm 25k ship, tâm lý kinh tế nào đây?",
+    "options": [
+      "Thiên kiến Neo đậu giá cả",
+      "Hiệu ứng Chim mồi bán hàng",
+      "Thiên kiến Sợ mất mát",
+      "Hiệu ứng Chi phí bằng 0"
+    ],
+    "answer": 3,
+    "explain": "Zero-Price Effect hay Hiệu ứng Chi phí bằng 0 khiến chữ freeship thôi miên bạn, trả đắt thêm 5k vẫn khoái."
+  },
+  {
+    "id": "v8_mh_0360",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cảm giác khó chịu cáu gắt trong người, nói lái hai tiếng liền biến thành món đồ học tập nào?",
+    "options": [
+      "Cái thước kẻ",
+      "Cái bình mực",
+      "Cái cặp sách",
+      "Cái bảng viết"
+    ],
+    "answer": 1,
+    "explain": "Bực mình nói lái đổi vần kèm thanh thành bình mực, đang cáu mà đổ thêm bình mực chắc bốc hỏa."
+  }
+]

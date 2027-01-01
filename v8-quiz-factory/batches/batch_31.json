@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0601",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Đầu xuân bạn rủ ghé chỗ bán \"hàng lội\" ngập nước, nói lái cụm trong ngoặc ra từ gì?",
+    "options": [
+      "Hội làng",
+      "Làng hội",
+      "Hồi lạng",
+      "Làng nghề"
+    ],
+    "answer": 0,
+    "explain": "Đảo vần kèm thanh của \"hàng lội\" thành \"hội làng\", còn \"làng hội\" chỉ là đảo từ cho đỡ quê thôi."
+  },
+  {
+    "id": "v8_mh_0602",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Ai cũng hay đoán gan hoặc tim, nhưng trong cơ thể người, đâu mới là cơ quan lớn nhất?",
+    "options": [
+      "Hai lá phổi",
+      "Lớp da người",
+      "Dạ dày người",
+      "Đường ruột già"
+    ],
+    "answer": 1,
+    "explain": "Da thuộc hệ vỏ bọc là cơ quan lớn nhất với gần hai mét vuông, soi gương mỗi ngày mà vẫn quên."
+  },
+  {
+    "id": "v8_mh_0603",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món trang sức hay đeo ở ngón áp út, vừa bỏ dấu ngã liền thành phép tính nào?",
+    "options": [
+      "Phép nhân",
+      "Phép cộng",
+      "Phép chia",
+      "Phép toán"
+    ],
+    "answer": 0,
+    "explain": "Chiếc \"nhẫn\" bỏ dấu ngã sẽ thành \"nhân\" là phép nhân, chưa có người yêu đeo vẫn phải tính đúng nhé."
+  },
+  {
+    "id": "v8_mh_0604",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Viết báo cáo gửi sếp dễ mất điểm vì lỗi d/gi, trong bốn từ Hán Việt sau, từ nào đúng?",
+    "options": [
+      "Dán đoạn",
+      "Giảng dải",
+      "Dả thuyết",
+      "Diễn giải"
+    ],
+    "answer": 3,
+    "explain": "Chỉ \"diễn giải\" chuẩn từ điển, ba từ còn lại phải là gián đoạn, giảng giải, giả thuyết mới qua cửa sếp."
+  },
+  {
+    "id": "v8_mh_0605",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Sếp khen kẻ đánh liều ăn may là tài giỏi, chê người làm kỹ lỡ xui, bẫy tâm lý nào?",
+    "options": [
+      "Thiên kiến xác nhận",
+      "Thiên kiến sống sót",
+      "Thiên kiến lạc quan",
+      "Thiên kiến kết quả"
+    ],
+    "answer": 3,
+    "explain": "Thiên kiến kết quả chỉ nhìn thắng thua bỏ qua quy trình, hèn chi nhiều pha ăn may hóa thiên tài."
+  },
+  {
+    "id": "v8_mh_0606",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Quán bánh đa cua lễ tăng 20%, qua lễ giảm 20% giá mới, giờ so lúc đầu ra sao?",
+    "options": [
+      "Bằng đúng giá ban đầu",
+      "Đắt hơn bốn phần trăm",
+      "Rẻ hơn bốn phần trăm",
+      "Rẻ hơn hai phần trăm"
+    ],
+    "answer": 2,
+    "explain": "Từ 100 lên 120 rồi giảm 20% còn 96 nên rẻ hơn 4%, toán phần trăm không chịu hòa đâu nhé."
+  },
+  {
+    "id": "v8_mh_0607",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đèn bàn chống cận cứ mỗi phút sáng gấp đôi, sau 10 phút cực đại, đạt một nửa mất bao lâu?",
+    "options": [
+      "Sau đúng 5 phút",
+      "Sau đúng 8 phút",
+      "Sau đúng 9 phút",
+      "Sau đúng 2 phút"
+    ],
+    "answer": 2,
+    "explain": "Mỗi phút nhân đôi nên lùi một phút từ phút 10 còn nửa mức, chia đôi ra 5 là sập bẫy ngay."
+  },
+  {
+    "id": "v8_mh_0608",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Cuối năm xóm chỉ có hai thợ hớt tóc cắt cho nhau, đầu ông A đẹp, ông B xấu, chọn ai?",
+    "options": [
+      "Chọn ông B cắt",
+      "Chọn ông A cắt",
+      "Chọn ai cũng vậy",
+      "Nhờ bạn cắt hộ"
+    ],
+    "answer": 0,
+    "explain": "Đầu đẹp của ông A là do ông B cắt, nên chọn ông B kẻo ăn Tết với quả đầu thảm họa."
+  },
+  {
+    "id": "v8_mh_0609",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Muốn khen thực tập sinh xử lý việc vừa gọn vừa tinh ý, dùng thành ngữ nào hợp sắc thái?",
+    "options": [
+      "Vắt chân lên cổ",
+      "Ba chân bốn cẳng",
+      "Chạy như ma đuổi",
+      "Nhanh tay lẹ mắt"
+    ],
+    "answer": 3,
+    "explain": "\"Nhanh tay lẹ mắt\" khen sự lanh lợi, ba câu kia chỉ chạy hoảng hốt, dùng nhầm là họ chạy thật."
+  },
+  {
+    "id": "v8_mh_0610",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Thả cùng lúc quả tạ sắt và lông chim cùng độ cao trong buồng hút sạch khí, bên nào chạm trước?",
+    "options": [
+      "Quả tạ chạm đất trước",
+      "Hai vật chạm cùng lúc",
+      "Lông chim bay lơ lửng",
+      "Lông chim chạm đất trước"
+    ],
+    "answer": 1,
+    "explain": "Trong chân không hết lực cản khí, rơi tự do cùng gia tốc nên chạm cùng lúc, tạ nặng hết oai."
+  },
+  {
+    "id": "v8_mh_0611",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Nhà có 5 con ruột, chị Lan là nữ có số anh em trai bằng chị em gái, mấy con gái?",
+    "options": [
+      "Có ba con gái",
+      "Có hai con gái",
+      "Có bốn con gái",
+      "Có một con gái"
+    ],
+    "answer": 0,
+    "explain": "Lan có 2 trai và 2 chị em gái, cộng thêm chính Lan thành 3 gái, quên nhân vật chính là toang."
+  },
+  {
+    "id": "v8_mh_0612",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Con vật kéo cày ngoài đồng, vừa đổi thanh ngang sang huyền thành món ăn kèm cau nào?",
+    "options": [
+      "Vôi tôi",
+      "Vỏ chay",
+      "Lá trầu",
+      "Thuốc lào"
+    ],
+    "answer": 2,
+    "explain": "Con \"trâu\" thêm dấu huyền thành \"trầu\" đi cùng cau, ba món kia không chịu đi cày đâu nhé."
+  },
+  {
+    "id": "v8_mh_0613",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Nước mía sầu riêng 20 nghìn một ly, mua 3 tặng 1, cần 8 ly tốn ít nhất bao nhiêu?",
+    "options": [
+      "120 nghìn đồng",
+      "140 nghìn đồng",
+      "160 nghìn đồng",
+      "100 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Mua 6 ly được tặng thêm 2 ly là tròn 8 ly, tốn 120 nghìn, tính 140 là tặng quán luôn."
+  },
+  {
+    "id": "v8_mh_0614",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Vùng nước siêu mặn ở Trung Đông giúp người nằm đọc báo vẫn nổi, mang danh biển, thực chất là gì?",
+    "options": [
+      "Vịnh biển ăn sâu",
+      "Eo biển hẹp cổ",
+      "Đầm phá ven bờ",
+      "Hồ nước mặn kín"
+    ],
+    "answer": 3,
+    "explain": "Biển Chết là hồ nước mặn kín không thông đại dương, mặn gấp gần mười nên khỏi học bơi vẫn nổi."
+  },
+  {
+    "id": "v8_mh_0615",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "A trả 5, B trả 3 suất BBQ đồng giá, ba người ăn đều, C góp 80k, A nhận bao nhiêu?",
+    "options": [
+      "50 nghìn đồng",
+      "40 nghìn đồng",
+      "70 nghìn đồng",
+      "60 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "Mỗi người ăn 8/3 suất ứng 80k nên mỗi suất 30k, A trả 150k dư 70k, chia 50k là lỗ nặng."
+  },
+  {
+    "id": "v8_mh_0616",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Chỉ rót qua lại ba bình không vạch 12 lít đầy, 8 và 4 lít rỗng, đong 6 lít mấy lần?",
+    "options": [
+      "Tối thiểu hai lần",
+      "Không thể đong ra",
+      "Tối thiểu bốn lần",
+      "Tối thiểu năm lần"
+    ],
+    "answer": 1,
+    "explain": "Cả ba bình 12, 8, 4 đều chia hết cho 4 nên chỉ ra bội 4, đong 6 lít là chịu thua."
+  },
+  {
+    "id": "v8_mh_0617",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Thứ tròn vành vạnh treo trên trời đêm rằm, vừa bỏ một chữ đầu liền nằm trong miệng, là gì?",
+    "options": [
+      "Cái lưỡi",
+      "Đôi môi",
+      "Cái răng",
+      "Vòm họng"
+    ],
+    "answer": 2,
+    "explain": "Chữ \"trăng\" bỏ mất chữ \"t\" đầu thành \"răng\", đêm rằm ngắm trăng nhớ đánh răng trước khi ngủ nhé."
+  },
+  {
+    "id": "v8_mh_0618",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lúc đầu chẳng định mua, thấy đồng hồ đếm ngược sắp hết giờ liền chốt đơn ngay, hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng đám đông",
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng mồi nhử",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng khan hiếm ép thời gian khiến não tưởng mất hời, chốt xong mới nhớ tháng này ăn mì gói."
+  },
+  {
+    "id": "v8_mh_0619",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Leo đều tốc độ từ tầng 1 lên tầng 4 hết 24 giây, từ tầng 1 lên tầng 9 mấy giây?",
+    "options": [
+      "Hết đúng 54 giây",
+      "Hết đúng 72 giây",
+      "Hết đúng 48 giây",
+      "Hết đúng 64 giây"
+    ],
+    "answer": 3,
+    "explain": "Tầng 1 lên 4 chỉ 3 khoảng nên mỗi khoảng 8 giây, lên 9 có 8 khoảng là 64, nhân chéo toang."
+  },
+  {
+    "id": "v8_mh_0620",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Ôn bài ở phòng quen nhớ vanh vách, tới lúc thi sang phòng lạ liền quên sạch, hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng khán giả",
+      "Hiệu ứng bối cảnh",
+      "Hiệu ứng khung nhìn",
+      "Hiệu ứng cánh cửa"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng bối cảnh khiến não gắn ký ức với không gian học, sang phòng lạ liền mất sóng, khỏi đổ đề."
+  }
+]

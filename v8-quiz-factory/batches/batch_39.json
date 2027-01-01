@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0761",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Bố ruột anh Tuấn có đúng hai con ruột gồm chị gái anh và một người nữa, đó là ai?",
+    "options": [
+      "Chính bản thân anh Tuấn",
+      "Em trai ruột của anh Tuấn",
+      "Anh trai cả của anh Tuấn",
+      "Em gái út của anh Tuấn"
+    ],
+    "answer": 0,
+    "explain": "Nhà chỉ có hai con ruột là chị gái và Tuấn, tự đếm thiếu bản thân là ăn bẫy ngay."
+  },
+  {
+    "id": "v8_mh_0762",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Tung một đồng xu chuẩn chín lần liền đều ra sấp, vậy lần thứ mười cơ hội ra ngửa bao nhiêu?",
+    "options": [
+      "Tăng vọt lên khoảng 90%",
+      "Giảm mạnh xuống chỉ còn 10%",
+      "Cân bằng lại nên tầm 75%",
+      "Vẫn giữ nguyên đúng 50%"
+    ],
+    "answer": 3,
+    "explain": "Mỗi lần tung là biến cố độc lập nên xác suất vẫn 50%, tin Ngụy biện con bạc chỉ sớm cháy túi."
+  },
+  {
+    "id": "v8_mh_0763",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Mỗi khi mạng xã hội có drama, dân mạng hay nói lái cụm từ hiến bóng để chỉ việc gì?",
+    "options": [
+      "Chăm chỉ đi bình luận dạo",
+      "Lặng lẽ ngồi xem bài chùa",
+      "Nhanh tay đăng bài bóc phốt",
+      "Tụ tập ngồi chờ hóng biến"
+    ],
+    "answer": 3,
+    "explain": "Hiến bóng đổi vần thành hóng biến cực chuẩn thanh sắc, việc nhà thì nhác việc drama thì nhanh."
+  },
+  {
+    "id": "v8_mh_0764",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Túi tote vải giá 200 nghìn giảm 20%, hôm sau shop tăng 20% từ giá mới thành bao nhiêu?",
+    "options": [
+      "Còn lại 192 nghìn đồng",
+      "Quay về đúng 200 nghìn đồng",
+      "Giảm xuống 180 nghìn đồng",
+      "Tăng lên 208 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Giảm 20% còn 160 nghìn rồi tăng 20% của 160 là 192 nghìn, ai tính hòa vốn là rớt môn toán."
+  },
+  {
+    "id": "v8_mh_0765",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Vì sao đoàn quân qua cầu treo phải hủy bước đều chân mà chuyển sang đi nhịp lộn xộn?",
+    "options": [
+      "Giảm trọng lượng đè xuống cầu",
+      "Tránh gây ồn lộ đội hình",
+      "Tránh cầu rung mạnh dễ sập",
+      "Giúp người đi đỡ trượt chân"
+    ],
+    "answer": 2,
+    "explain": "Bước đều trùng tần số riêng gây cộng hưởng làm sập cầu, đều nhịp quá lại hóa đi luôn."
+  },
+  {
+    "id": "v8_mh_0766",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Một hiện tượng gió xoáy dữ dội khi bỏ phụ âm đầu sẽ hóa thành sinh vật nào?",
+    "options": [
+      "Con chim ó săn mồi",
+      "Con hến sống dưới bùn",
+      "Con cua bò ngang đường",
+      "Con ốc mang vỏ xoắn"
+    ],
+    "answer": 3,
+    "explain": "Cơn lốc bỏ chữ l thành con ốc, đang cuốn phăng mái nhà bỗng quay xe thành mồi nhậu."
+  },
+  {
+    "id": "v8_mh_0767",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Một loại chất liệu vải mềm óng ả khi đổi dấu nặng sang dấu sắc sẽ biến thành cây gì?",
+    "options": [
+      "Cây lúa ngoài cánh đồng",
+      "Cây chuối mọc ven bờ",
+      "Cây khế mọc trước ngõ",
+      "Cây mía trồng ven sông"
+    ],
+    "answer": 0,
+    "explain": "Lụa đổi dấu nặng sang sắc thành lúa, từ đồ thời trang cao cấp bỗng ra đồng đón nắng."
+  },
+  {
+    "id": "v8_mh_0768",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Dãy phố gắn biển số nhà liên tiếp từ 1 đến 30, thợ phải dập tất cả bao nhiêu chữ số?",
+    "options": [
+      "Đúng tròn 30 chữ số",
+      "Tổng cộng 49 chữ số",
+      "Chính xác 51 chữ số",
+      "Tổng cộng là 50 chữ số"
+    ],
+    "answer": 2,
+    "explain": "Từ 1 đến 9 có 9 chữ số, 10 đến 30 có 42 chữ số nên tổng 51, đếm sót tự đền."
+  },
+  {
+    "id": "v8_mh_0769",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "3 bạn ăn đều nhau 3 hộp xôi xéo mất 6 phút, 9 bạn cùng ăn 9 hộp mất mấy phút?",
+    "options": [
+      "Mất trọn vẹn 18 phút",
+      "Kéo dài đúng 12 phút",
+      "Vẫn chỉ mất 6 phút",
+      "Phải mất tới 27 phút"
+    ],
+    "answer": 2,
+    "explain": "Mỗi người ăn một hộp mất 6 phút, 9 người ăn cùng lúc vẫn 6 phút chứ có xếp hàng đâu."
+  },
+  {
+    "id": "v8_mh_0770",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Suất phim khuya bắt đầu lúc 23 giờ 15 tối thứ Sáu và dài 115 phút, phim kết thúc lúc nào?",
+    "options": [
+      "Đúng 00 giờ 30 thứ Bảy",
+      "Lúc 01 giờ 10 thứ Bảy",
+      "Lúc 01 giờ 10 thứ Sáu",
+      "Tới 01 giờ 20 thứ Bảy"
+    ],
+    "answer": 1,
+    "explain": "115 phút là 1 giờ 55 phút, cộng từ 23 giờ 15 thành 01 giờ 10 thứ Bảy, buồn ngủ dễ nhầm."
+  },
+  {
+    "id": "v8_mh_0771",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cùng gói bảo hiểm nhưng nói nguy cơ mất trắng tiền lại dễ chốt đơn hơn nói lợi ích, do đâu?",
+    "options": [
+      "Hiệu ứng đóng khung mất mát",
+      "Hiệu ứng hào quang thương hiệu",
+      "Hiệu ứng mỏ neo tâm lý",
+      "Hiệu ứng khan hiếm giả tạo"
+    ],
+    "answer": 0,
+    "explain": "Não người sợ mất mát mạnh hơn thích được lời, sale chỉ cần đổi khung ngôn từ là ví tự mở."
+  },
+  {
+    "id": "v8_mh_0772",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Khi nhắn tin cho sếp, cụm từ nào dưới đây được viết chuẩn chính tả dấu hỏi ngã tiếng Việt?",
+    "options": [
+      "Nhiệt tình chia sẽ",
+      "Giải thích cặn kẽ",
+      "Trông thật sạch sẻ",
+      "Tính tình nóng nãy"
+    ],
+    "answer": 1,
+    "explain": "Chỉ có cặn kẽ đúng chuẩn, còn lại phải là chia sẻ, sạch sẽ và nóng nảy, viết sai là quê lắm."
+  },
+  {
+    "id": "v8_mh_0773",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Đang tranh luận căng thẳng, đồng nghiệp thở dài nói mình cứ làm theo ý bạn đi, hàm ý là gì?",
+    "options": [
+      "Hoàn toàn tán thành phương án",
+      "Bất mãn, ngầm đẩy trách nhiệm",
+      "Cần thêm thời gian suy nghĩ",
+      "Nhường quyền thuyết trình luôn"
+    ],
+    "answer": 1,
+    "explain": "Kèm tiếng thở dài là tín hiệu miễn cưỡng nhượng bộ và đẩy rủi ro, tin thật là gánh team một mình."
+  },
+  {
+    "id": "v8_mh_0774",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Có 4 cốc gồm 1 úp 3 ngửa, mỗi lượt lật đúng 3 cốc, ít nhất mấy lượt để đều ngửa?",
+    "options": [
+      "Cần đúng 1 lượt lật",
+      "Tối thiểu 2 lượt lật",
+      "Ít nhất 3 lượt lật",
+      "Phải mất 4 lượt lật"
+    ],
+    "answer": 2,
+    "explain": "Số cốc úp đổi theo chuỗi 1 sang 2 rồi 3 về 0 sau 3 lượt, đoán 2 là úp mặt."
+  },
+  {
+    "id": "v8_mh_0775",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Quán trà vải cứ mua 2 ly tặng 1 ly, nhóm bạn lấy đủ 9 ly phải trả tiền mấy ly?",
+    "options": [
+      "Phải trả tiền 7 ly",
+      "Chỉ trả tiền 6 ly",
+      "Trả tiền đủ 8 ly",
+      "Tính tiền tròn 5 ly"
+    ],
+    "answer": 1,
+    "explain": "Cứ trả 2 ly được 3 ly nên lấy 9 ly chỉ trả 6 ly, tính nhầm là bo thêm quán."
+  },
+  {
+    "id": "v8_mh_0776",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Những loài cây ăn thịt như cây bắt ruồi thực chất lấy nguồn năng lượng sống chính từ đâu?",
+    "options": [
+      "Từ ánh sáng mặt trời",
+      "Từ thịt côn trùng bắt được",
+      "Từ xác động vật dưới đất",
+      "Từ mật hoa của cây khác"
+    ],
+    "answer": 0,
+    "explain": "Cây ăn thịt vẫn tự quang hợp lấy năng lượng, bắt bọ chỉ bổ sung đạm như uống thêm vitamin."
+  },
+  {
+    "id": "v8_mh_0777",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Mới nghe tin xấu ai cũng sốc, nhưng tin tiêu cực kéo dài nhiều tháng lại lướt dửng dưng, do đâu?",
+    "options": [
+      "Hiệu ứng người ngoài cuộc",
+      "Hiệu ứng thiên kiến xác nhận",
+      "Hiệu ứng đèn sân khấu",
+      "Hiệu ứng tê liệt cảm xúc"
+    ],
+    "answer": 3,
+    "explain": "Quá tải tin xấu kéo dài gây tê liệt cảm xúc để não tự vệ, riết nghe tin sốc vẫn tỉnh bơ."
+  },
+  {
+    "id": "v8_mh_0778",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "4 bạn góp đều mua quạt 600 nghìn, thêm 1 bạn góp chung thì mỗi người cũ nhận lại bao nhiêu?",
+    "options": [
+      "Nhận lại 120 nghìn đồng",
+      "Nhận lại 40 nghìn đồng",
+      "Nhận lại 30 nghìn đồng",
+      "Nhận lại 50 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "4 người góp 150 nghìn, 5 người còn 120 nghìn nên mỗi người cũ nhận 30 nghìn, đòi 120 là ăn chặn."
+  },
+  {
+    "id": "v8_mh_0779",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Nhận việc hay tự tin hẹn sếp hai tiếng xong nhưng thực tế toàn trễ hạn, là thiên kiến gì?",
+    "options": [
+      "Thiên kiến nhận thức muộn",
+      "Thiên kiến lập kế hoạch",
+      "Thiên kiến kẻ sống sót",
+      "Thiên kiến giữ nguyên trạng"
+    ],
+    "answer": 1,
+    "explain": "Thiên kiến lập kế hoạch khiến ta ước lượng quá lạc quan, miệng hẹn chiều nay tay gõ tới sáng mai."
+  },
+  {
+    "id": "v8_mh_0780",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Để diễn tả cảnh hoàn toàn chịu thua hết cách, dân chơi chữ hay nói lái biếu chó thành gì?",
+    "options": [
+      "Chịu thua trắng tay",
+      "Hết cách cứu chữa",
+      "Khoanh tay chịu trận",
+      "Đành phải bó chiếu"
+    ],
+    "answer": 3,
+    "explain": "Biếu chó đổi vần chuẩn thanh sắc thành bó chiếu, gặp ca quá khó chỉ còn nước đứng nhìn."
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0621",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Đầu tháng Một khi miền Bắc rét buốt nhất, hành tinh ta đang cách Mặt Trời ở mức nào?",
+    "options": [
+      "Xa nhất trong cả năm",
+      "Đúng mức trung bình năm",
+      "Gần nhất trong cả năm",
+      "Giữ nguyên không thay đổi"
+    ],
+    "answer": 2,
+    "explain": "Đầu tháng Một Trái Đất qua điểm cận nhật, rét do trục nghiêng. Lạnh run mà vẫn sát Mặt Trời đấy!"
+  },
+  {
+    "id": "v8_mh_0622",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chuột không dây giảm nửa giá, rồi giảm tiếp nửa giá còn lại xuống 50 nghìn. Giá gốc bao nhiêu?",
+    "options": [
+      "100 nghìn đồng",
+      "150 nghìn đồng",
+      "250 nghìn đồng",
+      "200 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Giảm nửa giá hai lần liên tiếp còn một phần tư, giá gốc 200 nghìn. Đừng để sale dắt mũi nữa!"
+  },
+  {
+    "id": "v8_mh_0623",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Áo 300 nghìn nhưng shop ghi 900 nghìn gạch ngang làm bạn thấy hời. Đây là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng đám đông",
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 1,
+    "explain": "Não bám chặt mốc 900 nghìn đầu tiên theo hiệu ứng mỏ neo. Thấy gạch đỏ là chốt đơn liền!"
+  },
+  {
+    "id": "v8_mh_0624",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Gõ phím nhanh rất dễ sai đuôi t với c hoặc n với ng. Cụm nào viết đúng chính tả?",
+    "options": [
+      "Khung cảnh lãng mạng",
+      "Cuộc sống tất bậc",
+      "Quy định khắc khe",
+      "Tính tình chất phác"
+    ],
+    "answer": 3,
+    "explain": "Chất phác đúng chuẩn, còn lại là lãng mạn, tất bật và khắt khe. Cô giáo Văn đang chấm điểm đấy!"
+  },
+  {
+    "id": "v8_mh_0625",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Bốn người chạy không đồng hạng: An trước Khánh sau Chi, Dũng sau An không chót. Ai về thứ ba?",
+    "options": [
+      "Vận động viên Khánh",
+      "Vận động viên Dũng",
+      "Vận động viên Chi",
+      "Vận động viên An"
+    ],
+    "answer": 1,
+    "explain": "Thứ tự chuẩn là Chi, An, Dũng, Khánh nên Dũng về thứ ba. Mới bốn người đã loạn cả đội hình!"
+  },
+  {
+    "id": "v8_mh_0626",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món ăn quen thuộc nào thêm một dấu nặng liền biến thành thứ êm ái để nằm ngủ?",
+    "options": [
+      "Tên món nem",
+      "Tên món kem",
+      "Tên món xôi",
+      "Tên món canh"
+    ],
+    "answer": 0,
+    "explain": "Nem thêm dấu nặng thành nệm êm ái để nằm ngủ. Ăn no nem rán xong lăn lên nệm thì nhất!"
+  },
+  {
+    "id": "v8_mh_0627",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Vật dụng quen thuộc nào đổi dấu sắc thành dấu hỏi liền biến thành trạng thái bị rách lỗ?",
+    "options": [
+      "Chiếc chiếu",
+      "Chiếc thúng",
+      "Chiếc trống",
+      "Chiếc khóa"
+    ],
+    "answer": 1,
+    "explain": "Thúng đổi sắc sang hỏi thành thủng là rách lỗ. Đựng lương bằng cái thúng thủng thì cuối tháng nhịn đói!"
+  },
+  {
+    "id": "v8_mh_0628",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Ngày 15 tháng Ba rơi vào thứ Tư. Đúng 100 ngày sau đó sẽ rơi vào thứ mấy trong tuần?",
+    "options": [
+      "Rơi vào Chủ Nhật",
+      "Rơi vào thứ Năm",
+      "Rơi vào thứ Bảy",
+      "Rơi vào thứ Sáu"
+    ],
+    "answer": 3,
+    "explain": "100 chia 7 dư 2 nên thứ Tư cộng hai ngày ra thứ Sáu. Ngồi đếm lịch từng tháng nãy giờ hả?"
+  },
+  {
+    "id": "v8_mh_0629",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Hít khí nhẹ từ bóng bay khiến giọng nói ré lên như vịt hoạt hình là do nguyên nhân nào?",
+    "options": [
+      "Dây thanh quản rung nhanh hơn",
+      "Cổ họng bị co hẹp tạm thời",
+      "Phổi đẩy luồng khí mạnh hơn",
+      "Tốc độ truyền âm tăng nhanh"
+    ],
+    "answer": 3,
+    "explain": "Khí heli làm tăng tốc độ âm, đổi cộng hưởng chứ dây thanh giữ nguyên. Đừng đổ oan cổ họng nữa!"
+  },
+  {
+    "id": "v8_mh_0630",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Đang định dọn phòng mà bị ép làm ngay, bạn bỗng muốn làm ngược lại. Đây là tâm lý gì?",
+    "options": [
+      "Lệch lạc nhận thức",
+      "Phản kháng tâm lý",
+      "Mệt mỏi quyết định",
+      "Tê liệt lựa chọn"
+    ],
+    "answer": 1,
+    "explain": "Phản kháng tâm lý bật lên khi tự do bị ép buộc. Tự làm thì vui, bị giục là dỗi liền!"
+  },
+  {
+    "id": "v8_mh_0631",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chảo bánh mì chỉ chiên vừa hai miếng chả, mỗi mặt hai phút. Chiên ba miếng nhanh nhất bao lâu?",
+    "options": [
+      "Đúng 6 phút",
+      "Đúng 8 phút",
+      "Đúng 12 phút",
+      "Đúng 10 phút"
+    ],
+    "answer": 0,
+    "explain": "Luân phiên ghép mặt chả chỉ tốn ba lượt là 6 phút. Ai chọn 8 phút là khách đói bỏ quán rồi!"
+  },
+  {
+    "id": "v8_mh_0632",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tập lái xe lượt đi 20 km/h, lượt về cùng quãng đường 60 km/h. Vận tốc trung bình bao nhiêu?",
+    "options": [
+      "Đúng 40 km/h",
+      "Đúng 35 km/h",
+      "Đúng 30 km/h",
+      "Đúng 45 km/h"
+    ],
+    "answer": 2,
+    "explain": "Đoạn 60 km đi 3 giờ, về 1 giờ, tổng 120 km chia 4 ra 30 km/h. Chọn 40 dễ trượt bằng!"
+  },
+  {
+    "id": "v8_mh_0633",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ly trà sữa ít đường không đá có 4% đường hòa tan. Uống nửa ly, tỷ lệ đường còn mấy?",
+    "options": [
+      "Giảm xuống 2% đường",
+      "Tăng lên 8% đường",
+      "Vẫn đúng 4% đường",
+      "Chỉ còn 1% đường"
+    ],
+    "answer": 2,
+    "explain": "Đường hòa tan đều nên uống nửa ly nồng độ vẫn giữ nguyên 4%. Mơ uống nửa ly mà nhạt đi à!"
+  },
+  {
+    "id": "v8_mh_0634",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Thuê lều, bạn căng dây thẳng 15 mét, cách 3 mét treo một đèn cả hai đầu. Cần mấy đèn?",
+    "options": [
+      "Cần đúng 6 đèn",
+      "Cần đúng 5 đèn",
+      "Cần đúng 4 đèn",
+      "Cần đúng 10 đèn"
+    ],
+    "answer": 0,
+    "explain": "15 chia 3 được 5 khoảng, cộng thêm 1 mốc đầu dây thành 6 đèn. Bỏ quên một đầu tối om lều!"
+  },
+  {
+    "id": "v8_mh_0635",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Máy khác rẻ hơn, bạn vẫn mua hãng cũ vì ngại đổi hệ điều hành. Đây là thiên kiến gì?",
+    "options": [
+      "Thiên kiến xác nhận",
+      "Thiên kiến kẻ sống sót",
+      "Thiên kiến hiện trạng",
+      "Thiên kiến nhận thức muộn"
+    ],
+    "answer": 2,
+    "explain": "Thiên kiến hiện trạng khiến não bám cái cũ vì ngại đổi. Hãng quen tăng giá đều vẫn bán chạy!"
+  },
+  {
+    "id": "v8_mh_0636",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Sống dưới đáy biển nhưng thích bò thong thả, vì lúc bơi thì tim chính của bạch tuộc bị sao?",
+    "options": [
+      "Ngừng đập hoàn toàn",
+      "Đập nhanh gấp đôi",
+      "Chuyển sang màu đỏ",
+      "Tự tách làm hai phần"
+    ],
+    "answer": 0,
+    "explain": "Bạch tuộc có ba tim nhưng khi bơi tim hệ thống ngừng đập nên mau mệt. Lười vận động chuẩn khoa học!"
+  },
+  {
+    "id": "v8_mh_0637",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Được cảm ơn sau khi giúp việc, đồng nghiệp cười đáp không có gì đâu. Câu này hàm ý gì?",
+    "options": [
+      "Khiêm tốn giảm nhẹ công sức",
+      "Đang giận dỗi ngầm trong lòng",
+      "Phủ nhận việc đã giúp đỡ",
+      "Nhắc khéo đòi trả tiền công"
+    ],
+    "answer": 0,
+    "explain": "Trong ngữ dụng Việt, đáp không có gì đâu là cách nói khiêm tốn lịch sự. Người yêu nói thế mới sợ!"
+  },
+  {
+    "id": "v8_mh_0638",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Môn thể thao vận động nào khi nói lái liền biến thành phần có mắt và mang của con cá?",
+    "options": [
+      "Môn đá bóng",
+      "Môn đá cầu",
+      "Môn đánh cầu",
+      "Môn bóng đá"
+    ],
+    "answer": 1,
+    "explain": "Đá cầu nói lái đổi vần và thanh thành đầu cá. Đá xong làm nồi lẩu đầu cá thì hết bài!"
+  },
+  {
+    "id": "v8_mh_0639",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Loại quả quen thuộc nào bỏ đi đúng một chữ cái liền biến thành hành động không chịu nhận lỗi?",
+    "options": [
+      "Quả xoài",
+      "Quả bưởi",
+      "Quả chuối",
+      "Quả chanh"
+    ],
+    "answer": 2,
+    "explain": "Chữ chuối bỏ đi chữ u liền thành chối là không nhận lỗi. Làm sai mà cứ chối bay chối biến!"
+  },
+  {
+    "id": "v8_mh_0640",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Hộp có 5 bóng đỏ, 6 xanh, 7 vàng. Bốc mù ít nhất mấy quả chắc có đôi cùng màu?",
+    "options": [
+      "Ít nhất 12 quả",
+      "Ít nhất 8 quả",
+      "Ít nhất 6 quả",
+      "Ít nhất 4 quả"
+    ],
+    "answer": 3,
+    "explain": "Chỉ có ba màu nên xui nhất ba quả khác nhau, quả thứ 4 chắc chắn trùng. Bị mấy con số lừa!"
+  }
+]

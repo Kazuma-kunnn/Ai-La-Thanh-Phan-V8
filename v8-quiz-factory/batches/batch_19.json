@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0361",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Đừng vội cà khịa bạn hay quên, nghiên cứu cho thấy trí nhớ của cá vàng kéo dài bao lâu?",
+    "options": [
+      "Tối đa đúng ba giây thôi",
+      "Khoảng vài phút sau khi ăn",
+      "Kéo dài suốt nhiều tháng",
+      "Chỉ nhớ nổi trong một ngày"
+    ],
+    "answer": 2,
+    "explain": "Nghiên cứu xác nhận cá vàng nhớ lịch ăn suốt nhiều tháng, gọi bạn não cá vàng là oan cho cá."
+  },
+  {
+    "id": "v8_mh_0362",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Ngồi cửa sổ máy bay nhìn xuống vùng mây mưa ngược nắng, bạn sẽ thấy cầu vồng mang hình gì?",
+    "options": [
+      "Một vòm cung uốn cong dài",
+      "Một dải thẳng bảy sắc màu",
+      "Một hình xoắn ốc lơ lửng",
+      "Một vòng tròn khép kín"
+    ],
+    "answer": 3,
+    "explain": "Khúc xạ và phản xạ tạo cầu vồng tròn kín, mặt đất che nửa dưới khiến bao người bị lừa."
+  },
+  {
+    "id": "v8_mh_0363",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Con vật dưới nước tên một tiếng, bỏ chữ cái đầu biến thành hành động yêu thương là con gì?",
+    "options": [
+      "Con lươn",
+      "Con cua",
+      "Con mực",
+      "Con tôm"
+    ],
+    "answer": 3,
+    "explain": "Chữ tôm bỏ chữ t đầu tiên còn chữ ôm, ai đang ế chắc chạy ra chợ mua ngay hai ký."
+  },
+  {
+    "id": "v8_mh_0364",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cả bốn cụm đều viết dấu hỏi, từ nào bắt buộc đổi sang dấu ngã mới đúng chuẩn từ điển?",
+    "options": [
+      "Từ láy bẻ bàng",
+      "Từ láy vỏn vẹn",
+      "Từ láy đủng đỉnh",
+      "Từ láy lẩn thẩn"
+    ],
+    "answer": 0,
+    "explain": "Phải viết bẽ bàng vì bàng thanh huyền đi với dấu ngã, ai viết bẻ bàng chắc định đi bẻ cây bàng."
+  },
+  {
+    "id": "v8_mh_0365",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Gọi 24 cái phở cuốn, ăn hết 3/4 rồi quán bưng thêm 1/3 số đã ăn, giờ còn mấy cái?",
+    "options": [
+      "Tổng là 12 cái",
+      "Chỉ còn 6 cái",
+      "Tổng là 14 cái",
+      "Vừa tròn 10 cái"
+    ],
+    "answer": 0,
+    "explain": "Ăn 18 còn 6, bưng thêm 1/3 của 18 là 6 nữa thành 12 cái, mải chấm mắm quên cộng đĩa cũ."
+  },
+  {
+    "id": "v8_mh_0366",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Áo khoác chống nắng 400 nghìn, shop tăng giá 25% rồi giảm 20% trên giá mới, chốt lại bao nhiêu?",
+    "options": [
+      "Tăng lên 420 nghìn",
+      "Vẫn đúng 400 nghìn",
+      "Giảm còn 380 nghìn",
+      "Nhích nhẹ 405 nghìn"
+    ],
+    "answer": 1,
+    "explain": "400 nghìn tăng 25% thành 500, giảm 20% của 500 là bớt đúng 100 nên về lại 400, chiêu sale kinh điển."
+  },
+  {
+    "id": "v8_mh_0367",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đi xem triển lãm, bạn xếp thứ 7 từ đầu và thứ 12 từ cuối, hàng đó có mấy người?",
+    "options": [
+      "Tổng cộng 19 người",
+      "Đủ tròn 20 người",
+      "Chỉ gồm 17 người",
+      "Vừa đúng 18 người"
+    ],
+    "answer": 3,
+    "explain": "Lấy 7 cộng 12 trừ chính bạn bị đếm hai lần ra 18 người, xếp hàng chứ có biết phân thân đâu."
+  },
+  {
+    "id": "v8_mh_0368",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Ai cũng tưởng đồ thô sơ có trước, nhưng phát minh nào ra đời sớm hơn cả que diêm quẹt?",
+    "options": [
+      "Chiếc điện thoại có dây",
+      "Bóng đèn sợi đốt điện",
+      "Chiếc bật lửa sơ khai",
+      "Chiếc máy quay phim nhựa"
+    ],
+    "answer": 2,
+    "explain": "Bật lửa sơ khai ra đời năm 1823, sớm hơn diêm quẹt ma sát năm 1826, lịch sử đúng khoái bẻ lái."
+  },
+  {
+    "id": "v8_mh_0369",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Vừa nhắc thích xe màu vàng, ra đường bỗng thấy xe vàng chạy nhan nhản, tâm lý gọi là gì?",
+    "options": [
+      "Ảo giác tần suất",
+      "Hiệu ứng đám đông",
+      "Hiệu ứng hào quang",
+      "Hiệu ứng chim mồi"
+    ],
+    "answer": 0,
+    "explain": "Đó là ảo giác tần suất Baader-Meinhof, não bạn tự bật radar chú ý chứ xe vàng không tự đẻ thêm."
+  },
+  {
+    "id": "v8_mh_0370",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Đồng nghiệp đến trễ thì chê lười, mình đến trễ lại đổ do kẹt xe, tâm lý gọi là gì?",
+    "options": [
+      "Thiên kiến xác nhận",
+      "Lỗi quy kết cơ bản",
+      "Thiên kiến lạc quan",
+      "Ảo tưởng kiểm soát"
+    ],
+    "answer": 1,
+    "explain": "Lỗi quy kết cơ bản đổ tại tính cách người khác, còn mình đổ tại hoàn cảnh, đúng bài tiêu chuẩn kép."
+  },
+  {
+    "id": "v8_mh_0371",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Anh cả có em trai bằng em gái, cô út có anh gấp đôi chị, cả nhà mấy con ruột?",
+    "options": [
+      "Tổng cộng 5 người con",
+      "Tổng cộng 6 người con",
+      "Tổng cộng 8 người con",
+      "Tổng cộng 7 người con"
+    ],
+    "answer": 3,
+    "explain": "Gồm 4 trai 3 gái là 7 con: anh cả có 3 đều, cô út có 4 anh 2 chị, quá khét."
+  },
+  {
+    "id": "v8_mh_0372",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bình xăng ô tô còn 1/4, nạp thêm 30 lít thì kim lên đúng 3/4, bình đầy chứa mấy lít?",
+    "options": [
+      "Vừa tròn 60 lít",
+      "Vừa tròn 40 lít",
+      "Đúng mức 45 lít",
+      "Lên tới 120 lít"
+    ],
+    "answer": 0,
+    "explain": "Từ 1/4 lên 3/4 là thêm nửa bình bằng 30 lít, vậy bình đầy 60 lít, chọn 40 là hớ to."
+  },
+  {
+    "id": "v8_mh_0373",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Hai sợi dây cháy không đều, mỗi sợi cháy hết 60 phút, muốn đo 45 phút ban đầu đốt sao?",
+    "options": [
+      "Cắt đôi một sợi để đốt",
+      "Đốt cùng lúc ba đầu dây",
+      "Đốt cùng lúc bốn đầu dây",
+      "Đốt lần lượt từng sợi dây"
+    ],
+    "answer": 1,
+    "explain": "Đốt ba đầu dây sau 30 phút hết sợi một, châm đầu cuối thêm 15 phút ra 45, đỡ mua đồng hồ."
+  },
+  {
+    "id": "v8_mh_0374",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Nhiều người gõ tin nhắn hay nhầm âm cuối, duy nhất cụm nào dưới đây viết đúng chuẩn chính tả?",
+    "options": [
+      "Tính tình khắc khe",
+      "Tính nết chất phát",
+      "Lương tâm bứt rứt",
+      "Rừng cây bạc ngàn"
+    ],
+    "answer": 2,
+    "explain": "Chỉ bứt rứt viết đúng, ba cụm kia phải là khắt khe, chất phác và bạt ngàn, sai đừng đổ tại bàn phím."
+  },
+  {
+    "id": "v8_mh_0375",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Giải bóng bàn 17 tay vợt đấu loại trực tiếp không tranh hạng ba, cần mấy trận tìm quán quân?",
+    "options": [
+      "Tổng cộng 17 trận",
+      "Tổng cộng 18 trận",
+      "Chỉ cần 15 trận",
+      "Vừa đúng 16 trận"
+    ],
+    "answer": 3,
+    "explain": "Mỗi trận loại một người, muốn còn một quán quân phải loại 16 người nên cần 16 trận, vẽ nhánh chi mệt."
+  },
+  {
+    "id": "v8_mh_0376",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Ra chợ mua phần nào của con cá mà nói lái lại biến ngay thành môn thể thao tuổi thơ?",
+    "options": [
+      "Đuôi cá",
+      "Bụng cá",
+      "Đầu cá",
+      "Mang cá"
+    ],
+    "answer": 2,
+    "explain": "Đầu cá nói lái chuẩn vần thành đá cầu, đi chợ nấu canh chua mà nghe như rủ nhau ra sân."
+  },
+  {
+    "id": "v8_mh_0377",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Quán cài sẵn ba nút tiền boa 15%, 20%, 25% trên máy quẹt thẻ là áp dụng hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng giả dược",
+      "Hiệu ứng sở hữu"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng mỏ neo ghim sẵn mốc 15% làm chuẩn khiến khách ngại bấm thấp hơn, vừa mất tiền vừa ngại."
+  },
+  {
+    "id": "v8_mh_0378",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Muốn khen đồng nghiệp kiên trì theo dự án khó sẽ thành công, dùng thành ngữ nào đúng sắc thái?",
+    "options": [
+      "Dã tràng xe cát",
+      "Nước chảy đá mòn",
+      "Đánh trống bỏ dùi",
+      "Cố đấm ăn xôi"
+    ],
+    "answer": 1,
+    "explain": "Nước chảy đá mòn khen bền bỉ thành công, còn dã tràng xe cát là công cốc, khen nhầm khéo mất bạn."
+  },
+  {
+    "id": "v8_mh_0379",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Đích cách 6 bước đều, cứ tiến 3 bước lại lùi 2 bước, cần mấy bước chân để chạm đích?",
+    "options": [
+      "Tổng cộng 30 bước",
+      "Vừa đúng 18 bước",
+      "Tổng cộng 28 bước",
+      "Tròn trĩnh 20 bước"
+    ],
+    "answer": 1,
+    "explain": "Ba lượt mất 15 bước tới mốc 3, tiến thêm 3 bước chạm đích thành 18, về đích rồi ai thèm lùi."
+  },
+  {
+    "id": "v8_mh_0380",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Ra chợ mua chiếc mũ nào mà nói lái chuẩn vần lại ra ngay khách hàng quen từ xưa?",
+    "options": [
+      "Mũ phớt",
+      "Mũ cói",
+      "Mũ cối",
+      "Mũ chóp"
+    ],
+    "answer": 2,
+    "explain": "Mũ cối nói lái chuẩn vần thành mối cũ, đội đi chợ khéo lại gặp đúng người cũ đứng bán rau."
+  }
+]

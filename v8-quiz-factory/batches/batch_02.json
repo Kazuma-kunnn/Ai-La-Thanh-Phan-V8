@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0021",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên bộ phận cơ thể nào vốn không dấu, thêm dấu hỏi liền hóa thành thứ dùng may quần áo?",
+    "options": [
+      "Chữ tai",
+      "Chữ vai",
+      "Chữ chân",
+      "Chữ lưng"
+    ],
+    "answer": 1,
+    "explain": "Vai thêm dấu hỏi thành vải may quần áo. Gánh vác cả thiên hạ mà chọn trượt câu này hơi cay!"
+  },
+  {
+    "id": "v8_mh_0022",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Đua chạy 12 người, bạn vượt đúng người hạng 4 rồi bị hai người phía sau vượt mặt thì hạng mấy?",
+    "options": [
+      "Đứng hạng năm",
+      "Đứng hạng bảy",
+      "Đứng hạng bốn",
+      "Đứng hạng sáu"
+    ],
+    "answer": 3,
+    "explain": "Vượt người hạng 4 thì bạn đứng hạng 4, bị hai người vượt lại thành hạng 6. Khúc cua hơi gắt!"
+  },
+  {
+    "id": "v8_mh_0023",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nếu có đại dương khổng lồ chứa vừa hành tinh hệ Mặt Trời, hành tinh nào thả xuống sẽ nổi?",
+    "options": [
+      "Hành tinh Sao Thổ",
+      "Hành tinh Sao Thủy",
+      "Hành tinh Sao Hỏa",
+      "Hành tinh Sao Mộc"
+    ],
+    "answer": 0,
+    "explain": "Sao Thổ có khối lượng riêng nhỏ hơn nước nên nổi lềnh bềnh. Đúng kiểu dáng khổng lồ mà nhẹ tênh!"
+  },
+  {
+    "id": "v8_mh_0024",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Pha song song 4 phin cà phê muối mất 5 phút, hỏi pha song song 20 phin hết bao lâu?",
+    "options": [
+      "Mất đúng 25 phút",
+      "Mất đúng 5 phút",
+      "Mất đúng 20 phút",
+      "Mất đúng 10 phút"
+    ],
+    "answer": 1,
+    "explain": "Các phin chạy song song cùng lúc nên 20 phin vẫn hết đúng 5 phút. Nhân thành 25 mời ra rửa phin!"
+  },
+  {
+    "id": "v8_mh_0025",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Mới thực tập ba ngày đã tự tin dạy sếp, tâm lý học gọi ảo tưởng năng lực này là gì?",
+    "options": [
+      "Hiệu ứng Dunning-Kruger",
+      "Hội chứng kẻ mạo danh",
+      "Hiệu ứng người ngoài cuộc",
+      "Hiệu ứng Barnum-Forer"
+    ],
+    "answer": 0,
+    "explain": "Dunning-Kruger chỉ người càng biết ít càng đánh giá cao bản thân. Trình chưa tới mà gáy to dễ bị sếp tiễn!"
+  },
+  {
+    "id": "v8_mh_0026",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Gửi CV xin việc cần viết thật mượt, nhưng trong bốn cách ghi sau, cụm nào mới đúng chính tả?",
+    "options": [
+      "Chau chuốt câu từ",
+      "Trau truốt câu từ",
+      "Chau truốt câu từ",
+      "Trau chuốt câu từ"
+    ],
+    "answer": 3,
+    "explain": "Từ điển chuẩn ghi trau chuốt với tr trước, ch sau. Viết sai ngay trên CV thì rớt vòng gửi xe!"
+  },
+  {
+    "id": "v8_mh_0027",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chiếc áo livestream giá gốc 200 nghìn, shop tăng thêm 20% rồi giảm 20% giá mới thì bạn trả bao nhiêu?",
+    "options": [
+      "Đúng 200 nghìn đồng",
+      "Đúng 208 nghìn đồng",
+      "Đúng 192 nghìn đồng",
+      "Đúng 180 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "Tăng 20% lên 240 nghìn, giảm 20% trừ 48 nghìn còn 192 nghìn. Săn sale lần này hời thật không bị lùa!"
+  },
+  {
+    "id": "v8_mh_0028",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Cục sạc thử nghiệm làm pin tăng gấp đôi sau mỗi phút, cắm 10 phút đầy 100%, phút nào đạt 25%?",
+    "options": [
+      "Tại phút thứ 2,5",
+      "Tại phút thứ 5",
+      "Tại phút thứ 8",
+      "Tại phút thứ 7,5"
+    ],
+    "answer": 2,
+    "explain": "Mỗi phút nhân đôi nên phút 9 là 50% và phút 8 là 25%. Chia bốn thẳng tay là sập nguồn!"
+  },
+  {
+    "id": "v8_mh_0029",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Vào quán thấy menu 80 món, bạn lật mãi không chốt nổi rồi bỏ về, tâm lý gọi đây là gì?",
+    "options": [
+      "Hiệu ứng khan hiếm",
+      "Hội chứng sợ bỏ lỡ",
+      "Thiên kiến mỏ neo",
+      "Nghịch lý lựa chọn"
+    ],
+    "answer": 3,
+    "explain": "Nghịch lý lựa chọn là càng nhiều món càng tê liệt quyết định. Hèn gì hỏi ăn gì toàn bảo tùy!"
+  },
+  {
+    "id": "v8_mh_0030",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Nếu hai ngày trước của ngày mai là thứ Năm, vậy hai ngày sau của hôm qua là thứ mấy?",
+    "options": [
+      "Đó là thứ Sáu",
+      "Đó là thứ Bảy",
+      "Đó là Chủ Nhật",
+      "Đó là thứ Năm"
+    ],
+    "answer": 1,
+    "explain": "Hai ngày trước ngày mai là hôm qua, tức thứ Năm, cộng thêm hai ngày thành thứ Bảy. Lú lịch rồi!"
+  },
+  {
+    "id": "v8_mh_0031",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Cùng ở nhiệt độ phòng, một tiếng gõ sẽ truyền đi với tốc độ nhanh nhất trong môi trường nào?",
+    "options": [
+      "Trong thanh thép đặc",
+      "Trong môi trường chân không",
+      "Trong không khí thoáng",
+      "Trong nước biển mặn"
+    ],
+    "answer": 0,
+    "explain": "Âm thanh là sóng cơ học truyền nhanh nhất trong chất rắn như thép, còn chân không thì tắt tiếng luôn!"
+  },
+  {
+    "id": "v8_mh_0032",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Tiệc 4 cặp vợ chồng, ai cũng bắt tay mọi người khác một lần trừ bạn đời, tổng có mấy cái?",
+    "options": [
+      "Tổng 28 cái bắt tay",
+      "Tổng 48 cái bắt tay",
+      "Tổng 12 cái bắt tay",
+      "Tổng 24 cái bắt tay"
+    ],
+    "answer": 3,
+    "explain": "Tám người có 28 cặp, trừ 4 cặp vợ chồng còn đúng 24 cái. Ai chọn 48 chắc bắt tay hai lượt!"
+  },
+  {
+    "id": "v8_mh_0033",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ hành động nào mang dấu nặng, nhưng hễ đổi sang dấu sắc lại thành cảnh bốc lửa?",
+    "options": [
+      "Động từ trượt",
+      "Động từ chọn",
+      "Động từ gọi",
+      "Động từ chạy"
+    ],
+    "answer": 3,
+    "explain": "Chạy đổi dấu nặng thành dấu sắc ra chữ cháy. Ai chạy deadline sát giờ cẩn thận bốc khói luôn nhé!"
+  },
+  {
+    "id": "v8_mh_0034",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Để nghe rõ tiếng gáy gọi bạn tình từ xa, bộ phận nghe của loài dế mèn nằm ở đâu?",
+    "options": [
+      "Trên hai sợi râu",
+      "Dưới đôi cánh mỏng",
+      "Ở cặp chân trước",
+      "Hai bên đỉnh đầu"
+    ],
+    "answer": 2,
+    "explain": "Dế mèn có cơ quan màng nhĩ nằm ở ống chân trước để bắt sóng âm. Lấy chân nghe nhạc cực dị!"
+  },
+  {
+    "id": "v8_mh_0035",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tài xế chạy Grab lượt đi 60 km/h, lượt về đúng quãng đó 30 km/h, tốc độ trung bình bao nhiêu?",
+    "options": [
+      "Đúng 45 km mỗi giờ",
+      "Đúng 40 km mỗi giờ",
+      "Đúng 42 km mỗi giờ",
+      "Đúng 48 km mỗi giờ"
+    ],
+    "answer": 1,
+    "explain": "Lượt về tốn gấp đôi thời gian nên tổng quãng đường chia tổng giờ ra 40 km/h. Cộng chia đôi sập bẫy!"
+  },
+  {
+    "id": "v8_mh_0036",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Nơi giao thông đường thủy nào nói lái chuẩn vần kèm dấu liền hóa thành cảnh con bò đang tới?",
+    "options": [
+      "Bến đò",
+      "Bến phà",
+      "Bến tàu",
+      "Cầu tàu"
+    ],
+    "answer": 0,
+    "explain": "Bến đò đổi vần kèm dấu thành bò đến chuẩn từng chữ. Trễ chuyến đò mà bò đến là ở lại luôn!"
+  },
+  {
+    "id": "v8_mh_0037",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đi chợ sáng mua giỏ nấm 80k bán 90k, rồi mua lại 100k bán 110k, tổng cộng bạn lãi bao nhiêu?",
+    "options": [
+      "Lãi đúng 10 nghìn",
+      "Lãi đúng 30 nghìn",
+      "Lãi đúng 20 nghìn",
+      "Hòa vốn không lãi"
+    ],
+    "answer": 2,
+    "explain": "Tổng chi 180 nghìn, tổng thu 200 nghìn nên lãi đúng 20 nghìn. Tính thành 10 nghìn đi chợ lỗ nặng!"
+  },
+  {
+    "id": "v8_mh_0038",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Công trình giao thông hai tiếng nào nói lái chuẩn vần kèm dấu liền thành việc chấm dứt nỗi buồn?",
+    "options": [
+      "Cầu sắt",
+      "Cầu treo",
+      "Cầu gỗ",
+      "Cầu vượt"
+    ],
+    "answer": 0,
+    "explain": "Cầu sắt đổi vần kèm dấu thành cắt sầu, tức dứt nỗi buồn. Thất tình đọc câu này cho nhẹ lòng!"
+  },
+  {
+    "id": "v8_mh_0039",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lúc cãi nhau, bạn chỉ tìm bài bênh phe mình và lờ bằng chứng ngược lại, tâm lý gọi là gì?",
+    "options": [
+      "Thiên kiến sống sót",
+      "Thiên kiến xác nhận",
+      "Thiên kiến hiện tại",
+      "Thiên kiến nhận thức muộn"
+    ],
+    "answer": 1,
+    "explain": "Thiên kiến xác nhận khiến não chỉ gom bằng chứng chiều ý mình. Cãi thắng trên mạng xong vẫn sai bét!"
+  },
+  {
+    "id": "v8_mh_0040",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Sếp đọc báo cáo rồi khen bạn làm rất cá tính, không màng quy trình, sếp đang ngụ ý gì?",
+    "options": [
+      "Khen bạn đột phá sáng tạo",
+      "Sắp thưởng nóng cuối tháng",
+      "Chê bạn làm sai quy trình",
+      "Định giao thêm việc mới"
+    ],
+    "answer": 2,
+    "explain": "Khen cá tính kèm không màng quy trình là khen đểu chê làm sai. Tưởng sắp tăng lương thì hơi ngây thơ!"
+  }
+]

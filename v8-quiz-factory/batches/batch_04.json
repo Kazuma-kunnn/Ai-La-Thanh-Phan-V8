@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0061",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Soi gương phẳng treo thẳng đứng chỉ thấy đến bụng, lùi xa gấp đôi sẽ thấy người ra sao?",
+    "options": [
+      "Thấy trọn vẹn đến tận gót",
+      "Vẫn y nguyên chỉ đến bụng",
+      "Thấy thêm xuống tận đầu gối",
+      "Thấy thêm được tới nửa đùi"
+    ],
+    "answer": 1,
+    "explain": "Theo định luật phản xạ ánh sáng, khoảng cách tự triệt tiêu. Lùi ra tận cửa vẫn không thấy chân!"
+  },
+  {
+    "id": "v8_mh_0062",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Viết caption sống ảo hay báo cáo sếp mà dính lỗi chính tả thì quê lắm, cụm nào viết đúng?",
+    "options": [
+      "Cố tình dấu diếm",
+      "Chuẩn bị giáo riết",
+      "Hối thúc giục giã",
+      "Chắt chiu giành dụm"
+    ],
+    "answer": 2,
+    "explain": "Chuẩn từ điển là giục giã, còn lại phải viết giấu giếm, ráo riết và dành dụm. Gõ nhầm quê lắm!"
+  },
+  {
+    "id": "v8_mh_0063",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Bốn bạn cao khác nhau: An hơn Bình, Chi thua Bình, Khang chỉ thua đúng một người. Ai cao thứ ba?",
+    "options": [
+      "Chắc chắn là Chi",
+      "Chắc chắn là Khang",
+      "Chắc chắn là Bình",
+      "Chắc chắn là An"
+    ],
+    "answer": 2,
+    "explain": "Thứ tự từ cao xuống thấp là An, Khang, Bình, Chi nên Bình hạng ba. Mải đếm quên Khang chen ngang!"
+  },
+  {
+    "id": "v8_mh_0064",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chảo tiệm bánh mì vừa 2 lát, rán mỗi mặt 2 phút. Rán 2 mặt 3 lát nhanh nhất bao lâu?",
+    "options": [
+      "Chỉ mất đúng 6 phút",
+      "Phải mất tròn 8 phút",
+      "Tốn ít nhất 12 phút",
+      "Phải đợi tới 10 phút"
+    ],
+    "answer": 0,
+    "explain": "Rán xoay vòng 3 lượt: A1-B1, A2-C1, B2-C2 chỉ tốn 6 phút. Rán kiểu 8 phút khách đói bỏ quán!"
+  },
+  {
+    "id": "v8_mh_0065",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Nhóm chat trăm người có tin nhờ giúp gấp nhưng toàn thấy đã xem rồi im bặt. Là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng tâm lý đám đông",
+      "Hiệu ứng người ngoài cuộc",
+      "Hiệu ứng ánh đèn sân khấu",
+      "Hiệu ứng nghịch lý lựa chọn"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng người ngoài cuộc khiến trách nhiệm bị chia loãng khi đông người. Nhóm trăm đứa vẫn tự thân vận động!"
+  },
+  {
+    "id": "v8_mh_0066",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Chỉ nghe vài chủ quán làm giàu khuyên bỏ việc mà quên hàng nghìn quán phá sản. Là thiên kiến gì?",
+    "options": [
+      "Thiên kiến xác nhận",
+      "Thiên kiến sống sót",
+      "Thiên kiến lạc quan",
+      "Thiên kiến nhận thức muộn"
+    ],
+    "answer": 1,
+    "explain": "Thiên kiến sống sót chỉ nhìn người thắng mà quên người thua. Tin lời làm giàu nhanh coi chừng bay sổ đỏ!"
+  },
+  {
+    "id": "v8_mh_0067",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Giải bóng đá phủi 37 đội thua là loại, không tranh hạng ba. Cần mấy trận để tìm vô địch?",
+    "options": [
+      "Phải đá tất cả 37 trận",
+      "Tổng cộng đủ 35 trận",
+      "Phải chia ra 38 trận",
+      "Chỉ cần đúng 36 trận"
+    ],
+    "answer": 3,
+    "explain": "Mỗi trận loại đúng 1 đội, còn 1 vô địch phải loại 36 đội nên đá 36 trận. Vẽ bảng mệt lắm!"
+  },
+  {
+    "id": "v8_mh_0068",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên môn thể thao giờ ra chơi nào khi nói lái lại thành nguyên liệu quen nấu canh chua?",
+    "options": [
+      "Môn nhảy dây",
+      "Môn bóng rổ",
+      "Môn kéo co",
+      "Môn đá cầu"
+    ],
+    "answer": 3,
+    "explain": "Đá cầu đổi vần kèm thanh thành đầu cá, nấu canh chua chuẩn bài. Ra chơi đá cầu đói bụng ngay!"
+  },
+  {
+    "id": "v8_mh_0069",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Quên hẹn quan trọng rồi nhắn xin lỗi, đối phương đáp cụt lủn \"Ừ, không sao đâu.\" Hàm ý là gì?",
+    "options": [
+      "Hoàn toàn vui vẻ bỏ qua",
+      "Đang bận họp không nhắn kịp",
+      "Đang giận nhưng nói tránh",
+      "Không nhớ nổi cuộc hẹn đó"
+    ],
+    "answer": 2,
+    "explain": "Trả lời cụt lủn kèm dấu chấm là cách nói ngược giấu sự bực bội. Tin sái cổ là toang ngay!"
+  },
+  {
+    "id": "v8_mh_0070",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món đồ học tập nào tên một tiếng, vốn dùng dán giấy mà thêm dấu sắc thành đồ cắt?",
+    "options": [
+      "Từ \"keo\"",
+      "Từ \"hồ\"",
+      "Từ \"gôm\"",
+      "Từ \"băng\""
+    ],
+    "answer": 0,
+    "explain": "Keo dùng để dán giấy, thêm một dấu sắc thành kéo cắt giấy. Gắn kết hóa chia lìa chỉ bằng một dấu!"
+  },
+  {
+    "id": "v8_mh_0071",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Cuối tuần có 2 người cha, 2 người con đi câu cá, mỗi người câu 3 con. Ít nhất mấy con?",
+    "options": [
+      "Ít nhất đúng 9 con cá",
+      "Chắc chắn đủ 12 con cá",
+      "Tổng cộng tròn 6 con cá",
+      "Tính tổng đủ 15 con cá"
+    ],
+    "answer": 0,
+    "explain": "Gồm ông nội, bố và con trai chỉ có 3 người, nên câu được 9 con. Đếm 4 người là hớ!"
+  },
+  {
+    "id": "v8_mh_0072",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Quấn dây khít vòng tròn cỡ Trái Đất, nối thêm 1 mét giãn đều đồng tâm sẽ hở bao nhiêu?",
+    "options": [
+      "Nhỏ hơn cả 0,1 mm",
+      "Chỉ khoảng 1,6 mm",
+      "Rộng tới 1,6 mét",
+      "Khoảng gần 16 cm"
+    ],
+    "answer": 3,
+    "explain": "Chu vi tăng 1 mét thì bán kính tăng 1/(2π), gần 16 cm không phụ thuộc cỡ vòng. Trực giác thua rồi!"
+  },
+  {
+    "id": "v8_mh_0073",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Ba công tắc ngoài phòng nối 3 đèn sợi đốt bên trong. Vào đúng 1 lần, dựa vào đâu phân biệt?",
+    "options": [
+      "Trạng thái sáng và độ nóng",
+      "Độ sáng mạnh yếu từng đèn",
+      "Tiếng lách cách lúc bật tắt",
+      "Màu sắc ánh sáng từng bóng"
+    ],
+    "answer": 0,
+    "explain": "Bật đèn 1 lâu rồi tắt, bật đèn 2 rồi vào: sáng là 2, tắt nóng là 1. Sờ nhanh kẻo bỏng!"
+  },
+  {
+    "id": "v8_mh_0074",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ một tiếng nào mang dấu huyền là tiếng sấm nổ, đổi sang dấu hỏi lại tả trời đầy hơi nước?",
+    "options": [
+      "Từ \"rền\"",
+      "Từ \"đùng\"",
+      "Từ \"ầm\"",
+      "Từ \"rầm\""
+    ],
+    "answer": 2,
+    "explain": "Sấm nổ ầm ầm đổi dấu huyền sang hỏi thành ẩm, tả trời nồm ướt. Quần áo phơi ba ngày vẫn ướt!"
+  },
+  {
+    "id": "v8_mh_0075",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Khi tập thể dục giảm được vài ký mỡ thừa, phần lớn lượng mỡ ấy thoát ra qua đường nào?",
+    "options": [
+      "Tuyến mồ hôi trên làn da",
+      "Hơi thở thoát qua lá phổi",
+      "Hệ tiêu hóa thải ra ngoài",
+      "Biến hóa thẳng thành cơ bắp"
+    ],
+    "answer": 1,
+    "explain": "Quá trình oxy hóa chất béo biến 84% mỡ thành khí CO2 thở qua phổi. Nhưng ngồi thở không vẫn béo nhé!"
+  },
+  {
+    "id": "v8_mh_0076",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Khoản thu nhập đi làm nào tên một tiếng, bỏ đúng chữ cái cuối lại thành con vật trơn tuột?",
+    "options": [
+      "Từ \"lương\"",
+      "Từ \"thưởng\"",
+      "Từ \"bổng\"",
+      "Từ \"công\""
+    ],
+    "answer": 0,
+    "explain": "Chữ \"lương\" bỏ \"g\" cuối liền thành \"lươn\" trơn tuột. Lương vừa ting ting đã trơn tuột khỏi ví y hệt!"
+  },
+  {
+    "id": "v8_mh_0077",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Úp 1 tô mì gói chờ 3 phút là chín. Năm bạn cùng lúc úp 5 tô riêng chờ bao lâu?",
+    "options": [
+      "Phải chờ tròn 15 phút",
+      "Vẫn chỉ chờ 3 phút",
+      "Phải chờ thêm 8 phút",
+      "Mất khoảng gần 6 phút"
+    ],
+    "answer": 1,
+    "explain": "Năm tô úp song song cùng lúc nên chỉ tốn đúng 3 phút. Đợi 15 phút mì trương thành cháo!"
+  },
+  {
+    "id": "v8_mh_0078",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Chia 110k lì xì cho An, Bình, Nam: An hơn Bình 10k, Bình hơn Nam 20k. Bình nhận bao nhiêu?",
+    "options": [
+      "Nhận chẵn 35 nghìn đồng",
+      "Nhận tròn 30 nghìn đồng",
+      "Nhận đủ 40 nghìn đồng",
+      "Nhận tận 45 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "Nam 20k, Bình hơn 20k là 40k, An hơn 10k là 50k, tổng tròn 110k. Nhận lì xì cũng tốn não!"
+  },
+  {
+    "id": "v8_mh_0079",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bảo vệ chung cư phát thẻ gửi xe đánh số liên tiếp từ 15 đến hết 35. Đã phát mấy thẻ?",
+    "options": [
+      "Đúng tròn 20 chiếc thẻ",
+      "Chỉ mới 19 chiếc thẻ",
+      "Tổng cộng 22 chiếc thẻ",
+      "Tất cả 21 chiếc thẻ"
+    ],
+    "answer": 3,
+    "explain": "Tính cả số 15 lẫn 35 phải lấy 35-15+1 bằng 21 thẻ. Đếm thiếu một chiếc là bảo vệ đền ốm!"
+  },
+  {
+    "id": "v8_mh_0080",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Chiếc áo cũ bạn chỉ chịu mua 100k, nhưng khi đang giữ lại đòi bán 300k. Đây là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng chim mồi",
+      "Hiệu ứng sở hữu"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng sở hữu khiến ta nâng giá món đồ chỉ vì nó là của mình. Pass giá trên trời ế luôn!"
+  }
+]

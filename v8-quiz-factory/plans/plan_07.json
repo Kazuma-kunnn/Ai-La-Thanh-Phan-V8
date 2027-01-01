@@ -1,0 +1,136 @@
+{
+  "batch_num": 7,
+  "batch_file": "batch_07.json",
+  "id_range": "v8_mh_0121..v8_mh_0140",
+  "theme_brief": {
+    "reflex": "tiệm giặt là, rửa xe ngày mưa, mua trà chanh vỉa hè, đi xem phim rạp, góp quỹ lớp",
+    "wordplay": "bỏ dấu sắc từ chỉ màu sắc/hương vị, đổi dấu hỏi sang sắc địa điểm, nói lái thể thao",
+    "logic": "quan hệ bố mẹ - anh chị em ruột (rõ giới tính), tính tuổi quá khứ-tương lai, thang máy nhảy tầng",
+    "paradox": "vật lý điện/từ trường, thiên văn Mặt Trăng/sao Kim, sinh học chim/cá",
+    "paradox_note": "no repeat",
+    "psych": "hiệu ứng Barnum tin bói toán cung hoàng đạo, hiệu ứng ngược (Streisand) càng cấm càng viral, thiên kiến nhận thức muộn 'tôi biết ngay mà'",
+    "prag": "chính tả i/y hay tranh cãi chuẩn từ điển, lời nói ngược trong gia đình Việt"
+  },
+  "slots": [
+    {
+      "id": "v8_mh_0121",
+      "level": "hard",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0122",
+      "level": "hard",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0123",
+      "level": "medium",
+      "topic": "Suy luận xoắn não",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0124",
+      "level": "medium",
+      "topic": "Kiến thức ngược đời",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0125",
+      "level": "hard",
+      "topic": "Tâm lý & Kinh tế cà khịa",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0126",
+      "level": "medium",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0127",
+      "level": "hard",
+      "topic": "Kiến thức ngược đời",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0128",
+      "level": "hard",
+      "topic": "Suy luận xoắn não",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0129",
+      "level": "medium",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0130",
+      "level": "medium",
+      "topic": "Kiến thức ngược đời",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0131",
+      "level": "medium",
+      "topic": "Ngữ dụng & Đời thực",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0132",
+      "level": "medium",
+      "topic": "Tâm lý & Kinh tế cà khịa",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0133",
+      "level": "hard",
+      "topic": "Ngữ dụng & Đời thực",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0134",
+      "level": "medium",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 3
+    },
+    {
+      "id": "v8_mh_0135",
+      "level": "hard",
+      "topic": "Chơi chữ & Nói lái",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0136",
+      "level": "medium",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0137",
+      "level": "hard",
+      "topic": "Tâm lý & Kinh tế cà khịa",
+      "answer": 1
+    },
+    {
+      "id": "v8_mh_0138",
+      "level": "hard",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 2
+    },
+    {
+      "id": "v8_mh_0139",
+      "level": "medium",
+      "topic": "Bẫy phản xạ biến thể",
+      "answer": 0
+    },
+    {
+      "id": "v8_mh_0140",
+      "level": "hard",
+      "topic": "Suy luận xoắn não",
+      "answer": 1
+    }
+  ]
+}

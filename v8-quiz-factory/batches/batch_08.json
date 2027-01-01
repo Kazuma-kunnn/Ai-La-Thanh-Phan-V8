@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0141",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Sếp cho một tuần làm báo cáo hai tiếng, việc liền tự giãn kín bảy ngày là quy luật nào?",
+    "options": [
+      "Định luật Murphy",
+      "Định luật Hofstadter",
+      "Định luật Parkinson",
+      "Nguyên lý Peter"
+    ],
+    "answer": 2,
+    "explain": "Định luật Parkinson nêu việc tự giãn kín thời hạn. Cho dư ngày cũng chỉ để đêm chót thức trắng!"
+  },
+  {
+    "id": "v8_mh_0142",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Viết báo cáo gửi sếp rất dễ nhầm vần cuối, cụm nào sau đây viết đúng chính tả hoàn toàn?",
+    "options": [
+      "Thái độ bàng quang",
+      "Yêu cầu khắc khe",
+      "Tính cách thẳng thắng",
+      "Bản tính chất phác"
+    ],
+    "answer": 3,
+    "explain": "Chỉ chất phác đúng, phải viết bàng quan, khắt khe và thẳng thắn. Ghi thái độ bàng quang nghe quê quá!"
+  },
+  {
+    "id": "v8_mh_0143",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bốn bạn ăn ốc đêm 300k, Minh trả riêng 60k, phần dư chia đều bốn thì mỗi người kia trả mấy?",
+    "options": [
+      "Đúng 80 nghìn đồng",
+      "Đúng 75 nghìn đồng",
+      "Đúng 60 nghìn đồng",
+      "Đúng 120 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "Trừ 60k còn 240k rồi chia đều bốn bạn ra đúng 60k. Ai chọn 80k là tự chia ba cho lỗ nặng!"
+  },
+  {
+    "id": "v8_mh_0144",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Giải có 37 đội đấu loại trực tiếp, thêm một trận tranh hạng ba thì cả giải có mấy trận?",
+    "options": [
+      "Đúng 36 trận đấu",
+      "Đúng 37 trận đấu",
+      "Đúng 38 trận đấu",
+      "Đúng 19 trận đấu"
+    ],
+    "answer": 1,
+    "explain": "Loại 36 đội cần đúng 36 trận, cộng trận hạng ba thành 37 trận. Ai nhớ vẹt công thức dính bẫy ngay!"
+  },
+  {
+    "id": "v8_mh_0145",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Dòng thời gian lịch sử hay đánh lừa trí nhớ, trong bốn sự kiện sau mốc nào xảy ra muộn nhất?",
+    "options": [
+      "Tàu Apollo 11 lên Mặt Trăng",
+      "Hãng công nghệ Apple ra đời",
+      "Pháp dùng máy chém lần cuối",
+      "Hãng phần mềm Microsoft ra đời"
+    ],
+    "answer": 2,
+    "explain": "Pháp dùng máy chém lần cuối năm 1977, sau cả Apple năm 1976. Nghe cứ ngỡ thời cổ đại mà sốc ngang!"
+  },
+  {
+    "id": "v8_mh_0146",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Con vật nào bình thường bay lượn trên trời, hễ thêm dấu huyền liền lặn mất tăm xuống đáy nước?",
+    "options": [
+      "Con dơi",
+      "Con chim",
+      "Con công",
+      "Con trâu"
+    ],
+    "answer": 1,
+    "explain": "Từ chim thêm dấu huyền thành chìm, hết đường bay lượn. Đời người đôi khi cũng chỉ cách đáy một dấu huyền!"
+  },
+  {
+    "id": "v8_mh_0147",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Sách online 95k ship 25k, shop miễn ship đơn từ 100k, mua kèm bút 10k thì tổng tiền đổi thế nào?",
+    "options": [
+      "Đắt thêm 10 nghìn",
+      "Rẻ hơn 15 nghìn",
+      "Rẻ hơn 25 nghìn",
+      "Đắt thêm 15 nghìn"
+    ],
+    "answer": 1,
+    "explain": "Mua lẻ 120k, thêm bút thành 105k miễn ship nên rẻ hơn 15k. Gom đơn hóa ra là năng khiếu toán học!"
+  },
+  {
+    "id": "v8_mh_0148",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chạy deadline cùng tốc độ, 3 bạn làm 3 file hết 20 phút, 6 bạn làm 12 file hết bao lâu?",
+    "options": [
+      "Tròn đúng 20 phút",
+      "Tròn đúng 60 phút",
+      "Tròn đúng 80 phút",
+      "Tròn đúng 40 phút"
+    ],
+    "answer": 3,
+    "explain": "Mỗi người xong một file mất 20 phút, vậy hai file mất 40 phút. Tưởng mẹo giữ nguyên là dính bẫy ngược!"
+  },
+  {
+    "id": "v8_mh_0149",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Nhiều thành ngữ nghe chữ mở đầu rất dữ, nhưng câu nào sau đây thực chất khen người tốt bụng?",
+    "options": [
+      "Khẩu Phật tâm xà",
+      "Miệng hùm gan sứa",
+      "Khẩu xà tâm Phật",
+      "Mặt người dạ thú"
+    ],
+    "answer": 2,
+    "explain": "Khẩu xà tâm Phật là miệng nói gay gắt nhưng lòng nhân hậu. Chuẩn kiểu sếp mắng xong vẫn ký thưởng Tết!"
+  },
+  {
+    "id": "v8_mh_0150",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cùng khay thịt xay, nhãn ghi 90% không mỡ bán chạy hơn nhãn ghi 10% mỡ nhờ hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng đóng khung",
+      "Hiệu ứng chim mồi",
+      "Hiệu ứng tương phản",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng đóng khung làm ta mê cách nói tích cực dù mỡ y hệt. Đổi câu chữ là ví tự mở!"
+  },
+  {
+    "id": "v8_mh_0151",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Dân văn phòng cực ngán sếp nhắn hai chữ nào, hễ nói lái liền ra nghĩa bản thân đang áp lực?",
+    "options": [
+      "Chạy số",
+      "Chấm công",
+      "Xin nghỉ",
+      "Tăng ca"
+    ],
+    "answer": 3,
+    "explain": "Tăng ca nói lái thành ta căng, nghĩa là bản thân đang áp lực. Sếp nhắn giờ tan làm tim muốn rớt!"
+  },
+  {
+    "id": "v8_mh_0152",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Viên đá nổi tự do trong ly nước lọc đầy sát miệng, lúc đá tan sạch thì mực nước ra sao?",
+    "options": [
+      "Giữ nguyên như cũ",
+      "Tràn nhẹ ra ngoài",
+      "Tụt thấp xuống nhẹ",
+      "Tràn mạnh ra bàn"
+    ],
+    "answer": 0,
+    "explain": "Theo định luật Archimedes, nước đá tan lấp vừa khít phần chìm nên mực nước giữ nguyên. Khỏi lo lau bàn nhé!"
+  },
+  {
+    "id": "v8_mh_0153",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Hành động sinh hoạt nào đổi dấu nặng ở tiếng đầu sang ngã liền ra kiểu hờn giận quen thuộc?",
+    "options": [
+      "Lội nước",
+      "Gội đầu",
+      "Dội nước",
+      "Đội nón"
+    ],
+    "answer": 2,
+    "explain": "Từ dội đổi dấu nặng sang ngã thành dỗi, nghĩa là hờn giận. Dội nước thì mát chứ dỗi là hết vui!"
+  },
+  {
+    "id": "v8_mh_0154",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Cuốn sách đánh số trang liên tục từ 1 đến 100, hỏi có bao nhiêu trang chứa chữ số 8?",
+    "options": [
+      "Đúng 20 trang sách",
+      "Đúng 18 trang sách",
+      "Đúng 11 trang sách",
+      "Đúng 19 trang sách"
+    ],
+    "answer": 3,
+    "explain": "Có 20 chữ số 8 nhưng trang 88 chỉ tính một trang nên còn 19 trang. Nhớ vẹt số 20 sập bẫy!"
+  },
+  {
+    "id": "v8_mh_0155",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Một đồng nghiệp chẳng có gì nổi bật nhưng chạm mặt mỗi ngày khiến bạn dần thích là hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng hào quang",
+      "Hiệu ứng phơi nhiễm",
+      "Hiệu ứng cầu treo",
+      "Hiệu ứng phản chiếu"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng phơi nhiễm khiến não tự thấy mến khi gặp lặp lại. Đẹp trai không bằng chai mặt chuẩn khoa học!"
+  },
+  {
+    "id": "v8_mh_0156",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Pha nước cam gồm 20ml nước cốt và 80ml nước lọc, phải rót thêm bao nhiêu nước cốt để đạt 50%?",
+    "options": [
+      "Rót thêm 30ml",
+      "Rót thêm 50ml",
+      "Rót thêm 40ml",
+      "Rót thêm 60ml"
+    ],
+    "answer": 3,
+    "explain": "Muốn đạt 50% thì nước cốt phải bằng 80ml nước lọc, nên thêm 60ml. Chọn 30ml là quên tổng ly tăng theo!"
+  },
+  {
+    "id": "v8_mh_0157",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cụm từ thiên nhiên nào hễ bỏ chữ cái đầu ở tiếng thứ hai liền thành bộ phận giúp nhai cơm?",
+    "options": [
+      "Mặt trăng",
+      "Khung trời",
+      "Ánh chớp",
+      "Sương trắng"
+    ],
+    "answer": 0,
+    "explain": "Chữ trăng bỏ chữ T ở đầu thành răng, bộ phận nhai cơm. Ngắm trăng thì thơ chứ đau răng hết mộng!"
+  },
+  {
+    "id": "v8_mh_0158",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Trong hàng ghế ngang, ghế Lan thứ 5 từ trái và thứ 8 từ phải, hỏi cả hàng có mấy ghế?",
+    "options": [
+      "Cả hàng 13 ghế",
+      "Cả hàng 12 ghế",
+      "Cả hàng 11 ghế",
+      "Cả hàng 14 ghế"
+    ],
+    "answer": 1,
+    "explain": "Cộng 5 với 8 rồi trừ 1 vì ghế Lan bị đếm đúp, còn 12 ghế. Chọn 13 là nhân bản Lan!"
+  },
+  {
+    "id": "v8_mh_0159",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Áo tăng giá 20%, hôm sau giảm 20% trên giá mới thì giá cuối so với giá gốc ra sao?",
+    "options": [
+      "Thấp hơn 4% giá cũ",
+      "Bằng đúng giá ban đầu",
+      "Cao hơn 4% giá cũ",
+      "Thấp hơn 2% giá cũ"
+    ],
+    "answer": 0,
+    "explain": "Gốc 100k tăng 20% thành 120k, giảm 20% còn 96k là thấp hơn 4%. Bất đối xứng phần trăm bẫy cực ngọt!"
+  },
+  {
+    "id": "v8_mh_0160",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Lúc cân hành lý, vỏ vali 2kg, nhét 6kg đồ rồi rút áo khoác 1kg ra mặc thì vali nặng mấy?",
+    "options": [
+      "Nặng đúng 7kg",
+      "Nặng đúng 5kg",
+      "Nặng đúng 8kg",
+      "Nặng đúng 6kg"
+    ],
+    "answer": 0,
+    "explain": "Vỏ 2kg cộng 6kg đồ thành 8kg, rút áo 1kg mặc lên người còn đúng 7kg. Chiêu né quá cước siêu đỉnh!"
+  }
+]

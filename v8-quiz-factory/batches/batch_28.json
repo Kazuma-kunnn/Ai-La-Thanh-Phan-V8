@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0541",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Mười đèn đánh số một tới mười đang tắt, gạt tất cả, bội hai rồi bội ba còn mấy sáng?",
+    "options": [
+      "Bốn bóng đang sáng",
+      "Năm bóng đang sáng",
+      "Sáu bóng đang sáng",
+      "Bảy bóng đang sáng"
+    ],
+    "answer": 0,
+    "explain": "Chỉ các số 1, 5, 6, 7 bị gạt lẻ lần nên sáng, bóng số 6 lừa cú chót cực cay."
+  },
+  {
+    "id": "v8_mh_0542",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Khi nước ngọt lạnh dần xuống gần mức đóng băng, nó đạt trạng thái nặng đặc nhất ở đâu?",
+    "options": [
+      "Đúng mức không độ C",
+      "Âm bốn độ C đóng cứng",
+      "Khoảng bốn độ C lỏng",
+      "Hai mươi độ C thường"
+    ],
+    "answer": 2,
+    "explain": "Nước có khối lượng riêng lớn nhất ở 4 độ C nên băng mới nổi, hóa học lật kèo cực mượt."
+  },
+  {
+    "id": "v8_mh_0543",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ nào vừa là túi đựng vừa nghĩa đãi bạn ăn, thêm dấu ngã liền thành thiên tai?",
+    "options": [
+      "Chữ bao thành chữ bão",
+      "Chữ lu thành chữ lũ",
+      "Chữ thau thành chữ thãu",
+      "Chữ rương thành chữ rưỡng"
+    ],
+    "answer": 0,
+    "explain": "Bao là túi và đãi ăn, thêm dấu ngã thành bão tố, ai chọn lu là dính bẫy đọc lướt."
+  },
+  {
+    "id": "v8_mh_0544",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ba máy pha cà phê chạy bốn phút ra sáu ly, vậy sáu máy chạy tám phút ra mấy ly?",
+    "options": [
+      "Đúng mười hai ly",
+      "Đúng mười tám ly",
+      "Hai mươi bốn ly",
+      "Ba mươi sáu ly"
+    ],
+    "answer": 2,
+    "explain": "Gấp đôi số máy lẫn thời gian nên sản lượng nhân bốn thành 24 ly, nhân đôi là sập hố."
+  },
+  {
+    "id": "v8_mh_0545",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nếu bay hẳn ra ngoài khí quyển Trái Đất để ngắm Mặt Trời, ngôi sao này thật ra màu gì?",
+    "options": [
+      "Vàng rực như nắng trưa",
+      "Trắng sáng chói lòa",
+      "Cam đỏ rực như lửa",
+      "Xanh lam nhạt ánh bạc"
+    ],
+    "answer": 1,
+    "explain": "Mặt Trời phát đủ quang phổ nên màu trắng, bầu trời tán xạ Rayleigh làm mắt ta tưởng màu vàng."
+  },
+  {
+    "id": "v8_mh_0546",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Trong bốn cặp từ dễ nhầm ch và tr sau đây, cách viết nào đúng chuẩn từ điển tiếng Việt?",
+    "options": [
+      "Chau chuốt bài văn",
+      "Chậm chễ giờ hẹn",
+      "Trau chuốt câu chữ",
+      "Trăm trút từng món"
+    ],
+    "answer": 2,
+    "explain": "Chuẩn từ điển là trau chuốt, chậm trễ và chăm chút, gõ nhầm ch tr là lộ ngay trình chính tả."
+  },
+  {
+    "id": "v8_mh_0547",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Vào siêu thị ăn thử miếng xúc xích miễn phí xong ngại quá đành mua cả gói là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng tương hỗ",
+      "Hiệu ứng mỏ neo giá",
+      "Hiệu ứng đám đông"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng tương hỗ khiến ta thấy mắc nợ khi nhận quà nhỏ, miếng xúc xích rẻ mà tốn bạc trăm."
+  },
+  {
+    "id": "v8_mh_0548",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đĩa gỏi cuốn tôm thịt tăng 20% dịp lễ, qua lễ giảm lại 20% thì giá sau cùng thế nào?",
+    "options": [
+      "Rẻ hơn giá cũ 4%",
+      "Bằng y chang giá cũ",
+      "Đắt hơn giá cũ 4%",
+      "Rẻ hơn giá cũ 2%"
+    ],
+    "answer": 0,
+    "explain": "Giá 100 lên 120 rồi giảm 20% của 120 còn 96 nên rẻ hơn 4%, tưởng hòa vốn là hớ nặng."
+  },
+  {
+    "id": "v8_mh_0549",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ nào chỉ phần nhân vật diễn viên đảm nhận trong phim, thêm dấu hỏi liền thành trái cây?",
+    "options": [
+      "Từ ca thành từ cả",
+      "Từ âm thành từ ẩm",
+      "Từ sao thành từ sảo",
+      "Từ vai thành từ vải"
+    ],
+    "answer": 3,
+    "explain": "Vai diễn thêm dấu hỏi hóa quả vải ngọt lịm, câu này dễ ợt mà ai chọn âm là sai đề."
+  },
+  {
+    "id": "v8_mh_0550",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Thấy đứa bạn suốt ngày than mệt nhưng vẫn cố bò, nói lái lại thì nó đang có chuyện gì?",
+    "options": [
+      "Nó mới bỏ phố",
+      "Nó mới có bồ",
+      "Nó sắp bó cò",
+      "Nó định bò cố"
+    ],
+    "answer": 1,
+    "explain": "Cố bò nói lái đổi vần thành có bồ, thảo nào dạo này nó bận tối mặt mũi."
+  },
+  {
+    "id": "v8_mh_0551",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Chỉ tin các bài viết hợp ý mình và lờ đi mọi bằng chứng trái chiều là lỗi tư duy nào?",
+    "options": [
+      "Thiên kiến kẻ sống sót",
+      "Thiên kiến nhận thức muộn",
+      "Thiên kiến xác nhận",
+      "Thiên kiến hào quang"
+    ],
+    "answer": 2,
+    "explain": "Thiên kiến xác nhận làm ta chỉ lọc tin hợp gu mình, cãi nhau trên mạng thua vẫn thấy mình đúng."
+  },
+  {
+    "id": "v8_mh_0552",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Hai chị em ruột Lan và Mai tổng 30 tuổi, chị Lan hơn em 6 tuổi, hỏi Mai mấy tuổi?",
+    "options": [
+      "Mười tám tuổi tròn",
+      "Đúng chín tuổi chẵn",
+      "Mười lăm tuổi tròn",
+      "Mười hai tuổi chẵn"
+    ],
+    "answer": 3,
+    "explain": "Tuổi em Mai bằng (30 trừ 6) chia 2 ra 12, chia đôi rồi trừ 6 là bay màu ngay."
+  },
+  {
+    "id": "v8_mh_0553",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Đứng thuyết trình run bần bật và cứ đinh ninh cả phòng đều nhìn thấu nỗi sợ của mình là gì?",
+    "options": [
+      "Hiệu ứng đèn sân khấu",
+      "Hội chứng kẻ mạo danh",
+      "Ảo tưởng minh bạch",
+      "Ảo tưởng kiểm soát"
+    ],
+    "answer": 2,
+    "explain": "Ảo tưởng minh bạch khiến bạn tưởng ai cũng đọc được tâm trí mình, thật ra họ chỉ đang bấm điện thoại."
+  },
+  {
+    "id": "v8_mh_0554",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Sáu người họp lớp bắt tay nhau mỗi cặp đúng một lần, trừ hai người giận nhau thì có mấy cái?",
+    "options": [
+      "Đúng mười lăm cái",
+      "Đúng mười ba cái",
+      "Đúng hai mươi chín",
+      "Đúng mười bốn cái"
+    ],
+    "answer": 3,
+    "explain": "Sáu người có 15 cặp bắt tay, trừ đi 1 cặp giận nhau còn 14, ai trừ 2 là toang rồi."
+  },
+  {
+    "id": "v8_mh_0555",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Đồng nghiệp vừa làm hỏng bản báo cáo chung, bạn cười nhẹ rồi bảo bạn giỏi quá ha là ý gì?",
+    "options": [
+      "Mỉa mai chê trách ngầm",
+      "Khen ngợi tinh thần làm",
+      "Khuyên đối phương nghỉ sớm",
+      "Hỏi thăm sức khỏe chung"
+    ],
+    "answer": 0,
+    "explain": "Trong ngữ cảnh làm hỏng việc, lời khen ngược này mang hàm ý mỉa mai sâu cay, nghe mà lạnh sống lưng."
+  },
+  {
+    "id": "v8_mh_0556",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Trong tự nhiên, ở loài động vật biển nào mà chính con đực mới mang thai và sinh con?",
+    "options": [
+      "Loài cá ngựa biển",
+      "Loài cá heo xanh",
+      "Loài bạch tuộc đốm",
+      "Loài sao biển gai"
+    ],
+    "answer": 0,
+    "explain": "Cá ngựa đực có túi ấp trứng ở bụng để mang thai và sinh con, đúng chuẩn ông bố quốc dân."
+  },
+  {
+    "id": "v8_mh_0557",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Hồ bơi dài 50 mét, bơi đi rồi quay về chỗ cũ tính một vòng, vậy ba vòng dài mấy mét?",
+    "options": [
+      "Một trăm năm mươi mét",
+      "Hai trăm năm mươi mét",
+      "Hai trăm mét tròn trịa",
+      "Đúng ba trăm mét tròn"
+    ],
+    "answer": 3,
+    "explain": "Mỗi vòng gồm lượt đi lẫn về dài 100 mét nên ba vòng là 300 mét, quên lượt về là hụt hơi."
+  },
+  {
+    "id": "v8_mh_0558",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bạn đặt vé hài kịch liên tiếp từ ghế số 12 đến hết ghế 20 cùng hàng, tổng mấy vé?",
+    "options": [
+      "Tổng cộng tám vé",
+      "Tổng cộng mười vé",
+      "Tổng cộng bảy vé",
+      "Tổng cộng chín vé"
+    ],
+    "answer": 3,
+    "explain": "Đếm cả hai đầu ghế từ 12 tới 20 là 20 trừ 12 cộng 1 bằng 9 vé, trừ thẳng là thiếu ghế."
+  },
+  {
+    "id": "v8_mh_0559",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Gửi xe giờ đầu 10k, mỗi giờ sau 5k, gửi từ 8 giờ sáng tới 12 giờ trưa hết bao nhiêu?",
+    "options": [
+      "Hết đúng ba mươi nghìn",
+      "Hết hai mươi lăm nghìn",
+      "Hết đúng hai mươi nghìn",
+      "Hết ba mươi lăm nghìn"
+    ],
+    "answer": 1,
+    "explain": "Gửi 4 tiếng gồm 1 giờ đầu 10k cộng 3 giờ sau 15k là 25k, cộng đủ 4 giờ sau là hớ."
+  },
+  {
+    "id": "v8_mh_0560",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên loại quả có múi quen thuộc nào thêm dấu sắc liền biến thành thức ăn cho vật nuôi?",
+    "options": [
+      "Quả chanh thành chánh",
+      "Quả cam thành cám",
+      "Quả dưa thành dứa",
+      "Quả me thành mé"
+    ],
+    "answer": 1,
+    "explain": "Quả cam thêm dấu sắc hóa thành cám cho heo ăn, ai chọn dưa thành dứa là quên chi tiết múi."
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0081",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Mối tình mặn nồng kết thúc rõ ràng mau quên hơn mối tình mập mờ chưa ngỏ lời vì sao?",
+    "options": [
+      "Mối tình mập mờ sâu đậm hơn",
+      "Não ghi nhớ việc dang dở hơn",
+      "Não thích lưu giữ chuyện đau buồn",
+      "Tim tự động xóa ký ức đẹp"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng Zeigarnik khiến não nhớ mãi việc dang dở, nên tình mập mờ hành bạn khổ hơn cả chia tay."
+  },
+  {
+    "id": "v8_mh_0082",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cảm xúc hờn giận vu vơ khi đổi dấu ngã thành dấu nặng sẽ hóa thành động từ nào?",
+    "options": [
+      "Từ dội trong dội nước",
+      "Từ đội trong đội nón",
+      "Từ nghẹn trong nghẹn lời",
+      "Từ giận trong giận dữ"
+    ],
+    "answer": 0,
+    "explain": "Chữ dỗi đổi dấu ngã sang nặng thành dội, dỗ chậm một nhịp là hứng trọn gáo nước lạnh."
+  },
+  {
+    "id": "v8_mh_0083",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nếu phân loại nghiêm ngặt theo thực vật học, loại trái cây nào chung nhóm quả với cà chua?",
+    "options": [
+      "Trái chuối chín vàng",
+      "Trái dâu tây Đà Lạt",
+      "Trái mâm xôi chín mọng",
+      "Trái táo đỏ nhập khẩu"
+    ],
+    "answer": 0,
+    "explain": "Chuối và cà chua đều là quả mọng thật, còn dâu tây nghe tên sang vậy chứ lại bị loại thẳng."
+  },
+  {
+    "id": "v8_mh_0084",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Quán bán ly nhỏ 25k, ly vừa 45k, ly lớn 50k thì vai trò thật của ly vừa là gì?",
+    "options": [
+      "Gánh doanh thu chính cho quán",
+      "Giảm tải đơn cho nhân viên",
+      "Phục vụ khách thích tiết kiệm",
+      "Đẩy khách chốt mua ly lớn"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng mồi nhử dùng ly vừa giá chát khiến ly lớn trông cực hời, thế là ví bạn tự mở."
+  },
+  {
+    "id": "v8_mh_0085",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Buộc bóng bay heli vào sàn ô tô đóng kín, khi xe đột ngột tăng tốc bóng nghiêng hướng nào?",
+    "options": [
+      "Nghiêng về phía trước xe",
+      "Ngả mạnh về phía sau xe",
+      "Đứng thẳng như chưa chạy",
+      "Lắc mạnh sang hai bên cửa"
+    ],
+    "answer": 0,
+    "explain": "Quán tính dồn khí nặng ra sau tạo áp suất đẩy bóng heli nhẹ lao tới trước, ngược hẳn trực giác."
+  },
+  {
+    "id": "v8_mh_0086",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tuấn rủ năm bạn đi karaoke hết 600k, khao Tuấn rồi chia đều thì mỗi bạn còn lại trả bao nhiêu?",
+    "options": [
+      "Một trăm nghìn đồng",
+      "Một trăm hai mươi nghìn",
+      "Một trăm năm mươi nghìn",
+      "Một trăm hai mươi lăm nghìn"
+    ],
+    "answer": 1,
+    "explain": "Tổng sáu người nhưng trừ Tuấn còn đúng năm bạn chia 600k ra 120k, đừng đếm sót chủ xị."
+  },
+  {
+    "id": "v8_mh_0087",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nếu đo chuẩn theo lượng mưa hàng năm, nơi nào trên Trái Đất mới giữ ngôi vương sa mạc rộng nhất?",
+    "options": [
+      "Sa mạc cát Sahara",
+      "Lục địa Nam Cực",
+      "Vùng hoang mạc Gobi",
+      "Vùng biển Bắc Cực"
+    ],
+    "answer": 1,
+    "explain": "Nam Cực là sa mạc cực lớn nhất thế giới do gần như không mưa, Sahara đành ngậm ngùi về nhì."
+  },
+  {
+    "id": "v8_mh_0088",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Chê ai đó quá nóng vội, tự ý làm trước khi có kế hoạch chính thức thì dùng thành ngữ nào?",
+    "options": [
+      "Nước đến chân mới nhảy",
+      "Ăn cơm nhà vác tù và",
+      "Cầm đèn chạy trước ô tô",
+      "Đứng núi này trông núi nọ"
+    ],
+    "answer": 2,
+    "explain": "Cầm đèn chạy trước ô tô chỉ kiểu vội vàng vượt mặt quy trình, dễ bị sếp gọi lên uống trà."
+  },
+  {
+    "id": "v8_mh_0089",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Hai khách gặp tiệm hai thợ cắt mỗi đầu 20 phút nhưng chỉ có một ghế thì tổng mất bao lâu?",
+    "options": [
+      "Đúng hai mươi phút",
+      "Đúng mười phút tròn",
+      "Đúng bốn mươi phút",
+      "Đúng ba mươi lăm phút"
+    ],
+    "answer": 2,
+    "explain": "Chỉ có một ghế nên phải cắt nối tiếp mất 40 phút, hai thợ giỏi đành đứng nhìn nhau chơi."
+  },
+  {
+    "id": "v8_mh_0090",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Một nhà có hai ông nội, ba người cha và ba con trai ruột thịt thì ít nhất mấy người nam?",
+    "options": [
+      "Đúng 8 người nam giới",
+      "Đúng 5 người nam giới",
+      "Đúng 3 người nam giới",
+      "Đúng 4 người nam giới"
+    ],
+    "answer": 3,
+    "explain": "Xếp thẳng bốn đời cụ ông cha con là đủ hai ông nội, ba cha, ba con, cộng vội là sập bẫy."
+  },
+  {
+    "id": "v8_mh_0091",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Sinh đúng ngày 29/2 năm 2096 thì lần tiếp theo lịch dương xuất hiện lại ngày 29/2 là năm nào?",
+    "options": [
+      "Vào đúng năm 2100",
+      "Vào đúng năm 2104",
+      "Vào đúng năm 2102",
+      "Vào đúng năm 2108"
+    ],
+    "answer": 1,
+    "explain": "Năm tròn thế kỷ 2100 không chia hết cho 400 nên không nhuận, bé phải đợi tám năm mới thổi nến."
+  },
+  {
+    "id": "v8_mh_0092",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Muốn nói cuộc tranh cãi cuối cùng đã có kết quả rõ ràng, cách viết nào đúng chính tả từ điển?",
+    "options": [
+      "Mọi việc đã ngả ngủ",
+      "Mọi việc đã ngã ngủ",
+      "Mọi việc đã ngã ngũ",
+      "Mọi việc đã ngả ngũ"
+    ],
+    "answer": 2,
+    "explain": "Chuẩn từ điển là ngã ngũ với hai dấu ngã, ai viết ngã ngủ là tự cho vụ án đi ngủ luôn."
+  },
+  {
+    "id": "v8_mh_0093",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Áo lỡ dính vệt cà phê vào văn phòng bạn ngỡ ai cũng soi, tâm lý học giải thích thế nào?",
+    "options": [
+      "Đồng nghiệp cực hay soi mói",
+      "Vết bẩn rất dễ gây chú ý",
+      "Người ngoài thường nhớ rất dai",
+      "Thật ra chẳng mấy ai nhìn"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng tiêu điểm khiến bạn tự đặt mình giữa sân khấu, thật ra ai cũng bận lo phần họ thôi."
+  },
+  {
+    "id": "v8_mh_0094",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Hoa tặng crush 20k mỗi bông, từ bông thứ 11 giảm còn 15k thì mua 12 bông hết bao nhiêu?",
+    "options": [
+      "Hết đúng 180 nghìn",
+      "Hết đúng 240 nghìn",
+      "Hết đúng 230 nghìn",
+      "Hết đúng 225 nghìn"
+    ],
+    "answer": 2,
+    "explain": "Mười bông đầu 200k cộng hai bông sau 30k là 230k, tính nhầm 180k là thiếu tiền trước mặt crush."
+  },
+  {
+    "id": "v8_mh_0095",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Suất buffet lẩu giá 300k được giảm 20% rồi mới cộng 10% thuế VAT thì bạn phải trả bao nhiêu?",
+    "options": [
+      "Trả đúng 270 nghìn",
+      "Trả đúng 264 nghìn",
+      "Trả đúng 240 nghìn",
+      "Trả đúng 260 nghìn"
+    ],
+    "answer": 1,
+    "explain": "Giảm 20% còn 240k rồi cộng 10% VAT thành 264k, ai trừ nhẩm thành 270k là tự bo thêm cho quán."
+  },
+  {
+    "id": "v8_mh_0096",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Thứ dân văn phòng chờ cuối tháng nếu bỏ một chữ cái cuối sẽ thành con vật trơn tuột nào?",
+    "options": [
+      "Con rắn hổ mang",
+      "Con cá chạch",
+      "Con lươn đồng",
+      "Con cá trê đen"
+    ],
+    "answer": 2,
+    "explain": "Chữ lương bỏ chữ g cuối thành lươn, sếp hứa tăng lương mà mãi chưa thấy là hóa lươn luôn."
+  },
+  {
+    "id": "v8_mh_0097",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Chuyện ở lại công ty làm thêm giờ buổi tối nếu đem nói lái chuẩn vần sẽ thành cụm từ nào?",
+    "options": [
+      "Cụm từ ta căng",
+      "Cụm từ ca tụng",
+      "Cụm từ tăng cân",
+      "Cụm từ căng não"
+    ],
+    "answer": 0,
+    "explain": "Tăng ca đảo vần thành ta căng cực chuẩn, làm thêm giờ nhiều quá thì đầu óc căng như dây đàn."
+  },
+  {
+    "id": "v8_mh_0098",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Thuê áo dài phí 200k kèm cọc 300k đưa tờ 500k, lúc trả áo nguyên vẹn tiệm hoàn bao nhiêu?",
+    "options": [
+      "Hoàn lại 100 nghìn",
+      "Hoàn lại 200 nghìn",
+      "Hoàn lại 500 nghìn",
+      "Hoàn lại 300 nghìn"
+    ],
+    "answer": 3,
+    "explain": "Phí thuê 200k đã trả đủ trong tờ 500k rồi nên tiệm hoàn trọn 300k cọc, trừ thêm nữa là lỗ nặng."
+  },
+  {
+    "id": "v8_mh_0099",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Bàn ăn tròn đánh số ghế liên tiếp cách đều từ 1, ghế 4 đối diện ghế 9 có mấy ghế?",
+    "options": [
+      "Tổng cộng 12 chiếc ghế",
+      "Tổng cộng 13 chiếc ghế",
+      "Tổng cộng 14 chiếc ghế",
+      "Tổng cộng 10 chiếc ghế"
+    ],
+    "answer": 3,
+    "explain": "Từ ghế 4 tới 9 là nửa vòng gồm năm khoảng, nhân đôi ra đúng 10 ghế, cộng bừa 13 là sai."
+  },
+  {
+    "id": "v8_mh_0100",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Chữ gọi người đàn ông kết hôn cùng mình chỉ cần bỏ một chữ cái cuối sẽ hóa con vật nào?",
+    "options": [
+      "Con chồn nâu",
+      "Con chó mực",
+      "Con chuột đồng",
+      "Con mèo mướp"
+    ],
+    "answer": 0,
+    "explain": "Chữ chồng bỏ chữ g cuối liền thành chồn, chị em nhớ giữ kỹ kẻo ông xã hóa chồn chạy mất."
+  }
+]

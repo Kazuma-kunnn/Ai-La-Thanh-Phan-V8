@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0041",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Săn đơn 0 đồng phí ship 30k, áp mã giảm 15k và hoàn 5k xu, đưa shipper bao nhiêu tiền?",
+    "options": [
+      "Đúng 10 nghìn tiền mặt",
+      "Đúng 15 nghìn đồng",
+      "Đúng 20 nghìn tiền mặt",
+      "Miễn phí không đồng"
+    ],
+    "answer": 1,
+    "explain": "Hoàn xu cộng ví sau khi nhận nên vẫn trả 15 nghìn, đúng bẫy 0 đồng hút máu dân săn sale."
+  },
+  {
+    "id": "v8_mh_0042",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Kệ gỗ méo xẹo được chủ nhân định giá cao hơn hàng mẫu vì tự tay lắp, hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng sở hữu",
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng IKEA",
+      "Hiệu ứng chim mồi"
+    ],
+    "answer": 2,
+    "explain": "Hiệu ứng IKEA khiến người tự lắp nâng khống giá trị món đồ, kệ méo xẹo vẫn khen đẹp xuất sắc."
+  },
+  {
+    "id": "v8_mh_0043",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Phòng 3 triệu chia 3, một bạn đi để lại 500k trừ tiền phòng, mỗi người ở lại đóng bao nhiêu?",
+    "options": [
+      "Mỗi bạn đúng 1 triệu đồng",
+      "Mỗi bạn đúng 1 triệu rưỡi",
+      "Mỗi bạn góp 750 nghìn đồng",
+      "Mỗi bạn góp 1 triệu 250k"
+    ],
+    "answer": 3,
+    "explain": "Trừ 500k cọc còn 2 triệu rưỡi chia đôi ra 1 triệu 250k, tưởng lời ai ngờ vẫn gánh thêm 250k."
+  },
+  {
+    "id": "v8_mh_0044",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Chấm crush điểm tuyệt đối từ thông minh đến tử tế chỉ vì ngoại hình quá đẹp, hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng cầu treo",
+      "Hiệu ứng Pygmalion",
+      "Hiệu ứng hào quang",
+      "Hiệu ứng quen thuộc"
+    ],
+    "answer": 2,
+    "explain": "Hiệu ứng hào quang khiến một nét đẹp lấn át mọi đánh giá, crush xinh là tự động mù màu cờ đỏ."
+  },
+  {
+    "id": "v8_mh_0045",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Nhóm 4 người ăn buffet 250k/người đi 4 tính 3, thừa 3 lạng phạt 50k/lạng, tổng trả bao nhiêu?",
+    "options": [
+      "Tổng đúng 800 nghìn đồng",
+      "Tổng đúng 1 triệu 150 nghìn",
+      "Tổng đúng 750 nghìn đồng",
+      "Tổng đúng 900 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Ba suất hết 750k cộng 150k tiền phạt thành 900k, mắt to hơn bụng nên ăn buffet thành ăn phạt."
+  },
+  {
+    "id": "v8_mh_0046",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Trong lúc làm vườn có hành động nhổ gốc gọi là bứng chanh, nói lái giữ nguyên thanh ra món gì?",
+    "options": [
+      "Món bánh trứng",
+      "Món bánh chưng",
+      "Món bánh tráng",
+      "Món bánh đậu xanh"
+    ],
+    "answer": 1,
+    "explain": "Bứng chanh đổi vần ưng với anh giữ nguyên thanh sắc ngang thành bánh chưng, làm vườn xong thèm Tết ngang."
+  },
+  {
+    "id": "v8_mh_0047",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nổi tiếng nắng ấm ít tuyết nhưng trên quả địa cầu, thành phố nào lại gần Bắc Cực hơn New York?",
+    "options": [
+      "Thủ đô Rome nước Ý",
+      "Thủ đô Seoul Hàn Quốc",
+      "Thủ đô Tokyo Nhật Bản",
+      "Thủ đô Athens Hy Lạp"
+    ],
+    "answer": 0,
+    "explain": "Rome vĩ độ 41,9 Bắc cao hơn New York 40,7 nhưng ấm nhờ dòng Gulf Stream, bản đồ lật kèo cực gắt."
+  },
+  {
+    "id": "v8_mh_0048",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Chị Hằng là nữ nói: mẹ ruột bé là con gái ruột duy nhất của mẹ ruột tôi, bé là ai?",
+    "options": [
+      "Chính bản thân chị Hằng",
+      "Em gái ruột của Hằng",
+      "Cháu gái ruột của Hằng",
+      "Con ruột của chị Hằng"
+    ],
+    "answer": 3,
+    "explain": "Con gái ruột duy nhất của mẹ Hằng chính là Hằng, nên bé là con ruột Hằng, não xoắn thành bím luôn."
+  },
+  {
+    "id": "v8_mh_0049",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Đi ăn cùng hội bạn khuyên nhau đừng quá cứng nhắc tiểu tiết hình thức, từ nào đúng chính tả?",
+    "options": [
+      "Đừng câu lệ",
+      "Đừng câu nệ",
+      "Đừng câu lề",
+      "Đừng câu nề"
+    ],
+    "answer": 1,
+    "explain": "Từ điển chuẩn là câu nệ nghĩa là chấp tiểu tiết cứng nhắc, viết câu lệ là dính ngay bẫy lờ nờ."
+  },
+  {
+    "id": "v8_mh_0050",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Túi hiệu càng tăng giá khách lại càng tranh mua để khoe đẳng cấp, kinh tế học gọi là gì?",
+    "options": [
+      "Hàng hóa Giffen",
+      "Hàng hóa thứ cấp",
+      "Hàng hóa Veblen",
+      "Hàng hóa thay thế"
+    ],
+    "answer": 2,
+    "explain": "Hàng hóa Veblen càng đắt càng kích thích nhu cầu khoe đẳng cấp, ví mỏng đứng nhìn chỉ biết thở dài."
+  },
+  {
+    "id": "v8_mh_0051",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Đồng hồ kim đang chỉ 1 giờ 15 nhưng chạy ngược đúng tốc độ, sau 3 tiếng rưỡi chỉ mấy giờ?",
+    "options": [
+      "Đúng 10 giờ 45 phút",
+      "Đúng 4 giờ 45 phút",
+      "Đúng 9 giờ 15 phút",
+      "Đúng 9 giờ 45 phút"
+    ],
+    "answer": 3,
+    "explain": "Từ 1 giờ 15 lùi 3 tiếng còn 10 giờ 15, trừ tiếp 30 phút ra 9 giờ 45, não quay ngược."
+  },
+  {
+    "id": "v8_mh_0052",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đổ 4 lít xăng xe máy 100k, giá tăng 20% rồi giảm 20% mức mới, nay đổ 4 lít bao nhiêu?",
+    "options": [
+      "Hết đúng 100 nghìn đồng",
+      "Hết đúng 104 nghìn đồng",
+      "Hết đúng 96 nghìn đồng",
+      "Hết đúng 98 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "100k tăng 20% thành 120k rồi giảm 20% của 120k còn 96k, tưởng hòa vốn ai dè lời được cốc trà đá."
+  },
+  {
+    "id": "v8_mh_0053",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Trong bốn chữ thiên nhiên sau, chữ nào chỉ cần bỏ dấu sắc sẽ hóa thành món ăn làm từ bột?",
+    "options": [
+      "Chữ suối",
+      "Chữ núi",
+      "Chữ sóng",
+      "Chữ nắng"
+    ],
+    "answer": 1,
+    "explain": "Chữ núi bỏ dấu sắc biến ngay thành nui xào bò thơm phức, đi leo núi xong ăn nui là chuẩn bài."
+  },
+  {
+    "id": "v8_mh_0054",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Trong bốn loài vật sau, tên con nào đổi phụ âm đầu sang chữ T liền hóa thành một loại quả?",
+    "options": [
+      "Con cáo",
+      "Con kiến",
+      "Con mèo",
+      "Con gấu"
+    ],
+    "answer": 0,
+    "explain": "Chữ cáo đổi phụ âm đầu C sang T thành quả táo giòn rụm, còn mèo sang T là tèo thật luôn."
+  },
+  {
+    "id": "v8_mh_0055",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Quán ăn mới tung món hải sản lạ tên cua chanh, đem nói lái chuẩn vần sẽ ra món Việt nào?",
+    "options": [
+      "Món canh chua",
+      "Món canh cua",
+      "Món cháo nghêu",
+      "Món chả chiên"
+    ],
+    "answer": 0,
+    "explain": "Cua chanh đổi vần ua với anh giữ nguyên thanh ngang ra canh chua, nghe xong đói bụng muốn bưng bát."
+  },
+  {
+    "id": "v8_mh_0056",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Dùng đúng 4 nhát cắt thẳng trên mặt bánh pizza phẳng và không dịch chuyển bánh, được tối đa mấy miếng?",
+    "options": [
+      "Tối đa 8 miếng bánh",
+      "Tối đa 11 miếng bánh",
+      "Tối đa 12 miếng bánh",
+      "Tối đa 16 miếng bánh"
+    ],
+    "answer": 1,
+    "explain": "Bốn nhát cắt lệch tâm nhau tạo tối đa 1+1+2+3+4 bằng 11 miếng, cắt qua tâm 8 miếng là quá hiền."
+  },
+  {
+    "id": "v8_mh_0057",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Thạch gelatin trộn dứa nấu chín thì đông ngon, nhưng trộn dứa tươi lại chảy nước không đông, vì sao?",
+    "options": [
+      "Axit dứa tươi làm tan thạch",
+      "Đường dứa tươi ngăn kết đông",
+      "Nước dứa tươi làm loãng thạch",
+      "Enzyme dứa tươi cắt đứt đạm"
+    ],
+    "answer": 3,
+    "explain": "Dứa tươi chứa enzyme bromelain cắt đứt chuỗi đạm gelatin, nấu chín mới hủy được nó, bếp hóa học cực gắt."
+  },
+  {
+    "id": "v8_mh_0058",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Người xưa ví tình bạn bậc quân tử nhạt như nước, câu nói này thực chất mang hàm ý gì?",
+    "options": [
+      "Trong sáng không vụ lợi",
+      "Nhạt nhẽo hời hợt dễ tan",
+      "Lạnh lùng ít khi giúp nhau",
+      "Chỉ chơi xã giao ngoài mặt"
+    ],
+    "answer": 0,
+    "explain": "Nước trong không vị nhưng uống mãi không chán, ví tình bạn bền lâu không vụ lợi, khỏi lo bị chê nhạt."
+  },
+  {
+    "id": "v8_mh_0059",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Ba cửa một giải, bạn chọn xong MC biết chỗ mở một cửa rỗng, đổi cửa xác suất thắng bao nhiêu?",
+    "options": [
+      "Xác suất thắng 2/3",
+      "Xác suất thắng 1/2",
+      "Xác suất thắng 1/3",
+      "Xác suất thắng 3/4"
+    ],
+    "answer": 0,
+    "explain": "Nghịch lý Monty Hall chỉ ra ban đầu dễ chọn sai 2/3 nên đổi cửa thắng 2/3, bảo thủ là toang ngay."
+  },
+  {
+    "id": "v8_mh_0060",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đi gym giảm cân với thanh đòn nặng 20kg, gắn mỗi bên hai bánh 5kg, tổng khối lượng bao nhiêu?",
+    "options": [
+      "Tổng nặng đúng 30 kg",
+      "Tổng nặng đúng 20 kg",
+      "Tổng nặng đúng 40 kg",
+      "Tổng nặng đúng 50 kg"
+    ],
+    "answer": 2,
+    "explain": "Thanh đòn 20kg cộng hai bên mỗi bên 10kg bằng 40kg, quên tính một bên là tạ đè sập mặt ngay."
+  }
+]

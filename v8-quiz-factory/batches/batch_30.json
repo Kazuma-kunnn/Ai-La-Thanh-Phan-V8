@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0581",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Mua bàn học gấp 160k bán 120k, sau mua lại 150k rồi bán 210k, tổng kết lãi bao nhiêu?",
+    "options": [
+      "Lỗ ngược 10 nghìn",
+      "Lãi hẳn 50 nghìn",
+      "Lãi thêm 60 nghìn",
+      "Lãi đúng 20 nghìn"
+    ],
+    "answer": 3,
+    "explain": "Tổng chi 310k thu về 330k nên lãi đúng 20k; tính ra lỗ 10k thì đừng đi buôn kẻo bay vốn!"
+  },
+  {
+    "id": "v8_mh_0582",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Từ hai đầu 220km hướng vào nhau, xe đỏ 40km/h chạy lúc 7h, xe xanh 50km/h lúc 8h, mấy giờ gặp?",
+    "options": [
+      "Lúc 9 giờ 30 phút",
+      "Lúc 9 giờ đúng",
+      "Lúc 10 giờ đúng",
+      "Lúc 10 giờ 30 phút"
+    ],
+    "answer": 2,
+    "explain": "Đến 8h còn 180km, chia tổng vận tốc 90km/h mất 2 giờ nên gặp 10h; cộng vào 7h là toang ngay!"
+  },
+  {
+    "id": "v8_mh_0583",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thấy rõ đồng nghiệp chấm KPI cảm tính nhưng tin mình cực khách quan, đây là hiệu ứng gì?",
+    "options": [
+      "Điểm mù thiên kiến",
+      "Hiệu ứng hào quang",
+      "Thiên kiến xác nhận",
+      "Ảo tưởng kiểm soát"
+    ],
+    "answer": 0,
+    "explain": "Điểm mù thiên kiến (Bias Blind Spot) khiến ta dễ soi lỗi người nhưng mù lỗi mình; chuẩn văn mẫu công sở!"
+  },
+  {
+    "id": "v8_mh_0584",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên loài cây quen thuộc nào thêm một dấu sắc liền biến thành tâm trạng bực bội muốn nổi quạu?",
+    "options": [
+      "Cây sung",
+      "Cây thông",
+      "Cây cau",
+      "Cây cam"
+    ],
+    "answer": 2,
+    "explain": "Cây cau thêm dấu sắc thành cáu là bực bội; chọn cây sung chắc định mang súng bắn bảng điểm!"
+  },
+  {
+    "id": "v8_mh_0585",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Rút hết bộ bài 52 lá úp kín cho 52 người, cơ hội trúng Át bích của người cuối thế nào?",
+    "options": [
+      "Cao hơn nhiều người đầu",
+      "Thấp hơn nhiều người đầu",
+      "Chỉ còn một nửa thôi",
+      "Bằng hệt người rút đầu"
+    ],
+    "answer": 3,
+    "explain": "Do tính đối xứng xác suất không hoàn lại, mọi lượt đều đúng 1/52; chen rút trước cũng chẳng hên hơn!"
+  },
+  {
+    "id": "v8_mh_0586",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cày cả năm tậu xe mới, chạy đúng hai tuần lại thấy nhạt nhẽo như cũ, đây là hiệu ứng gì?",
+    "options": [
+      "Hối tiếc người mua",
+      "Thích ứng khoái lạc",
+      "Thiên kiến hiện trạng",
+      "Hiệu ứng Diderot"
+    ],
+    "answer": 1,
+    "explain": "Thích ứng khoái lạc (Hedonic Treadmill) kéo niềm vui về mức cũ rất nhanh; chỉ có nợ trả góp là bền!"
+  },
+  {
+    "id": "v8_mh_0587",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chảo cơm gà xối mỡ chứa tối đa 2 miếng, chiên 2 mặt mất 2 phút/mặt, xong 3 miếng nhanh nhất?",
+    "options": [
+      "Đúng 6 phút tròn",
+      "Đúng 8 phút tròn",
+      "Đúng 12 phút tròn",
+      "Đúng 10 phút tròn"
+    ],
+    "answer": 0,
+    "explain": "Chiên 3 lượt (A1-B1, A2-C1, B2-C2) mất đúng 6 phút; ai tính 8 phút mở quán chắc lỗ sạch tiền dầu!"
+  },
+  {
+    "id": "v8_mh_0588",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Đồ uống quen mặt nào chỉ cần đổi dấu hỏi sang dấu sắc liền ra hành động chắp tay khấn lạy?",
+    "options": [
+      "Nước bưởi",
+      "Trà vải",
+      "Rượu bổ",
+      "Nước ổi"
+    ],
+    "answer": 1,
+    "explain": "Trà vải đổi dấu hỏi sang sắc ra vái là chắp tay lạy; ai uống cốc này xong xin vái cả nón!"
+  },
+  {
+    "id": "v8_mh_0589",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Gói chụp ảnh thẻ giá 50k, tiệm tăng 20% dịp lễ rồi giảm 20% trên giá đó, bạn trả bao nhiêu?",
+    "options": [
+      "Đúng 50 nghìn đồng",
+      "Đúng 52 nghìn đồng",
+      "Đúng 46 nghìn đồng",
+      "Đúng 48 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "50k tăng 20% lên 60k, giảm 20% trừ 12k nên còn đúng 48k; tưởng huề 50k là tính nhầm phần trăm!"
+  },
+  {
+    "id": "v8_mh_0590",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Nạp thẻ giữ xe dùng hết 60k gửi ngày 3k/lượt và 60k gửi đêm 6k/lượt, trung bình mỗi lượt mấy nghìn?",
+    "options": [
+      "Đúng 4 nghìn đồng",
+      "Đúng 4,5 nghìn đồng",
+      "Đúng 5 nghìn đồng",
+      "Đúng 4,2 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Tổng 120k gửi được 30 lượt (20 ngày, 10 đêm) nên bình quân 4k; cộng đôi chia hai là dính bẫy!"
+  },
+  {
+    "id": "v8_mh_0591",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Mùi thơm đặc trưng bốc lên khi mưa rơi xuống nền đất khô thực chất chủ yếu đến từ thứ gì?",
+    "options": [
+      "Hơi nước tinh khiết",
+      "Khoáng chất bị hòa tan",
+      "Hợp chất từ vi khuẩn",
+      "Phấn hoa đọng trên đất"
+    ],
+    "answer": 2,
+    "explain": "Mùi Petrichor chủ yếu từ Geosmin do vi khuẩn đất tiết ra; tưởng lãng mạn hóa ra hít hương vi khuẩn!"
+  },
+  {
+    "id": "v8_mh_0592",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Gửi bản thiết kế tâm huyết, khách im lặng hồi lâu rồi nhắn 'Cũng được đấy', hàm ý thường là gì?",
+    "options": [
+      "Rất hài lòng tuyệt đối",
+      "Chốt ngay không cần sửa",
+      "Xuất sắc vượt kỳ vọng",
+      "Tạm ổn nhưng chưa ưng"
+    ],
+    "answer": 3,
+    "explain": "Phó từ 'cũng' hạ tông lời khen thành tạm ổn chứ chưa ưng; chuẩn bị mở máy sửa bản v99 thôi!"
+  },
+  {
+    "id": "v8_mh_0593",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Chỉ một người ăn miếng bánh cuối, chỉ một người nói thật: An bảo Chi, Bình và Chi chối, ai ăn?",
+    "options": [
+      "Thủ phạm là bạn An",
+      "Thủ phạm là bạn Bình",
+      "Thủ phạm là bạn Chi",
+      "Chưa đủ dữ kiện kết luận"
+    ],
+    "answer": 1,
+    "explain": "An hay Chi ăn đều có 2 câu thật; chỉ Bình ăn mới đúng 1 câu thật là Chi, bắt quả tang Bình!"
+  },
+  {
+    "id": "v8_mh_0594",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cụm từ công sở nào khi nói lái sẽ biến thành lời than vãn rằng bản thân mình đang căng?",
+    "options": [
+      "Tan ca",
+      "Làm thêm",
+      "Chạy sô",
+      "Tăng ca"
+    ],
+    "answer": 3,
+    "explain": "Tăng ca đổi vần 'ăng' và 'a' thành 'ta căng', đúng chuẩn tâm trạng dân văn phòng ngồi đến tối mịt!"
+  },
+  {
+    "id": "v8_mh_0595",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Hoa hướng dương 20k một bông, mua 3 tặng 1, muốn lấy đủ bó 12 bông phải trả bao nhiêu?",
+    "options": [
+      "Đúng 180 nghìn đồng",
+      "Đúng 160 nghìn đồng",
+      "Đúng 200 nghìn đồng",
+      "Đúng 240 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Cứ 4 bông trả tiền 3 bông (60k), nên 12 bông cần 3 lượt là 180k; trả 160k chỉ được 10 bông!"
+  },
+  {
+    "id": "v8_mh_0596",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Một loài thú đẻ trứng ở Úc hoàn toàn không có núm vú, vậy nó cho con uống sữa kiểu gì?",
+    "options": [
+      "Mớm sữa bằng chiếc mỏ",
+      "Chứa sữa sẵn trong trứng",
+      "Tiết sữa qua da bụng",
+      "Hòa sữa vào nước suối"
+    ],
+    "answer": 2,
+    "explain": "Thú mỏ vịt (bộ Đơn huyệt) tiết sữa qua da bụng cho con liếm như mồ hôi; tạo hóa thiết kế quá dị!"
+  },
+  {
+    "id": "v8_mh_0597",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Khoản thu nhập tuổi già nào khi nói lái sẽ biến thành cụm từ mang nghĩa giữ lại mùi thơm?",
+    "options": [
+      "Lương hưu",
+      "Tiền thưởng",
+      "Lương cứng",
+      "Bảo hiểm"
+    ],
+    "answer": 0,
+    "explain": "Lương hưu tráo vần 'ương' và 'ưu' thành 'lưu hương' là giữ mùi thơm; về hưu vẫn thơm phức luôn!"
+  },
+  {
+    "id": "v8_mh_0598",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Giữa loạt từ dễ sập bẫy dấu hỏi ngã sau, duy nhất từ nào viết đúng chuẩn từ điển tiếng Việt?",
+    "options": [
+      "Mâu thuẩn",
+      "Vững chãi",
+      "Nhủng nhiễu",
+      "Trì hoản"
+    ],
+    "answer": 1,
+    "explain": "Chỉ 'vững chãi' viết đúng; ba từ kia là mâu thuẫn, nhũng nhiễu và trì hoãn, dính bẫy là trả chữ cho cô!"
+  },
+  {
+    "id": "v8_mh_0599",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Công ty cho nghỉ lễ liên tiếp từ đầu ngày 28/4 đến hết 3/5, tổng cộng bạn nghỉ mấy ngày?",
+    "options": [
+      "Đúng 5 ngày tròn",
+      "Đúng 7 ngày tròn",
+      "Đúng 6 ngày tròn",
+      "Đúng 8 ngày tròn"
+    ],
+    "answer": 2,
+    "explain": "Tháng 4 chỉ có 30 ngày nên từ 28/4 đến hết 3/5 đúng 6 ngày; đếm ngày 31/4 là quên đi làm!"
+  },
+  {
+    "id": "v8_mh_0600",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Mỗi sáng tiêu 50k mua đồ vặt tưởng nhỏ, cuối năm bay hơn 18 triệu, tài chính gọi là gì?",
+    "options": [
+      "Chi phí cơ hội",
+      "Hiệu ứng Latte",
+      "Lạm phát lối sống",
+      "Bẫy chi phí chìm"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng Latte (Latte Factor) chỉ khoản chi nhỏ hằng ngày cộng dồn cực lớn; ví thủng vì đồ vặt đấy!"
+  }
+]

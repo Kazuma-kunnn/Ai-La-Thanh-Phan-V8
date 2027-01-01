@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0661",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ nào chỉ cảm xúc dịu dàng nhưng thêm dấu hỏi lại thành thứ sếp hay hứa cuối năm?",
+    "options": [
+      "Chữ nghiện thành nghiển",
+      "Chữ thương thành thưởng",
+      "Chữ khát khao thành khảo",
+      "Chữ mong ngóng thành mổng"
+    ],
+    "answer": 1,
+    "explain": "Từ thương thêm dấu hỏi thành thưởng tết cuối năm, sếp hứa cực ngọt nhưng nhận được hay không còn tùy."
+  },
+  {
+    "id": "v8_mh_0662",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Khi mới lắp ráp xong năm 1886, bức tượng cầm đuốc nổi tiếng ở Mỹ thực chất mang màu gì?",
+    "options": [
+      "Màu nâu đỏ ánh kim",
+      "Màu xanh ngọc bích",
+      "Màu xám bạc lạnh lẽo",
+      "Màu vàng ròng chói mắt"
+    ],
+    "answer": 0,
+    "explain": "Tượng làm bằng đồng nên gốc nâu đỏ, oxy hóa thành lớp patina xanh chứ không phải thợ sơn nhầm đâu."
+  },
+  {
+    "id": "v8_mh_0663",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Đồng hồ chỉ gõ đúng số giờ, bỏ qua nửa giờ, từ 1 giờ đến hết 12 giờ kêu mấy tiếng?",
+    "options": [
+      "Tổng cộng 66 tiếng chuông",
+      "Tổng cộng 72 tiếng chuông",
+      "Tổng cộng 78 tiếng chuông",
+      "Tổng cộng 84 tiếng chuông"
+    ],
+    "answer": 2,
+    "explain": "Cộng dồn từ 1 đến 12 ra đúng 78 tiếng, ai chọn 72 chắc là đếm thiếu giờ ngủ trưa rồi."
+  },
+  {
+    "id": "v8_mh_0664",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Xét theo tiêu chuẩn lượng mưa cực thấp mỗi năm, nơi nào thực sự là sa mạc lớn nhất Trái Đất?",
+    "options": [
+      "Hoang mạc cát Sahara",
+      "Lục địa Châu Nam Cực",
+      "Hoang mạc đá Gobi",
+      "Vùng cát Ả Rập rộng lớn"
+    ],
+    "answer": 1,
+    "explain": "Sa mạc tính theo lượng giáng thủy cực thấp nên Châu Nam Cực đứng đầu, cứ nghĩ có cát là ăn bẫy."
+  },
+  {
+    "id": "v8_mh_0665",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bình lọc nước cứ 4 tháng thay lõi, lắp mới ngày 1 tháng 1 thì cả năm đó thay mấy lần?",
+    "options": [
+      "Thay đúng 3 lần lõi",
+      "Thay đúng 4 lần lõi",
+      "Thay đúng 1 lần lõi",
+      "Thay đúng 2 lần lõi"
+    ],
+    "answer": 3,
+    "explain": "Lắp ngày 1 tháng 1 nên chỉ thay vào đầu tháng 5 và tháng 9, lấy 12 chia 4 là sập bẫy."
+  },
+  {
+    "id": "v8_mh_0666",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Công cụ nào dùng để bắt chuột nhưng đổi dấu ngã sang dấu nặng lại thành hành động sai trái?",
+    "options": [
+      "Cái đũa đổi thành đụa",
+      "Cái bẫy đổi thành bậy",
+      "Cái phễu đổi thành phệu",
+      "Cái dũa đổi thành dụa"
+    ],
+    "answer": 1,
+    "explain": "Cái bẫy đổi dấu ngã sang nặng thành bậy, cẩn thận đừng nói bậy trên sóng kẻo bay kênh luôn đấy."
+  },
+  {
+    "id": "v8_mh_0667",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lo mình sẽ trượt phỏng vấn nên vào phòng run bần bật và trượt thật là rơi vào hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng người ngoài cuộc",
+      "Hiệu ứng hào quang tỏa sáng",
+      "Lời tiên tri tự ứng nghiệm",
+      "Thiên kiến xác nhận niềm tin"
+    ],
+    "answer": 2,
+    "explain": "Lời tiên tri tự ứng nghiệm khiến nỗi lo phá hỏng màn thể hiện, đúng kiểu tự biên tự diễn luôn."
+  },
+  {
+    "id": "v8_mh_0668",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Quán cao lầu tăng giá 20% dịp lễ, qua lễ giảm 20% từ giá lễ thì giá hiện tại thế nào?",
+    "options": [
+      "Bằng y hệt giá cũ",
+      "Đắt hơn giá cũ 4%",
+      "Rẻ hơn giá cũ 4%",
+      "Rẻ hơn giá cũ 10%"
+    ],
+    "answer": 2,
+    "explain": "Giảm 20% trên mức 120% còn 96%, rẻ hơn 4% so với gốc, ai chọn bằng nhau là toang toán phần trăm."
+  },
+  {
+    "id": "v8_mh_0669",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bạn rủ 4 người bạn đi xem bóng rổ, vé 150 nghìn một người thì cả nhóm tốn bao nhiêu?",
+    "options": [
+      "Hết 750 nghìn đồng",
+      "Hết 600 nghìn đồng",
+      "Hết 900 nghìn đồng",
+      "Hết 450 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Tính cả bạn và 4 người bạn là 5 vé nhân 150 nghìn ra 750 nghìn, chọn 600 là định trốn vé."
+  },
+  {
+    "id": "v8_mh_0670",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Một máy xay 1 ly sinh tố xoài hết 2 phút, 3 máy chạy cùng lúc xay 3 ly mấy phút?",
+    "options": [
+      "Mất đúng 6 phút đồng hồ",
+      "Mất đúng 2 phút đồng hồ",
+      "Mất đúng 3 phút đồng hồ",
+      "Mất đúng 4 phút đồng hồ"
+    ],
+    "answer": 1,
+    "explain": "Ba máy chạy song song nên mỗi máy làm 1 ly trong 2 phút, chọn 6 phút là khách chờ tan đá."
+  },
+  {
+    "id": "v8_mh_0671",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Trong 4 tên gọi đồ vật quen thuộc sau đây, cụm từ nào viết đúng chuẩn chính tả tiếng Việt?",
+    "options": [
+      "Cái trạn đựng bát đĩa",
+      "Cái trõng tre nằm mát",
+      "Cái tráp đựng lễ cưới",
+      "Cái trõ đồ xôi nóng"
+    ],
+    "answer": 2,
+    "explain": "Chỉ có tráp lễ viết bằng tr, còn lại phải là chạn, chõng và chõ, ai sai là trả chữ cô giáo."
+  },
+  {
+    "id": "v8_mh_0672",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Bàn tròn gồm An Bình Chi Dũng Hà Lan có An đối Bình và Chi đối Dũng, ai đối diện Hà?",
+    "options": [
+      "Bạn Lan ngồi đối diện",
+      "Bạn Bình ngồi đối diện",
+      "Bạn Dũng ngồi đối diện",
+      "Không đủ dữ kiện tính"
+    ],
+    "answer": 0,
+    "explain": "Bàn tròn 6 ghế chia đúng 3 cặp đối diện, trừ hai cặp kia thì Hà đối Lan, tưởng thiếu đề hả?"
+  },
+  {
+    "id": "v8_mh_0673",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Thang gắn mạn tàu nổi có bậc cách nhau 30cm, đang ngập 2 bậc, thủy triều dâng 90cm ngập mấy bậc?",
+    "options": [
+      "Ngập tổng cộng 5 bậc",
+      "Ngập tổng cộng 6 bậc",
+      "Vẫn ngập đúng 2 bậc",
+      "Ngập tổng cộng 4 bậc"
+    ],
+    "answer": 2,
+    "explain": "Nước dâng thì tàu cũng nổi lên theo nên thang vẫn ngập 2 bậc, lấy 90 chia 30 là tàu chìm rồi."
+  },
+  {
+    "id": "v8_mh_0674",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Bán lại đồ cũ nhưng cứ hét giá cao hơn thị trường chỉ vì đồ của mình là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng mỏ neo giá cả",
+      "Hiệu ứng đám đông mua sắm",
+      "Hiệu ứng khan hiếm ảo",
+      "Hiệu ứng sở hữu tài sản"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng sở hữu khiến ta định giá đồ mình cao hơn thực tế, bảo sao đăng pass mãi không ai mua."
+  },
+  {
+    "id": "v8_mh_0675",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Bạn nộp báo cáo sai số liệu, sếp chỉ nhắn gọn 'lần sau rút kinh nghiệm nhé' hàm ý là gì?",
+    "options": [
+      "Khen bạn làm việc rất nhanh",
+      "Sếp hoàn toàn không để tâm",
+      "Hẹn bạn đi uống cà phê",
+      "Phê bình và cảnh cáo ngầm"
+    ],
+    "answer": 3,
+    "explain": "Câu đó mang hàm ý phê bình và cảnh cáo ngầm cấm tái phạm, nghe có chữ nhé mà lạnh sống lưng."
+  },
+  {
+    "id": "v8_mh_0676",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Nhóm 4 bạn thuê homestay 2 triệu do Minh trả hết, tổng tiền 3 bạn kia chuyển lại Minh bao nhiêu?",
+    "options": [
+      "Tổng 1 triệu 500 nghìn",
+      "Tổng cộng 500 nghìn đồng",
+      "Tổng cộng 2 triệu đồng",
+      "Tổng 1 triệu 200 nghìn"
+    ],
+    "answer": 0,
+    "explain": "Chia đều mỗi người 500 nghìn nên 3 bạn kia chuyển tổng 1 triệu rưỡi, chọn 500 nghìn là Minh lỗ nặng."
+  },
+  {
+    "id": "v8_mh_0677",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Dự án nhóm đông người gặp lỗi nhưng ai cũng ngồi im chờ người khác sửa là hiện tượng gì?",
+    "options": [
+      "Nghịch lý lựa chọn",
+      "Thiên kiến kẻ sống sót",
+      "Hiệu ứng chim mồi giá",
+      "Khuếch tán trách nhiệm"
+    ],
+    "answer": 3,
+    "explain": "Khuếch tán trách nhiệm khiến càng đông càng dễ ỷ lại, bảo sao nhóm 8 người chỉ có 1 đứa gánh."
+  },
+  {
+    "id": "v8_mh_0678",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Loài chim mặc áo vest ở Nam Cực nhìn chân ngắn ngủn nhưng chụp X-quang lại lộ ra điều gì?",
+    "options": [
+      "Có đầu gối ẩn trong lông",
+      "Hoàn toàn không có xương chân",
+      "Chân chỉ gồm một khúc sụn",
+      "Bàn chân mọc tận tám ngón"
+    ],
+    "answer": 0,
+    "explain": "Chim cánh cụt có đủ đầu gối ẩn dưới lớp lông dày, nhìn lùn thế thôi chứ chân dài phết."
+  },
+  {
+    "id": "v8_mh_0679",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món nước đường phố nào khi nói lái theo kiểu đổi vần giữ thanh lại biến thành 'bó bùn'?",
+    "options": [
+      "Món bún riêu cua đồng",
+      "Món bún mắm miền Tây",
+      "Món bún đậu mắm tôm",
+      "Món bún bò nóng hổi"
+    ],
+    "answer": 3,
+    "explain": "Bún bò đổi vần un và o giữ thanh sắc huyền thành bó bùn, nghe xong bớt thèm ăn hẳn luôn."
+  },
+  {
+    "id": "v8_mh_0680",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món ăn vặt miền Trung nào khi nói lái đổi vần giữ thanh lại thành nỗi sợ 'béo bành'?",
+    "options": [
+      "Món bánh nậm",
+      "Món bánh bèo",
+      "Món bánh xèo",
+      "Món bánh hỏi"
+    ],
+    "answer": 1,
+    "explain": "Bánh bèo đổi vần anh và eo giữ thanh ra béo bành, đúng lời nguyền cho hội ăn vặt đêm."
+  }
+]

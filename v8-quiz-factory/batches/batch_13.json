@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0241",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Mai là em gái ruột bố anh Huy, mẹ ruột Mai chỉ sinh một con trai, đó là gì của Huy?",
+    "options": [
+      "Bố ruột của anh Huy",
+      "Chú ruột của anh Huy",
+      "Cậu ruột của anh Huy",
+      "Bác ruột của anh Huy"
+    ],
+    "answer": 0,
+    "explain": "Mẹ cô Mai cũng là bà nội Huy nên con trai duy nhất chính là bố Huy, xoắn nhẹ đã choáng rồi."
+  },
+  {
+    "id": "v8_mh_0242",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Sếp mới lắp camera ngay sau lưng khiến cả phòng bỗng làm việc chăm bất thường, đây là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng hào quang",
+      "Hiệu ứng Hawthorne",
+      "Hiệu ứng đám đông",
+      "Hiệu ứng kẻ đứng xem"
+    ],
+    "answer": 1,
+    "explain": "Biết mình bị theo dõi nên tự đổi hành vi gọi là Hawthorne, tắt cam chắc lại mở Shopee ngay."
+  },
+  {
+    "id": "v8_mh_0243",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Đồ dùng quen thuộc đựng đồ ăn trên bàn, đổi dấu ngã thành dấu hỏi bỗng hóa loài hút máu nào?",
+    "options": [
+      "Con muỗi",
+      "Con rệp",
+      "Con đỉa",
+      "Con vắt"
+    ],
+    "answer": 2,
+    "explain": "Cái đĩa đổi dấu ngã thành hỏi ra con đỉa, đổi một dấu mà bữa cơm hết ngon liền."
+  },
+  {
+    "id": "v8_mh_0244",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ly chè thập cẩm giá 20 nghìn dịp lễ tăng 25% rồi hôm sau giảm 20%, nay bán bao nhiêu?",
+    "options": [
+      "21 nghìn đồng",
+      "20 nghìn đồng",
+      "19 nghìn đồng",
+      "22 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Tăng 25% lên 25 nghìn rồi giảm 20% lại về đúng 20 nghìn, tính nhẩm nhanh là sập hầm ngay."
+  },
+  {
+    "id": "v8_mh_0245",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Hành động điện thoại thu tín hiệu Wi-Fi đem nói lái chuẩn vần sẽ hóa thành vật nặng nào?",
+    "options": [
+      "Quả tạ gang",
+      "Quả bóng sắt",
+      "Thanh sắt đặc",
+      "Cục đá tảng"
+    ],
+    "answer": 1,
+    "explain": "Thu tín hiệu là bắt sóng, nói lái đổi vần ra bóng sắt, giơ máy mỏi tay cũng chịu thua."
+  },
+  {
+    "id": "v8_mh_0246",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Bàn tròn xếp đều ghế đánh số liên tiếp từ 1, ghế 4 đối diện ghế 11 thì có mấy ghế?",
+    "options": [
+      "15 chiếc ghế",
+      "12 chiếc ghế",
+      "16 chiếc ghế",
+      "14 chiếc ghế"
+    ],
+    "answer": 3,
+    "explain": "Hiệu hai ghế đối diện là 11 trừ 4 bằng 7, nhân đôi ra 14, ai cộng lại ra 15 là toang."
+  },
+  {
+    "id": "v8_mh_0247",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Rất nhiều người hay gõ nhầm dấu hỏi ngã, trong bốn từ Hán Việt sau từ nào viết đúng chính tả?",
+    "options": [
+      "Bản lĩnh",
+      "Cưởng chế",
+      "Lảng mạn",
+      "Phẩn nộ"
+    ],
+    "answer": 0,
+    "explain": "Bản lĩnh mới đúng chuẩn, còn lại phải là cưỡng chế, lãng mạn, phẫn nộ, sai là mất điểm thanh lịch."
+  },
+  {
+    "id": "v8_mh_0248",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Giải pickleball đơn gồm 16 người đấu loại trực tiếp, không tranh hạng ba, cần đánh tổng cộng mấy trận?",
+    "options": [
+      "Đúng 16 trận đấu",
+      "Đúng 8 trận đấu",
+      "Đúng 14 trận đấu",
+      "Đúng 15 trận đấu"
+    ],
+    "answer": 3,
+    "explain": "Mỗi trận loại đúng một người nên loại 15 người cần 15 trận, chưa đánh xong đã tính nhầm rồi."
+  },
+  {
+    "id": "v8_mh_0249",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cứ thưởng tiền mỗi con chuột nộp lên, dân lại âm thầm nuôi chuột lấy thưởng, đây là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng cánh bướm",
+      "Hiệu ứng quả cầu tuyết",
+      "Hiệu ứng rắn hổ mang",
+      "Hiệu ứng thiên nga đen"
+    ],
+    "answer": 2,
+    "explain": "Giải pháp tạo động cơ ngược làm hại thêm gọi là hiệu ứng rắn hổ mang, thưởng sai là nuôi báo cô."
+  },
+  {
+    "id": "v8_mh_0250",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lúc kinh tế suy thoái mà mọi nhà đều đồng loạt cắt giảm chi tiêu, nghịch lý nào dễ xảy ra?",
+    "options": [
+      "Tiền tiết kiệm cả nước tăng",
+      "Thu nhập và tiết kiệm giảm",
+      "Lạm phát bùng nổ cực mạnh",
+      "Hàng hóa khan hiếm tăng giá"
+    ],
+    "answer": 1,
+    "explain": "Đó là nghịch lý tiết kiệm, ai cũng bóp mồm thì mất việc làm, cuối cùng ví ai cũng xẹp lép."
+  },
+  {
+    "id": "v8_mh_0251",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Hòa tan nhiều muối vào nước ở áp suất chuẩn, nhiệt độ sôi của nước muối sẽ thay đổi thế nào?",
+    "options": [
+      "Giảm xuống dưới 100 độ C",
+      "Giữ nguyên đúng 100 độ C",
+      "Dao động quanh 95 độ C",
+      "Tăng cao hơn 100 độ C"
+    ],
+    "answer": 3,
+    "explain": "Do hiệu ứng tăng điểm sôi vì muối giảm áp suất hơi, nước phải nóng trên 100 độ mới sôi nổi."
+  },
+  {
+    "id": "v8_mh_0252",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Nhân sự nhắn sẽ lưu hồ sơ bạn cho dịp phù hợp hơn, hàm ý nói tránh ở đây là gì?",
+    "options": [
+      "Sắp gọi đi ký hợp đồng",
+      "Đang cân nhắc tăng lương",
+      "Chờ mở thêm chi nhánh",
+      "Khéo léo báo đã bị loại"
+    ],
+    "answer": 3,
+    "explain": "Đây là phép nói giảm nói tránh để từ chối tuyển dụng lịch sự, đừng ngồi chờ điện thoại nữa."
+  },
+  {
+    "id": "v8_mh_0253",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Đặt một cây nến sáng giữa hai gương phẳng dựng vuông góc với nhau, ta nhìn thấy mấy ảnh phản chiếu?",
+    "options": [
+      "Đúng 3 ảnh phản chiếu",
+      "Đúng 2 ảnh phản chiếu",
+      "Đúng 4 ảnh phản chiếu",
+      "Vô số ảnh phản chiếu"
+    ],
+    "answer": 0,
+    "explain": "Hai gương vuông góc cho hai ảnh trực tiếp cộng một ảnh phản chiếu chéo thành 3, hai là thiếu góc rồi."
+  },
+  {
+    "id": "v8_mh_0254",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Mua chậu cây mini 60 nghìn bán 70, mua lại 80 bán 90 nghìn, chung cuộc lời hay lỗ bao nhiêu?",
+    "options": [
+      "Lời đúng 10 nghìn đồng",
+      "Lời đúng 30 nghìn đồng",
+      "Hòa vốn không lời lỗ",
+      "Lời đúng 20 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Tổng chi 140 nghìn, tổng thu 160 nghìn nên lời tròn 20 nghìn, đừng tưởng mua lại 80 là bị hớ."
+  },
+  {
+    "id": "v8_mh_0255",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Trước khi não kịp xử lý, hình ảnh sự vật chiếu lên lớp màng đáy mắt người thực chất ra sao?",
+    "options": [
+      "Bị lộn ngược đầu đuôi",
+      "Đứng thẳng như mắt thấy",
+      "Chỉ còn hai màu trắng đen",
+      "Phóng to gấp đôi vật thật"
+    ],
+    "answer": 0,
+    "explain": "Thủy tinh thể là thấu kính hội tụ nên tạo ảnh ngược trên võng mạc, may nhờ não tự lật hộ."
+  },
+  {
+    "id": "v8_mh_0256",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "App xe ôm tính 12 nghìn trọn 2 km đầu, mỗi km sau 5 nghìn, đi 6 km trả bao nhiêu?",
+    "options": [
+      "Đúng 42 nghìn đồng",
+      "Đúng 44 nghìn đồng",
+      "Đúng 32 nghìn đồng",
+      "Đúng 30 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "2 km đầu 12 nghìn cộng 4 km sau 20 nghìn thành 32 nghìn, quên trừ đầu là trả thừa tiền."
+  },
+  {
+    "id": "v8_mh_0257",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nếu tăng gấp đôi cạnh của một viên đá hình lập phương, thể tích bên trong sẽ tăng gấp mấy lần?",
+    "options": [
+      "Tăng gấp 8 lần",
+      "Tăng gấp 2 lần",
+      "Tăng gấp 4 lần",
+      "Tăng gấp 6 lần"
+    ],
+    "answer": 0,
+    "explain": "Định luật bình phương lập phương cho thể tích tăng mũ ba tức 2 mũ 3 bằng 8, chọn 4 là hố."
+  },
+  {
+    "id": "v8_mh_0258",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ chỉ tật ngại làm việc, bỏ một nguyên âm bỗng biến thành thứ ai buôn bán cũng mê là gì?",
+    "options": [
+      "Tiền lãi",
+      "Tiền vốn",
+      "Tiền lời",
+      "Tiền cọc"
+    ],
+    "answer": 2,
+    "explain": "Từ lười bỏ nguyên âm ư lập tức thành lời, ước gì ngoài đời nằm ườn ra cũng có lãi."
+  },
+  {
+    "id": "v8_mh_0259",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Việc mở điện thoại cập nhật tin tức mỗi sáng gọi bằng hai chữ, nói lái chuẩn vần sẽ thành gì?",
+    "options": [
+      "Bóc tem",
+      "Giật tem",
+      "Xin tem",
+      "Dán tem"
+    ],
+    "answer": 2,
+    "explain": "Xem tin đổi vần em và in sẽ thành xin tem, dân hóng biến sáng sớm chắc quen cụm này lắm."
+  },
+  {
+    "id": "v8_mh_0260",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ba người cùng ăn hết 3 xửng dimsum mất 3 phút, vậy 9 người cùng ăn 9 xửng mất bao lâu?",
+    "options": [
+      "Đúng 9 phút",
+      "Đúng 3 phút",
+      "Đúng 6 phút",
+      "Đúng 1 phút"
+    ],
+    "answer": 1,
+    "explain": "Mỗi người ăn một xửng mất 3 phút, 9 người ăn 9 xửng vẫn mất 3 phút, ai chọn 9 là dính bẫy."
+  }
+]

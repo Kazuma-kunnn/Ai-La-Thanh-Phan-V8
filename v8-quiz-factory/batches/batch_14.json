@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0261",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cả phòng biết kế hoạch sếp rất dở nhưng đều né phản biện để giữ hòa khí là gì?",
+    "options": [
+      "Hiệu ứng tâm lý bầy đàn",
+      "Thiên kiến đồng thuận giả",
+      "Hiệu ứng người ngoài cuộc",
+      "Hiện tượng tư duy nhóm"
+    ],
+    "answer": 3,
+    "explain": "Tư duy nhóm (Groupthink) khiến cả phòng né phản biện để giữ hòa khí, rồi cùng nhau dắt tay xuống hố."
+  },
+  {
+    "id": "v8_mh_0262",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Cất cánh 22 giờ, bay 5 tiếng tới nơi đồng hồ nhanh hơn 2 tiếng, hạ cánh mấy giờ địa phương?",
+    "options": [
+      "1 giờ sáng hôm sau",
+      "3 giờ sáng hôm sau",
+      "5 giờ sáng hôm sau",
+      "7 giờ sáng hôm sau"
+    ],
+    "answer": 2,
+    "explain": "22 giờ cộng 5 tiếng thành 3 giờ sáng, cộng thêm 2 tiếng múi giờ ra 5 giờ; đừng trừ ngược nha."
+  },
+  {
+    "id": "v8_mh_0263",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nếu xét đúng chuẩn lượng mưa hằng năm cực thấp, vùng được xếp loại sa mạc lớn nhất nằm ở đâu?",
+    "options": [
+      "Vùng đất Bắc Phi",
+      "Bán đảo Ả Rập",
+      "Lục địa Nam Cực",
+      "Nội địa châu Úc"
+    ],
+    "answer": 2,
+    "explain": "Sa mạc đo bằng độ khô chứ không phải độ nóng, nên Nam Cực băng giá lại đập bẹp Sahara."
+  },
+  {
+    "id": "v8_mh_0264",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Vé concert 2 triệu được giảm 20%, rồi cộng 10% phí tính trên giá đã giảm thì tổng trả bao nhiêu?",
+    "options": [
+      "1 triệu 800 nghìn đồng",
+      "1 triệu 700 nghìn đồng",
+      "1 triệu 720 nghìn đồng",
+      "1 triệu 760 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Giảm 20% còn 1,6 triệu, thêm 10% của số đó thành 1,76 triệu; ai trừ gộp thành giảm 10% là sập bẫy."
+  },
+  {
+    "id": "v8_mh_0265",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Mỗi nồi tráng 1 đĩa bánh cuốn nóng mất 2 phút, 5 nồi tráng 10 đĩa mất ít nhất mấy phút?",
+    "options": [
+      "Tối thiểu 2 phút",
+      "Tối thiểu 10 phút",
+      "Tối thiểu 4 phút",
+      "Tối thiểu 20 phút"
+    ],
+    "answer": 2,
+    "explain": "5 nồi chạy 2 lượt song song là đủ 10 đĩa mất 4 phút; chọn 2 phút là dính đòn đọc lướt."
+  },
+  {
+    "id": "v8_mh_0266",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lập kế hoạch năm mới rồi tin mình sẽ ít gặp xui hơn người khác dù hay vỡ kèo là gì?",
+    "options": [
+      "Thiên kiến lạc quan",
+      "Hiệu ứng hào quang",
+      "Thiên kiến xác nhận",
+      "Hiệu ứng kẻ sống sót"
+    ],
+    "answer": 0,
+    "explain": "Thiên kiến lạc quan khiến não tô hồng tương lai, nên mùng 1 lập kế hoạch mà mùng 5 đã ngủ nướng."
+  },
+  {
+    "id": "v8_mh_0267",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Trên đồng hồ kim, từ 11 giờ trưa đến 1 giờ chiều hai kim giờ phút trùng khít nhau mấy lần?",
+    "options": [
+      "Trùng nhau 2 lần",
+      "Trùng nhau 3 lần",
+      "Không trùng lần nào",
+      "Trùng nhau 1 lần"
+    ],
+    "answer": 3,
+    "explain": "Hai kim chỉ trùng đúng 1 lần lúc 12 giờ, lần sau tận 1 giờ 5; ai đoán 2 lần là hớ."
+  },
+  {
+    "id": "v8_mh_0268",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Nhà mạng tặng thêm 20% tiền nạp điện thoại, muốn nhận tổng 300 nghìn bạn phải nạp bao nhiêu?",
+    "options": [
+      "Nạp 240 nghìn đồng",
+      "Nạp 250 nghìn đồng",
+      "Nạp 260 nghìn đồng",
+      "Nạp 280 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "250 nghìn cộng 20% khuyến mãi là 50 nghìn tròn 300 nghìn; ai tính ngược ra 240 là sập bẫy phần trăm."
+  },
+  {
+    "id": "v8_mh_0269",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Miếng pizza đầu ngon đỉnh cao nhưng tới miếng thứ năm lại thấy ngán là quy luật gì?",
+    "options": [
+      "Lợi ích cận biên giảm dần",
+      "Chi phí cơ hội tăng dần",
+      "Cung cầu thị trường bão hòa",
+      "Lạm phát tiêu dùng cá nhân"
+    ],
+    "answer": 0,
+    "explain": "Lợi ích cận biên giảm dần nghĩa là ăn càng nhiều càng bớt sướng, y hệt lúc yêu lâu hết mặn nồng."
+  },
+  {
+    "id": "v8_mh_0270",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ đơn nào chỉ bộ phận ngồi trên xe máy, thêm dấu sắc liền biến thành loài chim quý làm tổ?",
+    "options": [
+      "Từ đơn Phanh",
+      "Từ đơn Gương",
+      "Từ đơn Săm",
+      "Từ đơn Yên"
+    ],
+    "answer": 3,
+    "explain": "Yên xe thêm dấu sắc thành chim Yến, loại tổ đắt xắt ra miếng mà lương văn phòng chỉ dám nhìn."
+  },
+  {
+    "id": "v8_mh_0271",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Lúc bạn uống ly trà đá bằng chiếc ống nhựa nhỏ, điều gì thực sự đẩy nước chui lên miệng?",
+    "options": [
+      "Lực kéo trực tiếp từ phổi",
+      "Lực mao dẫn của thành ống",
+      "Không khí ngoài ép xuống",
+      "Sức căng bề mặt chất lỏng"
+    ],
+    "answer": 2,
+    "explain": "Áp suất khí quyển bên ngoài ép mặt nước đẩy lên ống; tưởng phổi mình khỏe nhưng ra vũ trụ là nhịn."
+  },
+  {
+    "id": "v8_mh_0272",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Là sát thủ đại dương khổng lồ, nhưng toàn bộ cơ thể loài cá mập chứa bao nhiêu chiếc xương cứng?",
+    "options": [
+      "Hơn 300 chiếc xương cứng",
+      "Đúng 206 chiếc xương cứng",
+      "Không có chiếc xương nào",
+      "Khoảng 120 chiếc xương cứng"
+    ],
+    "answer": 2,
+    "explain": "Cá mập thuộc lớp cá sụn (Chondrichthyes) nên có đúng 0 chiếc xương cứng; ngoài hầm hố mà bên trong toàn sụn."
+  },
+  {
+    "id": "v8_mh_0273",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chạy công viên lượt đi 6 km/h, quay ngay đường cũ 3 km/h thì tốc độ trung bình bao nhiêu?",
+    "options": [
+      "Tốc độ 4,5 km/h",
+      "Tốc độ 4,0 km/h",
+      "Tốc độ 5,0 km/h",
+      "Tốc độ 3,5 km/h"
+    ],
+    "answer": 1,
+    "explain": "Đường 6 km đi 1 giờ, về 2 giờ, tổng 12 km trong 3 giờ ra 4 km/h; chia đôi là rớt."
+  },
+  {
+    "id": "v8_mh_0274",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Quỹ học phí mỗi tháng gấp đôi tháng trước, tháng thứ 8 đủ 16 triệu thì tháng mấy đạt 4 triệu?",
+    "options": [
+      "Vào tháng thứ 2",
+      "Vào tháng thứ 4",
+      "Vào tháng thứ 7",
+      "Vào tháng thứ 6"
+    ],
+    "answer": 3,
+    "explain": "Lùi từ tháng 8: tháng 7 còn 8 triệu, tháng 6 đúng 4 triệu; ai chia 4 ra tháng 2 là toang."
+  },
+  {
+    "id": "v8_mh_0275",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ đơn nào chỉ vật liệu xây dựng màu trắng, thêm dấu nặng liền thành trạng thái gấp gáp?",
+    "options": [
+      "Từ đơn Gang",
+      "Từ đơn Vôi",
+      "Từ đơn Nhôm",
+      "Từ đơn Sơn"
+    ],
+    "answer": 1,
+    "explain": "Vôi là vật liệu xây dựng màu trắng, thêm dấu nặng hóa thành Vội; đừng vội chọn bừa kẻo bay màu."
+  },
+  {
+    "id": "v8_mh_0276",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Hàng 4 áo gồm Tím đầu, Vàng né cuối và Đỏ liền sau Xanh, ai đứng thứ ba?",
+    "options": [
+      "Người mặc áo Xanh",
+      "Người mặc áo Đỏ",
+      "Người mặc áo Vàng",
+      "Người mặc áo Tím"
+    ],
+    "answer": 0,
+    "explain": "Thứ tự chuẩn là Tím, Vàng, Xanh, Đỏ vì Vàng né cuối nên Xanh đứng ba; đọc vội là lộn ngay."
+  },
+  {
+    "id": "v8_mh_0277",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Bốn thành ngữ quen miệng sau có ba câu sai s/x, đâu là câu duy nhất viết đúng chính tả?",
+    "options": [
+      "Chia xẻ ngọt bùi",
+      "Xanh xao vàng vọt",
+      "Chạy xấp chạy ngửa",
+      "Khẩu Phật tâm sà"
+    ],
+    "answer": 1,
+    "explain": "Chỉ Xanh xao vàng vọt đúng chuẩn; ba câu kia phải là Chia sẻ, Chạy sấp, Tâm xà; rớt chính tả rồi."
+  },
+  {
+    "id": "v8_mh_0278",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Đang họp họ bàn chuyện cưới hỏi, nói lái cụm 'nhai trà' chuẩn vần sẽ ra đại diện phía nào?",
+    "options": [
+      "Bên họ nhà trai",
+      "Bên họ nhà gái",
+      "Bên họ nhà ngoại",
+      "Bên họ nhà nội"
+    ],
+    "answer": 0,
+    "explain": "Nhai trà đảo vần kèm thanh ra chuẩn Nhà trai; còn Nhà gái thì phải nói lái từ Nhái gà mới khớp."
+  },
+  {
+    "id": "v8_mh_0279",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Thử áo mới hỏi bạn thân, nó ngập ngừng khen 'Trông cũng độc lạ đấy' thường mang hàm ý gì?",
+    "options": [
+      "Chê khéo để đỡ mất lòng",
+      "Khen thật lòng quá xuất sắc",
+      "Muốn hỏi chỗ mua giống hệt",
+      "Công nhận gu ăn mặc đỉnh"
+    ],
+    "answer": 0,
+    "explain": "Kèm nét ngập ngừng, lời khen 'độc lạ' là cách chê khéo cho đỡ mất lòng; mau cất cái áo vào tủ."
+  },
+  {
+    "id": "v8_mh_0280",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên vật dụng nào sau đây nói lái chuẩn vần sẽ biến thành cụm hai chữ chỉ trang phục màu hồng?",
+    "options": [
+      "Đèn lồng",
+      "Đồng hồ",
+      "Nồi đồng",
+      "Đũa đồng"
+    ],
+    "answer": 1,
+    "explain": "Đồng (đ-ồng) và Hồ (h-ồ) cùng thanh huyền, đảo vần ra chuẩn Đồ Hồng; nhìn Đèn Lồng là dễ sập bẫy lắm."
+  }
+]

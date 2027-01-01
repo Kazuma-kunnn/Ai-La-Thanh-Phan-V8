@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0441",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Khi đánh giải thể thao điện tử, bị đồng đội cà khịa bằng từ nói lái của 'tơ may' là sao?",
+    "options": [
+      "Bị chê may tơ",
+      "Bị chê mơ tay",
+      "Bị chê mây tơ",
+      "Bị chê tay mơ"
+    ],
+    "answer": 3,
+    "explain": "Tơ may đổi vần thành tay mơ, chỉ người chơi non tay. Vào trận toàn trượt chiêu thì khỏi cãi nhé!"
+  },
+  {
+    "id": "v8_mh_0442",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Nhiều ứng dụng tích sẵn ô tự động gia hạn cước, thói quen cứ để nguyên này gọi là gì?",
+    "options": [
+      "Hiệu ứng mặc định",
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng chi phí chìm",
+      "Hiệu ứng đám đông"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng mặc định khiến não ngại thay đổi cài đặt sẵn. Thế nên cuối tháng lại khóc ròng vì trừ tiền!"
+  },
+  {
+    "id": "v8_mh_0443",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên loài hải sản gồm một tiếng, nhưng hễ bỏ phụ âm cuối lại thành vật đựng canh là gì?",
+    "options": [
+      "Tên gọi con mực",
+      "Tên gọi con sam",
+      "Tên gọi con tôm",
+      "Tên gọi con vẹm"
+    ],
+    "answer": 2,
+    "explain": "Chữ tôm bỏ phụ âm cuối m sẽ thành chữ tô đựng canh. Đọc nhanh quá là đói bụng liền đó!"
+  },
+  {
+    "id": "v8_mh_0444",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Mua hớ đôi giày đắt gấp đôi rồi tự khen đi êm để đỡ tức là biểu hiện tâm lý nào?",
+    "options": [
+      "Ngụy biện chi phí chìm",
+      "Bất hòa nhận thức",
+      "Thiên kiến xác nhận",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 1,
+    "explain": "Bất hòa nhận thức khiến não tự bào chữa để bớt đau ví. Mua hớ rồi vẫn gồng khen ngon thật đỉnh!"
+  },
+  {
+    "id": "v8_mh_0445",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Hai người một thật một dối canh hai cửa. Hỏi \"người kia chỉ cửa thoát nào?\", đáp trái, chọn cửa nào?",
+    "options": [
+      "Mở ngay cửa bên trái",
+      "Chưa đủ dữ kiện chọn",
+      "Mở ngay cửa bên phải",
+      "Quay xe đi đường khác"
+    ],
+    "answer": 2,
+    "explain": "Một lần thật qua một lần dối luôn ra cửa bẫy nên chọn ngược cửa phải. Đừng tin miệng thiên hạ!"
+  },
+  {
+    "id": "v8_mh_0446",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Lỗi chính tả chữ l và n hay đánh lừa người viết, thành ngữ nào chuẩn từ điển?",
+    "options": [
+      "Ăn lên làm ra",
+      "Lăng nhặt chặt bị",
+      "Nên cơm nên cháo",
+      "Nồi nào vung lấy"
+    ],
+    "answer": 2,
+    "explain": "Nên cơm nên cháo đúng chuẩn vì chữ nên chỉ sự thành công. Ba câu kia toàn dính bẫy ngọng l n!"
+  },
+  {
+    "id": "v8_mh_0447",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Một loài hoa mang thanh ngang, hễ thêm dấu sắc lại thành việc trao hàng lấy tiền là gì?",
+    "options": [
+      "Chính là hoa mai",
+      "Chính là hoa sen",
+      "Chính là hoa lan",
+      "Chính là hoa ban"
+    ],
+    "answer": 3,
+    "explain": "Chữ ban mang thanh ngang, đổi sang thanh sắc thành bán hàng. Hoa đẹp thế mà cũng chỉ nghĩ tới tiền!"
+  },
+  {
+    "id": "v8_mh_0448",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nếu xét đúng tiêu chuẩn thực vật học chứ không theo thói quen nấu ăn, cà chua thuộc nhóm gì?",
+    "options": [
+      "Một loại quả mọng",
+      "Một loại rau ăn củ",
+      "Một loại quả hạch",
+      "Một loại quả giả"
+    ],
+    "answer": 0,
+    "explain": "Cà chua mọc từ bầu nhụy có hạt nên là quả mọng đúng chuẩn. Làm ly sinh tố cà chua thôi!"
+  },
+  {
+    "id": "v8_mh_0449",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Chị Lan có 4 em trai ruột, không anh trai, mỗi cậu có 2 chị em gái ruột. Nhà mấy con?",
+    "options": [
+      "Tổng cộng 7 người con",
+      "Tổng cộng 6 người con",
+      "Tổng cộng 12 người con",
+      "Tổng cộng 5 người con"
+    ],
+    "answer": 1,
+    "explain": "Bốn cậu em dùng chung hai chị em gái gồm cả Lan, tổng là sáu con. Đừng nhân chéo kẻo loạn sổ!"
+  },
+  {
+    "id": "v8_mh_0450",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nhiều người đồn cửa sổ cổ dày dưới đáy vì chảy chậm, nhưng ở nhiệt độ phòng thủy tinh là gì?",
+    "options": [
+      "Chất lỏng siêu nhớt",
+      "Chất rắn vô định hình",
+      "Chất rắn mạng tinh thể",
+      "Hỗn hợp thể keo đặc"
+    ],
+    "answer": 1,
+    "explain": "Thủy tinh là chất rắn vô định hình, kính cổ dày đáy do thợ xưa lắp vậy. Đừng tin đồn mạng nữa!"
+  },
+  {
+    "id": "v8_mh_0451",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Gửi xe qua đêm rẻ hơn rửa xe 30 nghìn, mà rửa xe gấp ba gửi xe. Tổng bao nhiêu?",
+    "options": [
+      "Hết đúng 60 nghìn đồng",
+      "Hết đúng 90 nghìn đồng",
+      "Hết đúng 45 nghìn đồng",
+      "Hết đúng 75 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Hiệu hai khoản bằng hai lần phí gửi là 30 nghìn, nên gửi 15, rửa 45, tổng 60. Nhẩm vội là hớ!"
+  },
+  {
+    "id": "v8_mh_0452",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Tung hai viên xúc xắc chuẩn rồi nhân số chấm lại, xác suất ra số chẵn là bao nhiêu?",
+    "options": [
+      "Đúng bằng 75 phần trăm",
+      "Đúng bằng 50 phần trăm",
+      "Đúng bằng 25 phần trăm",
+      "Đúng bằng 60 phần trăm"
+    ],
+    "answer": 0,
+    "explain": "Chỉ lẻ nhân lẻ mới ra lẻ chiếm 25% nên tích chẵn chiếm tới 75%. Tưởng chia đôi năm mươi hả!"
+  },
+  {
+    "id": "v8_mh_0453",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Xếp gạch vuông bằng nhau thành viền đơn hình vuông rỗng, mỗi cạnh đúng 10 viên. Tổng bao nhiêu viên?",
+    "options": [
+      "Cần đúng 40 viên gạch",
+      "Cần đúng 38 viên gạch",
+      "Cần đúng 32 viên gạch",
+      "Cần đúng 36 viên gạch"
+    ],
+    "answer": 3,
+    "explain": "Bốn cạnh là 40 nhưng trừ 4 viên góc đếm trùng nên còn 36 viên. Quên góc là đếm hớ liền!"
+  },
+  {
+    "id": "v8_mh_0454",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Chạy xe máy rủi ro hơn nghìn lần mà nhiều người vẫn sợ máy bay hơn, đó là lỗi gì?",
+    "options": [
+      "Ngụy biện của con bạc",
+      "Thiên kiến kẻ sống sót",
+      "Thiên kiến xác suất nhỏ",
+      "Hiệu ứng người ngoài cuộc"
+    ],
+    "answer": 2,
+    "explain": "Thiên kiến xác suất nhỏ khiến não phóng đại rủi ro hiếm gặp. Sợ máy bay mà đi xe máy phóng vèo!"
+  },
+  {
+    "id": "v8_mh_0455",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Trà tắc khổng lồ 15 nghìn một ly, cứ mua 2 tặng 1. Lấy đủ 6 ly trả bao nhiêu?",
+    "options": [
+      "Trả đúng 90 nghìn đồng",
+      "Trả đúng 75 nghìn đồng",
+      "Trả đúng 45 nghìn đồng",
+      "Trả đúng 60 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Chỉ cần trả tiền 4 ly hết 60 nghìn là tặng thêm 2 ly đủ 6. Nhầm là bo thêm cho quán!"
+  },
+  {
+    "id": "v8_mh_0456",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Một đồ dùng quen thuộc trong gian bếp, hễ bỏ đúng dấu huyền liền thành chỗ ru em bé ngủ?",
+    "options": [
+      "Gọi là cái bình",
+      "Gọi là cái thìa",
+      "Gọi là cái nồi",
+      "Gọi là cái chày"
+    ],
+    "answer": 2,
+    "explain": "Chữ nồi bỏ dấu huyền liền thành chữ nôi ru bé ngủ. Nấu cơm xong nhớ bỏ dấu dỗ bé nhé!"
+  },
+  {
+    "id": "v8_mh_0457",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Khám răng xong, bạn uống viên đầu lúc 8 giờ sáng, cách 4 tiếng uống tiếp. Viên thứ 4 mấy giờ?",
+    "options": [
+      "Vào lúc 24 giờ đêm",
+      "Vào lúc 16 giờ chiều",
+      "Vào lúc 22 giờ tối",
+      "Vào lúc 20 giờ tối"
+    ],
+    "answer": 3,
+    "explain": "Bốn viên chỉ có ba khoảng nghỉ là 12 tiếng, cộng từ 8 giờ ra 20 giờ tối. Sai giờ là ê!"
+  },
+  {
+    "id": "v8_mh_0458",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Một cục sạc dự phòng giá 500 nghìn, tăng thêm 20% rồi giảm 20% theo giá mới. Giá cuối bao nhiêu?",
+    "options": [
+      "Giữ nguyên 500 nghìn đồng",
+      "Giảm còn 480 nghìn đồng",
+      "Tăng lên 520 nghìn đồng",
+      "Giảm còn 450 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Tăng 20% lên 600, giảm 20% của 600 là bớt 120 nên còn 480 nghìn. Săn sale nhớ cầm máy tính!"
+  },
+  {
+    "id": "v8_mh_0459",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Lần đầu ra mắt bố mẹ người yêu, mang quà đến dùng từ nào đúng sắc thái kính trọng bậc trên?",
+    "options": [
+      "Nói là mang quà tặng",
+      "Nói là mang quà biếu",
+      "Nói là mang quà trao",
+      "Nói là mang quà cho"
+    ],
+    "answer": 1,
+    "explain": "Từ biếu mang sắc thái kính trọng bậc trên hơn hẳn tặng hay cho. Nhầm chữ cho là mất điểm liền!"
+  },
+  {
+    "id": "v8_mh_0460",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "5 người cùng ăn 5 bánh giò hết 5 phút; 20 người cùng tốc độ ăn 20 bánh mất mấy phút?",
+    "options": [
+      "Mất đúng 5 phút thôi",
+      "Mất đúng 20 phút lận",
+      "Mất đúng 10 phút chẵn",
+      "Mất đúng 25 phút luôn"
+    ],
+    "answer": 0,
+    "explain": "Mỗi người tự ăn một bánh hết 5 phút cùng lúc, nên 20 người vẫn chỉ mất 5 phút. Đừng nhân bừa!"
+  }
+]

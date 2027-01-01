@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0521",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Khi soạn báo cáo gấp, trong bốn từ ghép hai âm tiết dưới đây từ nào viết đúng chính tả?",
+    "options": [
+      "Xác xuất",
+      "Xoay sở",
+      "Xán lạn",
+      "Sơ xuất"
+    ],
+    "answer": 2,
+    "explain": "Chỉ xán lạn đúng chuẩn, ba từ kia là xác suất, xoay xở, sơ suất, gõ sai là sếp gạch đỏ!"
+  },
+  {
+    "id": "v8_mh_0522",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Đừng vội đoán theo phim ảnh du lịch, trên thế giới quốc gia nào sở hữu nhiều kim tự tháp nhất?",
+    "options": [
+      "Đất nước Ai Cập",
+      "Đất nước Sudan",
+      "Đất nước Mexico",
+      "Đất nước Peru"
+    ],
+    "answer": 1,
+    "explain": "Sudan có hơn hai trăm kim tự tháp Nubia, vượt xa Ai Cập, ai chỉ xem phim là sập bẫy ngay!"
+  },
+  {
+    "id": "v8_mh_0523",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Mới lướt mạng thấy tin cháy chung cư, Tùng liền mua bình chữa cháy ngay do dính bẫy tâm lý nào?",
+    "options": [
+      "Thiên kiến khả dụng",
+      "Hiệu ứng khan hiếm",
+      "Thiên kiến xác nhận",
+      "Thiên kiến hiện trạng"
+    ],
+    "answer": 0,
+    "explain": "Thiên kiến khả dụng khiến não phóng đại rủi ro từ tin mới đọc, nên thấy cháy là rút ví liền tay!"
+  },
+  {
+    "id": "v8_mh_0524",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Tuấn là con trai, chỉ có 2 anh trai và 3 em gái ruột, mỗi em gái có mấy anh trai?",
+    "options": [
+      "Hai anh trai ruột",
+      "Ba anh trai ruột",
+      "Bốn anh trai ruột",
+      "Năm anh trai ruột"
+    ],
+    "answer": 1,
+    "explain": "Cộng thêm chính Tuấn là nam cùng hai anh lớn thành ba anh trai ruột, quên tính nhân vật chính là hớ!"
+  },
+  {
+    "id": "v8_mh_0525",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Để nguyên thì sáng rực trên trời đêm, bỏ chữ cái cuối thành loài bò sát lớn, là chữ gì?",
+    "options": [
+      "Chữ trăng",
+      "Chữ quầng",
+      "Chữ sương",
+      "Chữ khuyết"
+    ],
+    "answer": 0,
+    "explain": "Chữ trăng bỏ chữ g cuối cùng thành con trăn, ai tưởng bỏ cả chữ ng là rơi ngay khỏi ghế!"
+  },
+  {
+    "id": "v8_mh_0526",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Để dấu hỏi là món ăn nổi tiếng, đổi sang dấu huyền thành trạng thái mệt rã rời, chữ gì?",
+    "options": [
+      "Chữ phở",
+      "Chữ gỏi",
+      "Chữ cải",
+      "Chữ bưởi"
+    ],
+    "answer": 0,
+    "explain": "Chữ phở đổi dấu hỏi sang huyền thành phờ trong phờ phạc, ai tăng ca xuyên đêm chắc thấm chữ này lắm!"
+  },
+  {
+    "id": "v8_mh_0527",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bánh bèo 5 nghìn một chén, 3 chén rỗng đổi 1 chén mới, có 45 nghìn ăn tối đa mấy chén?",
+    "options": [
+      "Mười hai chén bánh",
+      "Mười một chén bánh",
+      "Mười bốn chén bánh",
+      "Mười ba chén bánh"
+    ],
+    "answer": 3,
+    "explain": "Mua 9 chén đổi được 3 chén, 3 vỏ đó đổi thêm 1 chén nữa thành 13, tính thiếu vòng cuối rồi!"
+  },
+  {
+    "id": "v8_mh_0528",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Một tờ giấy mỏng dày 0,1 milimet, cần gấp đôi liên tiếp ít nhất mấy lần để dày vượt 3 milimet?",
+    "options": [
+      "Ít nhất 15 lần",
+      "Ít nhất 30 lần",
+      "Ít nhất 6 lần",
+      "Ít nhất 5 lần"
+    ],
+    "answer": 3,
+    "explain": "Mỗi lần gấp dày gấp đôi nên lần 5 đạt 3,2 milimet, ai chia thẳng ra 30 là dính bẫy tuyến tính!"
+  },
+  {
+    "id": "v8_mh_0529",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Hãng đầu tốn tiền dò thị trường, đối thủ vào sau học nhanh vượt mặt gọi là lợi thế gì?",
+    "options": [
+      "Lợi thế người đi sau",
+      "Lợi thế người tiên phong",
+      "Lợi thế kinh tế quy mô",
+      "Lợi thế độc quyền nhóm"
+    ],
+    "answer": 0,
+    "explain": "Lợi thế người đi sau giúp né vết xe đổ và tiết kiệm vốn, người tiên phong lắm khi làm chuột bạch!"
+  },
+  {
+    "id": "v8_mh_0530",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Giày chạy bộ tăng giá 25% rồi giảm 20% trên mức giá mới, giá cuối so với ban đầu ra sao?",
+    "options": [
+      "Cao hơn 5% giá gốc",
+      "Bằng đúng giá gốc",
+      "Thấp hơn 5% giá gốc",
+      "Cao hơn 10% giá gốc"
+    ],
+    "answer": 1,
+    "explain": "Từ 100 tăng 25% lên 125 rồi giảm 20% mất đúng 25 nên về 100, trừ nhẩm phần trăm là sập bẫy!"
+  },
+  {
+    "id": "v8_mh_0531",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Trong lúc cả đội chạy dự án căng thẳng, thành ngữ nào sau đây diễn tả đúng tinh thần đoàn kết?",
+    "options": [
+      "Đồng sàng dị mộng",
+      "Một nắng hai sương",
+      "Xôi hỏng bỏng không",
+      "Chung lưng đấu cật"
+    ],
+    "answer": 3,
+    "explain": "Chung lưng đấu cật nghĩa là góp sức đồng lòng, ai chọn đồng sàng dị mộng là rủ cả nhóm tan rã!"
+  },
+  {
+    "id": "v8_mh_0532",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Khi hầm xương bằng nồi kín hơi giúp thịt mau nhừ, nhiệt độ sôi của nước bên trong thay đổi sao?",
+    "options": [
+      "Giảm xuống dưới 100 độ C",
+      "Giữ nguyên mức 100 độ C",
+      "Tăng cao hơn 100 độ C",
+      "Tăng lên đúng 200 độ C"
+    ],
+    "answer": 2,
+    "explain": "Nồi áp suất nén hơi khiến nước sôi trên 100 độ C nên thịt mau nhừ, ai tưởng sôi sớm là hớ!"
+  },
+  {
+    "id": "v8_mh_0533",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Nơi bảo hành nghỉ thứ Bảy Chủ Nhật, gửi laptop cuối thứ Năm hẹn 3 ngày làm việc, lấy hôm nào?",
+    "options": [
+      "Thứ Ba tuần sau",
+      "Chủ Nhật tuần này",
+      "Thứ Hai tuần sau",
+      "Thứ Tư tuần sau"
+    ],
+    "answer": 0,
+    "explain": "Bỏ cuối tuần, đếm 3 ngày làm việc là thứ Sáu, thứ Hai, thứ Ba, vác mặt tới Chủ Nhật là đóng cửa!"
+  },
+  {
+    "id": "v8_mh_0534",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nhiều người tin âm thanh loài này không phản xạ, thực tế khoa học đo tiếng vịt kêu có vang không?",
+    "options": [
+      "Hoàn toàn không có tiếng vang",
+      "Chỉ vang khi kêu dưới nước",
+      "Vẫn có vang nhưng khó nghe",
+      "Chỉ vang khi vịt đang bay"
+    ],
+    "answer": 2,
+    "explain": "Đại học Salford đo được tiếng vịt vẫn vang bình thường, chỉ trùng âm gốc nên dễ nghe nhầm, đừng tin đồn mạng!"
+  },
+  {
+    "id": "v8_mh_0535",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ly lớn có 300 ml matcha latte gồm 10% cốt trà, thêm 100 ml sữa thì cốt trà có mấy ml?",
+    "options": [
+      "Bốn mươi mililit trà",
+      "Ba mươi mililit trà",
+      "Hai lăm mililit trà",
+      "Hai mươi mililit trà"
+    ],
+    "answer": 1,
+    "explain": "Ban đầu có 30 ml trà, rót thêm sữa chỉ làm loãng vị chứ lượng trà giữ nguyên, đừng nhân 400 nhé!"
+  },
+  {
+    "id": "v8_mh_0536",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Nơi khách đứng chờ sang sông gọi là bến đò, đem nói lái cả vần lẫn thanh sẽ thành cụm nào?",
+    "options": [
+      "Bó đền",
+      "Đò bến",
+      "Bò đến",
+      "Bến đồn"
+    ],
+    "answer": 2,
+    "explain": "Đổi trọn vần ên sắc với o huyền từ bến đò thành bò đến, cứ tưởng tới bến ai ngờ bò lết!"
+  },
+  {
+    "id": "v8_mh_0537",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Hẹn cà phê khác giờ: Quân đến sau Bình, Trang đến trước Bình, Linh đến sau Quân, ai đến thứ ba?",
+    "options": [
+      "Bạn Bình",
+      "Bạn Trang",
+      "Bạn Linh",
+      "Bạn Quân"
+    ],
+    "answer": 3,
+    "explain": "Thứ tự đến lần lượt là Trang, Bình, Quân, Linh, nên Quân đứng thứ ba, đọc nhanh là rối như tơ vò!"
+  },
+  {
+    "id": "v8_mh_0538",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cụm từ chỉ nơi xe cộ tấp nập khi nói lái trọn vần lẫn thanh thành đố phường, là cụm nào?",
+    "options": [
+      "Phố phường",
+      "Mặt đường",
+      "Đường phố",
+      "Cầu đường"
+    ],
+    "answer": 2,
+    "explain": "Đường phố đổi trọn vần ương huyền với ô sắc thành đố phường, ai chọn phố phường là rơi bẫy chữ rồi!"
+  },
+  {
+    "id": "v8_mh_0539",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Cả ngày phải xử lý trăm lựa chọn, tối khuya Mai lại chốt đơn bừa bãi do trạng thái nào?",
+    "options": [
+      "Hội chứng sợ bị bỏ lỡ",
+      "Hiệu ứng chi phí chìm",
+      "Hội chứng nghiện mua sắm",
+      "Mệt mỏi ra quyết định"
+    ],
+    "answer": 3,
+    "explain": "Mệt mỏi ra quyết định làm cạn sức tự chủ cuối ngày, nên đêm khuya là ví tiền bay màu không phanh!"
+  },
+  {
+    "id": "v8_mh_0540",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bốn bạn cắm trại chia đều 800 nghìn, Huy ứng 500 nghìn, Minh ứng 300 nghìn, chia tiền Minh ra sao?",
+    "options": [
+      "Chuyển thêm cho Huy 100 nghìn",
+      "Được nhận lại đúng 100 nghìn",
+      "Chuyển thêm cho Huy 200 nghìn",
+      "Hòa tiền không cần đóng thêm"
+    ],
+    "answer": 1,
+    "explain": "Mỗi người chỉ tốn 200 nghìn, Minh ứng 300 nghìn là dư nên nhận lại 100 nghìn, đừng vội chuyển cho Huy!"
+  }
+]

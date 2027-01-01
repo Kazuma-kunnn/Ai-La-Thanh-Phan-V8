@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0381",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Có 17 con trâu, mượn 1 con chia cả 1/2, hai 1/3, út 1/9 thì anh cả hơn út mấy con?",
+    "options": [
+      "Chín con trâu",
+      "Bảy con trâu",
+      "Sáu con trâu",
+      "Năm con trâu"
+    ],
+    "answer": 1,
+    "explain": "Thành 18 con nên cả nhận 9, út nhận 2, hơn nhau đúng 7 con; chia gia tài lơ mơ là thiệt!"
+  },
+  {
+    "id": "v8_mh_0382",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đồng hồ thông minh giá 5 triệu giảm 20%, hôm sau tăng 20% trên giá đã giảm thì còn bao nhiêu?",
+    "options": [
+      "5 triệu đồng",
+      "4,6 triệu đồng",
+      "5,2 triệu đồng",
+      "4,8 triệu đồng"
+    ],
+    "answer": 3,
+    "explain": "Giảm 20% còn 4 triệu, tăng lại 20% của 4 triệu chỉ thành 4,8 triệu; săn sale nhẩm ẩu dễ hớ!"
+  },
+  {
+    "id": "v8_mh_0383",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Xét quy tắc chính tả r/d/gi chuẩn từ điển tiếng Việt, cụm từ nào dưới đây là duy nhất viết đúng?",
+    "options": [
+      "Dấu diếm sự thật",
+      "Dư dả tài chính",
+      "Giành dụm tiền bạc",
+      "Rứt khoát từ chối"
+    ],
+    "answer": 1,
+    "explain": "Chỉ dư dả viết đúng, còn lại phải là giấu giếm, dành dụm và dứt khoát; nhầm chính tả là toang!"
+  },
+  {
+    "id": "v8_mh_0384",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Một phương tiện đi trên sông nước hễ thêm đúng một dấu nặng sẽ hóa thành tên loài hải sản nào?",
+    "options": [
+      "Con mực",
+      "Con vẹm",
+      "Con ghẹ",
+      "Con rạm"
+    ],
+    "answer": 2,
+    "explain": "Từ ghe thêm đúng một dấu nặng thành ghẹ; ai đói bụng chọn con mực là lạc cả đường thủy!"
+  },
+  {
+    "id": "v8_mh_0385",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Từ tả âm thanh đục của chiếc loa hỏng, đổi dấu huyền sang dấu ngã lại thành hành động gì?",
+    "options": [
+      "Đổi hướng đi",
+      "Vẽ bức tranh",
+      "Cưỡi con ngựa",
+      "Gõ nhịp trống"
+    ],
+    "answer": 0,
+    "explain": "Loa bị rè đổi dấu huyền sang ngã thành rẽ là đổi hướng đi; nghe loa rè mà chọn vẽ là trật!"
+  },
+  {
+    "id": "v8_mh_0386",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Tung hai viên xúc xắc cân đối 6 mặt, khả năng ra tổng 7 cao gấp mấy lần ra tổng 2?",
+    "options": [
+      "Cao gấp hai lần",
+      "Cao gấp ba lần",
+      "Cao gấp sáu lần",
+      "Cao gấp bảy lần"
+    ],
+    "answer": 2,
+    "explain": "Trong không gian mẫu 36 tổ hợp, tổng 7 có 6 cách, tổng 2 chỉ 1; đoán ngang nhau là cháy ví!"
+  },
+  {
+    "id": "v8_mh_0387",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ăn lẩu Thái, ăn miếng bò đầu phút 0, cứ 3 phút ăn 1 miếng, đến phút 12 ăn mấy miếng?",
+    "options": [
+      "Bốn miếng bò",
+      "Sáu miếng bò",
+      "Chín miếng bò",
+      "Năm miếng bò"
+    ],
+    "answer": 3,
+    "explain": "Đếm mốc phút 0, 3, 6, 9 và 12 là tròn 5 miếng; lấy 12 chia 3 là mất miếng đầu!"
+  },
+  {
+    "id": "v8_mh_0388",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đặt vé tàu hỏa khứ hồi cùng tuyến, đi 60 km/h về 40 km/h thì vận tốc trung bình bao nhiêu?",
+    "options": [
+      "50 km mỗi giờ",
+      "45 km mỗi giờ",
+      "52 km mỗi giờ",
+      "48 km mỗi giờ"
+    ],
+    "answer": 3,
+    "explain": "Tổng quãng đường chia tổng thời gian cho kết quả 48 km/h; lấy trung bình cộng 50 là rớt môn Lý!"
+  },
+  {
+    "id": "v8_mh_0389",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Axit thường không ăn mòn được nhẫn vàng thật, nhưng thả vào thủy ngân nhiệt độ phòng thì sẽ ra sao?",
+    "options": [
+      "Giữ nguyên sáng bóng",
+      "Nổi hẳn trên mặt",
+      "Tan thành hợp kim",
+      "Bốc cháy rất mạnh"
+    ],
+    "answer": 2,
+    "explain": "Vàng hòa tan nhanh trong thủy ngân tạo hỗn hống bạc trắng; đừng thử kẻo mất toi chiếc nhẫn cưới!"
+  },
+  {
+    "id": "v8_mh_0390",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món phụ kiện đội đầu cổ điển nào hễ nói lái chuẩn vần lại thành bạn hàng quen năm xưa?",
+    "options": [
+      "Chiếc mũ cói",
+      "Chiếc mũ nồi",
+      "Chiếc mũ phớt",
+      "Chiếc mũ cối"
+    ],
+    "answer": 3,
+    "explain": "Mũ cối đảo vần và thanh thành mối cũ là bạn hàng quen; chọn nhầm mũ cói là lái ra mói cũ!"
+  },
+  {
+    "id": "v8_mh_0391",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Theo phân loại thực vật học, loại trái nào dưới đây xếp cùng nhóm quả với cà chua và trái nho?",
+    "options": [
+      "Quả dâu tây",
+      "Quả chuối",
+      "Quả mâm xôi",
+      "Quả xoài"
+    ],
+    "answer": 1,
+    "explain": "Chuối, nho, cà chua đều là quả mọng thực thụ còn dâu tây là quả giả; chọn dâu là sập bẫy!"
+  },
+  {
+    "id": "v8_mh_0392",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chăm khay sen đá nhân đôi số cây mỗi tuần, tuần 12 đầy khay thì tuần mấy đầy một phần tư?",
+    "options": [
+      "Tuần thứ mười",
+      "Tuần thứ ba",
+      "Tuần thứ mười một",
+      "Tuần thứ sáu"
+    ],
+    "answer": 0,
+    "explain": "Tuần 11 đầy nửa khay nên lùi thêm một tuần nữa là tuần 10 đầy một phần tư; chia bốn là toang!"
+  },
+  {
+    "id": "v8_mh_0393",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Khách xem áo xong cười bảo để em đi một vòng rồi quay lại, hàm ý quen thuộc là gì?",
+    "options": [
+      "Sẽ sớm quay lại mua",
+      "Khéo léo từ chối mua",
+      "Muốn chủ tiệm giảm giá",
+      "Đi rủ thêm bạn vào"
+    ],
+    "answer": 1,
+    "explain": "Đây là cách từ chối lịch sự kinh điển để đỡ ngại; chủ tiệm nghe xong là hiểu đi luôn!"
+  },
+  {
+    "id": "v8_mh_0394",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món nước nổi tiếng nào của Việt Nam hễ bỏ đúng chữ cái đầu tiên lại mang nghĩa không kín đáo?",
+    "options": [
+      "Món phở",
+      "Món cháo",
+      "Món miến",
+      "Món bún"
+    ],
+    "answer": 0,
+    "explain": "Chữ phở bỏ chữ cái đầu p còn lại chữ hở là không kín; đói bụng chọn bún là mất điểm!"
+  },
+  {
+    "id": "v8_mh_0395",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "An ứng 5 tháng wifi, Bình ứng 3 tháng; Cường trả 480 nghìn phần 1/3 của mình, An nhận bao nhiêu?",
+    "options": [
+      "420 nghìn đồng",
+      "300 nghìn đồng",
+      "240 nghìn đồng",
+      "360 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Mỗi tháng 180 nghìn nên An ứng 900, trừ phần 480 phải nhận 420 nghìn; chia tỷ lệ 5:3 là lỗ nặng!"
+  },
+  {
+    "id": "v8_mh_0396",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Thi chạy bốn hạng: Lan không nhất không bét, Dũng ngay sau Bình, Chi về trước Bình, hỏi ai về nhì?",
+    "options": [
+      "Bình về nhì",
+      "Chi về nhì",
+      "Lan về nhì",
+      "Dũng về nhì"
+    ],
+    "answer": 2,
+    "explain": "Thứ tự duy nhất là Chi nhất, Lan nhì, Bình ba, Dũng bét; đọc lướt là xếp nhầm bục trao giải!"
+  },
+  {
+    "id": "v8_mh_0397",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Anh trai ruột nay 28 tuổi, gấp đôi tuổi em trai lúc anh bằng tuổi em hiện nay, em mấy tuổi?",
+    "options": [
+      "Em 14 tuổi",
+      "Em 16 tuổi",
+      "Em 21 tuổi",
+      "Em 18 tuổi"
+    ],
+    "answer": 2,
+    "explain": "Hiệu tuổi không đổi nên anh 28, em 21, bảy năm trước em 14; chia đôi vội ra 14 là sập bẫy!"
+  },
+  {
+    "id": "v8_mh_0398",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thấy biển cấm chạm sơn ướt mà tay càng ngứa ngáy muốn sờ thử, tâm lý học gọi đây là gì?",
+    "options": [
+      "Tâm lý đám đông",
+      "Phản ứng ngược",
+      "Hiệu ứng mỏ neo",
+      "Thiên kiến xác nhận"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng phản ứng ngược (reactance) xảy ra khi tự do bị cấm đoán; cứ treo biển cấm là dính sơn!"
+  },
+  {
+    "id": "v8_mh_0399",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Vừa mua chiếc xe màu lạ, hôm sau ra đường thấy đầy người chạy giống hệt, đây là hiệu ứng gì?",
+    "options": [
+      "Ảo tưởng tần suất",
+      "Hiệu ứng hào quang",
+      "Thiên kiến sinh tồn",
+      "Hiệu ứng sân khấu"
+    ],
+    "answer": 0,
+    "explain": "Ảo tưởng tần suất (Baader-Meinhof) khiến não chú ý chọn lọc thứ mới biết; không phải cả phố bắt chước bạn đâu!"
+  },
+  {
+    "id": "v8_mh_0400",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Tiền lương thì so đo từng đồng nhưng có tiền thưởng lại tiêu thoáng tay, kinh tế học gọi là gì?",
+    "options": [
+      "Nghịch lý tiết kiệm",
+      "Ảo giác tiền tệ",
+      "Lạm phát lối sống",
+      "Tài khoản tinh thần"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng tài khoản tinh thần (mental accounting) khiến ta chia ngăn tiền theo nguồn; hết thưởng lại ăn mì gói!"
+  }
+]

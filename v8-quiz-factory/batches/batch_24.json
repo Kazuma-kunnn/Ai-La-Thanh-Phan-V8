@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0461",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Mỗi hũ nến thơm y hệt nhau cháy đúng 4 tiếng, thắp cùng lúc 3 hũ thì bao lâu tắt?",
+    "options": [
+      "Đúng 4 tiếng đồng hồ",
+      "Đúng 12 tiếng liên tục",
+      "Khoảng 8 tiếng mới tắt",
+      "Mất 1 tiếng 20 phút"
+    ],
+    "answer": 0,
+    "explain": "Đốt cùng lúc thì ba hũ cháy song song nên vẫn hết 4 tiếng, đừng nhân ba kẻo mua nến tốn tiền!"
+  },
+  {
+    "id": "v8_mh_0462",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Chỉ tìm chỗ sáng dễ nhìn dù biết rõ làm rơi chìa khóa góc tối, đó là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng đà điểu",
+      "Hiệu ứng hào quang",
+      "Hiệu ứng mù chọn lọc",
+      "Hiệu ứng đèn đường"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng đèn đường chỉ tật chỉ tìm nơi dễ thấy thay vì đúng chỗ, lười thế mất chìa đáng lắm!"
+  },
+  {
+    "id": "v8_mh_0463",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Năng lực ngang nhau nhưng sếp vẫn chấm điểm cao hơn cho nhân viên cùng phòng, đó là thiên kiến gì?",
+    "options": [
+      "Thiên kiến xác nhận niềm tin",
+      "Thiên kiến quy kết cơ bản",
+      "Thiên kiến người trong nhóm",
+      "Thiên kiến lạc quan quá mức"
+    ],
+    "answer": 2,
+    "explain": "Thiên kiến người trong nhóm khiến ta ưu ái phe mình hơn người ngoài, công bằng công sở chỉ là truyền thuyết!"
+  },
+  {
+    "id": "v8_mh_0464",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nếu gõ mạnh một tiếng rồi đo tốc độ lan truyền, âm thanh đi nhanh nhất trong môi trường nào?",
+    "options": [
+      "Trong thanh thép đặc",
+      "Trong khoảng chân không",
+      "Trong không khí loãng",
+      "Trong dòng nước ngọt"
+    ],
+    "answer": 0,
+    "explain": "Sóng âm truyền qua va chạm phân tử nên chạy trong thép nhanh gấp 15 lần khí, chân không thì im bặt!"
+  },
+  {
+    "id": "v8_mh_0465",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên món đồ chơi hình tròn hay mang ra đá, thêm dấu hỏi liền thành lời khen đẹp trai?",
+    "options": [
+      "Banh thành bảnh",
+      "Bóng thành bỏng",
+      "Quay thành quẩy",
+      "Chong thành chỏng"
+    ],
+    "answer": 0,
+    "explain": "Banh thêm dấu hỏi ra bảnh bao đẹp trai, ai chọn bóng thành bỏng là quên bóng đã có dấu sắc!"
+  },
+  {
+    "id": "v8_mh_0466",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Tên loài vật cho lông dệt áo ấm, đổi dấu huyền sang dấu nặng lại hóa thành chữ mang nghĩa cũ?",
+    "options": [
+      "Lừa thành lựa",
+      "Cừu thành cựu",
+      "Mèo thành mẹo",
+      "Chồn thành chộn"
+    ],
+    "answer": 1,
+    "explain": "Cừu đổi dấu huyền thành cựu nghĩa là cũ như cựu người yêu, nghe tới đây chắc nhiều bạn lại nhói tim!"
+  },
+  {
+    "id": "v8_mh_0467",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Năm bạn tự chèo thuyền chở tối đa 2 người sang sông, tính cả đi về cần ít nhất mấy lượt?",
+    "options": [
+      "Chỉ cần 3 lượt chèo",
+      "Đúng 5 lượt qua sông",
+      "Mất 9 lượt tất cả",
+      "Ít nhất 7 lượt chèo"
+    ],
+    "answer": 3,
+    "explain": "Bốn lượt đi kèm ba lượt chèo về đón là 7 lượt, chọn 3 lượt định để thuyền tự bơi về à!"
+  },
+  {
+    "id": "v8_mh_0468",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Phần không gian thoáng trên nóc nhà, khi nói lái sẽ biến thành cụm từ hài hước nào dưới đây?",
+    "options": [
+      "Sướng thân",
+      "Sượng người",
+      "Sượng thân",
+      "Sưng thận"
+    ],
+    "answer": 2,
+    "explain": "Sân thượng tráo vần và dấu nặng thành sượng thân, chọn sướng thân là tự ý đổi dấu nặng sang sắc rồi!"
+  },
+  {
+    "id": "v8_mh_0469",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đĩa cơm chiên dương châu giá 50 nghìn, giảm 20% rồi lại tăng 20% trên giá mới thì thành mấy nghìn?",
+    "options": [
+      "Về đúng 50 nghìn",
+      "Tăng thành 52 nghìn",
+      "Còn đúng 46 nghìn",
+      "Còn đúng 48 nghìn"
+    ],
+    "answer": 3,
+    "explain": "Giảm 20% còn 40 nghìn, tăng 20% trên 40 nghìn chỉ thêm 8 nghìn thành 48 nghìn, đừng tưởng hòa vốn nhé!"
+  },
+  {
+    "id": "v8_mh_0470",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Lúc 6h chỉnh đúng, mỗi giờ chuẩn đồng hồ chậm 5 phút, khi nó chỉ 11h30 thì giờ chuẩn là?",
+    "options": [
+      "Đúng 11 giờ 55 phút",
+      "Đúng 11 giờ 57 phút",
+      "Đúng 12 giờ tròn",
+      "Đúng 11 giờ tròn"
+    ],
+    "answer": 2,
+    "explain": "Mỗi giờ thật nó chạy 55 phút nên 330 phút ứng đúng 6 tiếng thành 12h, chọn 11h55 là trễ họp!"
+  },
+  {
+    "id": "v8_mh_0471",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Gửi email báo cáo sếp mà sai dấu hỏi ngã dễ bị trừ điểm, cụm nào viết đúng chính tả?",
+    "options": [
+      "Sẳn sàng báo cáo",
+      "Chỉnh sửa dữ liệu",
+      "Tránh lảng phí vốn",
+      "Báo cáo ngân quỷ"
+    ],
+    "answer": 1,
+    "explain": "Chỉ chỉnh sửa dữ liệu đúng, còn lại phải viết sẵn sàng, lãng phí và ngân quỹ kẻo gửi sếp quê xệ!"
+  },
+  {
+    "id": "v8_mh_0472",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Do phép vẽ trải phẳng địa cầu làm méo vùng cực, thực tế châu Phi rộng gấp Greenland khoảng mấy lần?",
+    "options": [
+      "Rộng gấp khoảng 2 lần",
+      "Rộng gấp khoảng 5 lần",
+      "Rộng gấp khoảng 10 lần",
+      "Rộng gấp khoảng 14 lần"
+    ],
+    "answer": 3,
+    "explain": "Phép chiếu Mercator phóng đại vùng cực nên đánh lừa mắt, thực tế châu Phi gấp 14 lần Greenland lận đó!"
+  },
+  {
+    "id": "v8_mh_0473",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Bạn đề xuất tăng lương, sếp gật gù bảo để anh tính sau rồi đổi chuyện, hàm ý thật là gì?",
+    "options": [
+      "Sắp duyệt tăng lương ngay",
+      "Từ chối khéo tránh mất lòng",
+      "Nhờ bạn nhắc lại mỗi ngày",
+      "Đang đợi kế toán duyệt lương"
+    ],
+    "answer": 1,
+    "explain": "Để anh tính sau kèm đổi chuyện là từ chối khéo giữ thể diện, ai tin thật thì chờ tới mùa quýt!"
+  },
+  {
+    "id": "v8_mh_0474",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Thứ dùng thắp sáng phòng mỗi tối, khi nói lái sẽ biến thành cụm từ có nghĩa là liền khép lại?",
+    "options": [
+      "Bèn đóng",
+      "Bén đóng",
+      "Bền đọng",
+      "Bóng đọng"
+    ],
+    "answer": 0,
+    "explain": "Bóng đèn tráo vần và dấu thành bèn đóng nghĩa là liền khép lại, chọn bén đóng là lộn dấu thanh rồi!"
+  },
+  {
+    "id": "v8_mh_0475",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đi cắt kính cận, tiệm giảm 30% gọng thứ hai cùng giá, tính tổng hai gọng thực giảm bao nhiêu?",
+    "options": [
+      "Giảm nguyên 30% tổng đơn",
+      "Giảm tầm 20% tổng đơn",
+      "Giảm đúng 15% tổng đơn",
+      "Giảm hẳn 60% tổng đơn"
+    ],
+    "answer": 2,
+    "explain": "Giảm 30% một chiếc chia đều hai chiếc cùng giá chỉ còn 15%, chiêu khuyến mãi này dễ sập bẫy lắm!"
+  },
+  {
+    "id": "v8_mh_0476",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Bốn bạn điểm khác nhau: An không nhất không bét, Chi kém An, Bình ngay trên Khánh, ai đứng nhất?",
+    "options": [
+      "Bình đạt điểm cao nhất",
+      "Khánh đạt điểm cao nhất",
+      "Chi đạt điểm cao nhất",
+      "An đạt điểm cao nhất"
+    ],
+    "answer": 0,
+    "explain": "Để Bình liền trên Khánh và An không nhất bét thì thứ tự buộc là Bình, Khánh, An, Chi, não xoắn chưa!"
+  },
+  {
+    "id": "v8_mh_0477",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Quán hẹn 40 phút, 25 phút xong bạn vui; hẹn 10 phút, 20 phút xong lại cáu, do hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng đám đông",
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng mồi nhử",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng mỏ neo lấy mốc báo trước làm chuẩn so sánh, nên quán khôn cứ báo dư phút là khách vui!"
+  },
+  {
+    "id": "v8_mh_0478",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đặt xe ra sân bay chạy 60 km/h, về đúng đường cũ chạy 30 km/h, vận tốc trung bình cả chuyến?",
+    "options": [
+      "Chính xác 45 km/h",
+      "Chính xác 50 km/h",
+      "Chính xác 35 km/h",
+      "Chính xác 40 km/h"
+    ],
+    "answer": 3,
+    "explain": "Lúc về tốn gấp đôi thời gian nên vận tốc trung bình chỉ 40 km/h, cộng chia đôi ra 45 là trật!"
+  },
+  {
+    "id": "v8_mh_0479",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Người có 7 đốt sống cổ, vậy loài thú cổ dài hơn hai mét ở châu Phi có bao nhiêu đốt?",
+    "options": [
+      "Khoảng 28 đốt sống cổ",
+      "Khoảng 14 đốt sống cổ",
+      "Đúng 7 đốt như người",
+      "Khoảng 35 đốt sống cổ"
+    ],
+    "answer": 2,
+    "explain": "Hươu cao cổ vẫn chỉ có 7 đốt như người nhưng mỗi đốt dài 25 cm, cổ dài đâu cần nhiều xương!"
+  },
+  {
+    "id": "v8_mh_0480",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Cắt thẳng từ trên xuống qua tâm để chia bánh pizza tròn thành 8 miếng đều nhau, cần đúng mấy nhát?",
+    "options": [
+      "Cần đúng 8 nhát cắt",
+      "Cần đúng 4 nhát cắt",
+      "Cần đúng 7 nhát cắt",
+      "Cần đúng 6 nhát cắt"
+    ],
+    "answer": 1,
+    "explain": "Mỗi nhát qua tâm thêm hai miếng nên 4 nhát đủ ra 8 miếng, cắt 8 nhát thành 16 miếng vụn đó!"
+  }
+]

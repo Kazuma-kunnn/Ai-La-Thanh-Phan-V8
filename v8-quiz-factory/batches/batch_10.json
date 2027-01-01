@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0181",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Mỗi hơi thở ta hít vào phổi mỗi giây, chất khí chiếm áp đảo gần bốn phần năm là gì?",
+    "options": [
+      "Khí oxy nuôi sống tế bào",
+      "Hơi nước trong không khí",
+      "Khí nitơ trong tự nhiên",
+      "Khí cacbonic do xe thải"
+    ],
+    "answer": 2,
+    "explain": "Khí quyển chứa tới 78 phần trăm nitơ, oxy chỉ 21 phần trăm; đừng thấy hít thở là chọn bừa!"
+  },
+  {
+    "id": "v8_mh_0182",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Chạy cùng con đường đi đều 40 cây một giờ, về đều 60 cây, tốc độ trung bình cả chuyến?",
+    "options": [
+      "Đúng 48 cây mỗi giờ",
+      "Tròn 50 cây mỗi giờ",
+      "Khoảng 52 cây mỗi giờ",
+      "Đạt 45 cây mỗi giờ"
+    ],
+    "answer": 0,
+    "explain": "Tốc độ trung bình tính theo trung bình điều hòa ra 48 km/h; ai chia đôi lấy 50 là sập bẫy rồi!"
+  },
+  {
+    "id": "v8_mh_0183",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chợ Tết bán hoa cúc 40 nghìn mỗi bó, cứ mua ba tặng một, mang về tám bó tốn bao nhiêu?",
+    "options": [
+      "Trả đủ 280 nghìn đồng",
+      "Trả tròn 320 nghìn đồng",
+      "Trả đúng 200 nghìn đồng",
+      "Trả hết 240 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Tám bó là hai lượt mua ba tặng một, chỉ trả sáu bó bằng 240 nghìn; nhẩm ẩu bay lì xì!"
+  },
+  {
+    "id": "v8_mh_0184",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Đồng nghiệp đầu tiên mượn hai chục trả liền, sau vay năm triệu khiến bạn khó từ chối là chiêu gì?",
+    "options": [
+      "Hiệu ứng chân trong cửa",
+      "Hiệu ứng cửa đập vào mặt",
+      "Hiệu ứng mỏ neo giá bán",
+      "Hiệu ứng bầy đàn công sở"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng chân trong cửa nhờ chuyện nhỏ trước để mở đường nhờ việc lớn; ví mỏng là vì cả nể!"
+  },
+  {
+    "id": "v8_mh_0185",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Lúc gõ vội báo cáo gửi sếp, cụm từ nào sau đây viết đúng chuẩn từ điển tiếng Việt?",
+    "options": [
+      "Chau chuốt hình ảnh",
+      "Chạm trổ tinh xảo",
+      "Trần chừ suốt buổi",
+      "Chân trọng gửi bạn"
+    ],
+    "answer": 1,
+    "explain": "Chỉ chạm trổ đúng chuẩn, còn lại là trau chuốt, chần chừ, trân trọng; sếp soi lỗi là mất thưởng!"
+  },
+  {
+    "id": "v8_mh_0186",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Lương vừa ting ting đã bay sạch trả nợ, ông bà xưa ví tiền vào nhà khó giống hệt điều gì?",
+    "options": [
+      "Gió vào nhà trống",
+      "Nước đổ lá khoai",
+      "Nắng hạn gặp mưa rào",
+      "Muối bỏ giữa bể khơi"
+    ],
+    "answer": 0,
+    "explain": "Tục ngữ nói 'Tiền vào nhà khó như gió vào nhà trống'; lương về chưa kịp ấm tay đã bốc hơi!"
+  },
+  {
+    "id": "v8_mh_0187",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đặt khách sạn 500 nghìn mỗi đêm, nhận phòng chiều mùng 10 trả sáng 13, hóa đơn hết bao nhiêu?",
+    "options": [
+      "Hết tròn 2 triệu đồng",
+      "Hết đúng 1 triệu đồng",
+      "Hết khoảng 2,5 triệu đồng",
+      "Hết đúng 1,5 triệu đồng"
+    ],
+    "answer": 3,
+    "explain": "Chiều 10 đến sáng 13 chỉ ngủ ba đêm, tốn 1,5 triệu; ai đếm bốn ngày là tự nguyện bo lễ tân!"
+  },
+  {
+    "id": "v8_mh_0188",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Một đứa ăn bánh: An tố Bình, Bình và Chi đều chối. Biết đúng một đứa nói thật, ai ăn?",
+    "options": [
+      "Thủ phạm chính là An",
+      "Thủ phạm chính là Bình",
+      "Thủ phạm chính là Chi",
+      "Chưa đủ cơ sở kết luận"
+    ],
+    "answer": 2,
+    "explain": "Chỉ khi Chi ăn thì duy nhất Bình nói thật, An và Chi đều xạo; kẻ im ắng mới là trùm cuối!"
+  },
+  {
+    "id": "v8_mh_0189",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món đồ trên giường giúp ấm đêm đông, thêm dấu ngã liền hóa số chia hết cho hai là gì?",
+    "options": [
+      "Cái chăn hóa số chẵn",
+      "Cái mền hóa chữ mễn",
+      "Cái gối hóa chữ gỗi",
+      "Cái chiếu hóa chữ chiễu"
+    ],
+    "answer": 0,
+    "explain": "Chăn là đồ đắp ngủ, thêm dấu ngã thành chẵn tức số chia hết cho hai; ấm thân mà không lú!"
+  },
+  {
+    "id": "v8_mh_0190",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Động từ chỉ việc lẩn tránh chủ nợ, đổi dấu sắc thành nặng liền hóa bước làm gỏi là từ nào?",
+    "options": [
+      "Chữ lánh đổi thành lạnh",
+      "Chữ khuất đổi thành khuật",
+      "Chữ trốn đổi thành trộn",
+      "Chữ thoát đổi thành thoạt"
+    ],
+    "answer": 2,
+    "explain": "Trốn mang dấu sắc, đổi sang nặng thành trộn đều món gỏi; trốn nợ kỹ mà quên đảo là mất ngon!"
+  },
+  {
+    "id": "v8_mh_0191",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Nhạc cụ dân tộc chỉ một dây, nói lái liền hóa chỗ ngồi oai nhất bữa tiệc là gì?",
+    "options": [
+      "Đàn cò thành đò càn",
+      "Đàn tranh thành đành tran",
+      "Đàn nhị thành đì nhạn",
+      "Đàn bầu thành đầu bàn"
+    ],
+    "answer": 3,
+    "explain": "Đàn bầu đổi vần an và âu giữ nguyên dấu huyền thành đầu bàn; ngồi đó nhớ trả tiền nhé!"
+  },
+  {
+    "id": "v8_mh_0192",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Mùng 1 tháng 7 rơi vào Thứ Hai, vậy đúng ngày mùng 1 tháng 9 cùng năm là thứ mấy?",
+    "options": [
+      "Trùng ngay ngày Thứ Bảy",
+      "Trùng ngay ngày Thứ Sáu",
+      "Trùng ngay Chủ Nhật",
+      "Trùng ngay ngày Thứ Năm"
+    ],
+    "answer": 2,
+    "explain": "Tháng 7 và 8 đều 31 ngày, cộng thành 62 ngày dư 6 nên ra Chủ Nhật; quên là toang ngay!"
+  },
+  {
+    "id": "v8_mh_0193",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Thuê bàn bida hai người đánh một giờ tốn 80 nghìn, bốn người đánh chung một giờ tốn bao nhiêu?",
+    "options": [
+      "Tổng cộng 160 nghìn đồng",
+      "Vẫn đúng 80 nghìn đồng",
+      "Tổng cộng 120 nghìn đồng",
+      "Chỉ tốn 40 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Quán bida tính tiền theo giờ bàn chứ không đếm đầu người nên vẫn 80 nghìn; nhân đôi là bị hố!"
+  },
+  {
+    "id": "v8_mh_0194",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Sau khi rùa biển vùi ổ trứng dưới bãi cát, yếu tố nào quyết định con nở ra đực hay cái?",
+    "options": [
+      "Cặp nhiễm sắc thể giới tính",
+      "Nhiệt độ cát lúc ấp trứng",
+      "Độ mặn nước biển tràn vào",
+      "Kích thước to nhỏ của trứng"
+    ],
+    "answer": 1,
+    "explain": "Rùa biển tuân theo cơ chế TSD: cát ấm nở cái, mát nở đực; trời nóng quá dễ thừa nữ thiếu nam!"
+  },
+  {
+    "id": "v8_mh_0195",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Ra chợ cố trả rẻ để bị chối, rồi nhích lên giá thật khiến chủ gật đầu là hiệu ứng gì?",
+    "options": [
+      "Cánh cửa đập vào mặt",
+      "Hiệu ứng khan hiếm hàng",
+      "Hiệu ứng chân trong cửa",
+      "Thiên kiến xác nhận giá"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng cánh cửa đập vào mặt đòi quá đà rồi nhượng bộ; trả quá tay coi chừng chủ đốt vía!"
+  },
+  {
+    "id": "v8_mh_0196",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Bốn bạn về đích lần lượt: Lâm sau Hải trước Nam còn Khánh sau Lâm không chót, ai chót?",
+    "options": [
+      "Người về chót là Hải",
+      "Người về chót là Lâm",
+      "Người về chót là Khánh",
+      "Người về chót là Nam"
+    ],
+    "answer": 3,
+    "explain": "Thứ tự chuẩn là Hải, Lâm, Khánh rồi mới tới Nam; chạy hụt hơi cuối hàng thì nhớ mua nước mời đội!"
+  },
+  {
+    "id": "v8_mh_0197",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món giải trí cho đôi tai, bỏ đúng chữ H liền hóa phần thịt không dính mỡ là từ nào?",
+    "options": [
+      "Từ khúc bỏ H thành kúc",
+      "Từ chèo bỏ H thành cèo",
+      "Từ nhạc bỏ H thành nạc",
+      "Từ chiếu bỏ H thành ciếu"
+    ],
+    "answer": 2,
+    "explain": "Nhạc bỏ chữ H còn nạc tức thịt không mỡ; vừa nghe nhạc vừa ăn kiêng là đúng bài giảm cân!"
+  },
+  {
+    "id": "v8_mh_0198",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thấy sáu ván liên tiếp về Xỉu, tin ván bảy chắc chắn ra Tài rồi tất tay là lỗi gì?",
+    "options": [
+      "Hiệu ứng bàn tay nóng",
+      "Ngụy biện của con bạc",
+      "Thiên kiến kẻ sống sót",
+      "Hiệu ứng sợ bỏ lỡ kèo"
+    ],
+    "answer": 1,
+    "explain": "Ngụy biện con bạc tưởng xác suất tự cân bằng; hột xí ngầu vô tri đâu có trí nhớ mà thương bạn!"
+  },
+  {
+    "id": "v8_mh_0199",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ly sinh tố bơ 50 nghìn giảm 20%, sau đó cộng thêm topping bằng 20% giá mới, bạn trả bao nhiêu?",
+    "options": [
+      "Vẫn tròn 50 nghìn đồng",
+      "Chỉ hết 48 nghìn đồng",
+      "Tăng lên 52 nghìn đồng",
+      "Chỉ còn 46 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Giảm 20% còn 40 nghìn, cộng thêm 20% của 40 nghìn là 8 nghìn thành 48 nghìn; đừng nhẩm hòa vốn!"
+  },
+  {
+    "id": "v8_mh_0200",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Điện thoại 10 triệu, trả trước 2 triệu rồi góp 12 kỳ mỗi tháng 800 nghìn, bạn trả dư bao nhiêu?",
+    "options": [
+      "Dư đúng 800 nghìn đồng",
+      "Dư đúng 1,2 triệu đồng",
+      "Dư đúng 2 triệu 400 nghìn",
+      "Dư đúng 1,6 triệu đồng"
+    ],
+    "answer": 3,
+    "explain": "Tổng tiền là 2 triệu cộng 9,6 triệu bằng 11,6 triệu, tức dư 1,6 triệu; đọc kỹ trước khi ký nhé!"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0681",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Hai đĩa bánh căn với chén xíu mại 90 nghìn, hai đĩa hơn chén đó 70 nghìn, một đĩa giá mấy?",
+    "options": [
+      "Đúng bốn mươi nghìn",
+      "Tròn tám mươi nghìn",
+      "Chỉ hai mươi nghìn",
+      "Hết đúng mười nghìn"
+    ],
+    "answer": 0,
+    "explain": "Hai đĩa 80 nghìn nên một đĩa đúng 40 nghìn thôi, tính nhầm ra xíu mại thì chủ quán cười thầm."
+  },
+  {
+    "id": "v8_mh_0682",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chiếc ổ cắm điện thông minh giá 200 nghìn, giảm 20% rồi hôm sau tăng lại 20%, giá mới bao nhiêu?",
+    "options": [
+      "Vẫn đúng 200 nghìn",
+      "Còn lại 192 nghìn",
+      "Hạ xuống 180 nghìn",
+      "Tăng lên 208 nghìn"
+    ],
+    "answer": 1,
+    "explain": "Giảm 20% còn 160 nghìn rồi tăng 20% của 160 nghìn ra 192 nghìn, săn sale kiểu này dễ hớ lắm."
+  },
+  {
+    "id": "v8_mh_0683",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Shop treo giá áo 2 triệu rồi gạch đi bán 800 nghìn khiến bạn thấy hời, đó là hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng đám đông",
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng mỏ neo khiến não bám vào giá gốc 2 triệu để tưởng rẻ, chốt đơn xong ví mới khóc thét."
+  },
+  {
+    "id": "v8_mh_0684",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Anh Minh có em dâu là chị Hoa, bé Bi là con vợ chồng Hoa, Bi gọi anh Minh là gì?",
+    "options": [
+      "Gọi là chú ruột",
+      "Gọi là bác ruột",
+      "Gọi là cậu ruột",
+      "Gọi là dượng ruột"
+    ],
+    "answer": 1,
+    "explain": "Chồng Hoa là em trai anh Minh, anh của bố nên Bi gọi bác ruột, gọi nhầm chú là bay lì xì."
+  },
+  {
+    "id": "v8_mh_0685",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Khi chê ai nghe theo lời góp ý lung tung, cách viết thành ngữ nào sau đây chuẩn chính tả nhất?",
+    "options": [
+      "Đẻo cày giữa đường",
+      "Đẽo cày giửa đường",
+      "Đẽo cày giữa đường",
+      "Đẻo cày giửa đường"
+    ],
+    "answer": 2,
+    "explain": "Đẽo gỗ và ở giữa đều dùng dấu ngã, viết sai dấu hỏi là coi như đẽo hỏng luôn điểm văn."
+  },
+  {
+    "id": "v8_mh_0686",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Đi du lịch mê vùng sóng nước xa bờ, nói lái hai tiếng đó lại thành cuốn sách quý nào?",
+    "options": [
+      "Cuốn kinh điển",
+      "Cuốn tự điển",
+      "Cuốn bảo điển",
+      "Cuốn đại điển"
+    ],
+    "answer": 2,
+    "explain": "Biển đảo nói lái đổi vần thành bảo điển, phượt thủ đọc xong tưởng nhặt được bí kíp võ lâm."
+  },
+  {
+    "id": "v8_mh_0687",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Hộp có 5 bi đỏ, 6 xanh, 7 vàng, bốc mù ít nhất mấy viên để chắc có bi đỏ?",
+    "options": [
+      "Đúng 5 viên bi",
+      "Đúng 12 viên bi",
+      "Đúng 13 viên bi",
+      "Đúng 14 viên bi"
+    ],
+    "answer": 3,
+    "explain": "Xui nhất là bốc hết 6 xanh và 7 vàng rồi viên thứ 14 mới trúng đỏ, nhân phẩm yếu phải chịu."
+  },
+  {
+    "id": "v8_mh_0688",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Hiện tại anh 24 tuổi còn em 8 tuổi, sau mấy năm nữa tuổi anh vừa đúng gấp đôi tuổi em?",
+    "options": [
+      "Sau đúng 8 năm",
+      "Sau đúng 16 năm",
+      "Sau đúng 12 năm",
+      "Sau đúng 4 năm"
+    ],
+    "answer": 0,
+    "explain": "Hiệu tuổi luôn là 16 nên lúc em 16 tuổi thì anh 32 tuổi, tức sau 8 năm, bấm máy còn chậm."
+  },
+  {
+    "id": "v8_mh_0689",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Khách ngồi chơi quá khuya, chủ nhà nhìn đồng hồ hỏi đường về có xa không, họ đang bóng gió gì?",
+    "options": [
+      "Muốn chở khách về tận nhà",
+      "Khéo léo nhắc khách nên về",
+      "Muốn mời khách ngủ lại nhà",
+      "Quan tâm hỏi thăm đường đi"
+    ],
+    "answer": 1,
+    "explain": "Hỏi đường xa lúc khuya là phép lịch sự bóng gió tiễn khách, ai tưởng quan tâm thật là vô duyên lắm."
+  },
+  {
+    "id": "v8_mh_0690",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đạp xe ven hồ lượt đi 10 km/giờ, lượt về cùng quãng đường 30 km/giờ, vận tốc trung bình bao nhiêu?",
+    "options": [
+      "Vừa tròn 20 km/giờ",
+      "Đúng bằng 15 km/giờ",
+      "Xấp xỉ 18 km/giờ",
+      "Nhỉnh hơn 22 km/giờ"
+    ],
+    "answer": 1,
+    "explain": "Tổng quãng đường chia tổng thời gian ra 15 km/giờ chứ không chia đôi, đạp kiểu 20 là gãy giò."
+  },
+  {
+    "id": "v8_mh_0691",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ly cacao đá 30 nghìn đang ưu đãi mua 2 tặng 1, đặt đúng 6 ly phải trả bao nhiêu tiền?",
+    "options": [
+      "Trả đúng 150 nghìn",
+      "Trả đúng 180 nghìn",
+      "Trả đúng 120 nghìn",
+      "Trả đúng 90 nghìn"
+    ],
+    "answer": 2,
+    "explain": "Mua 2 tặng 1 nên 6 ly chỉ tính tiền 4 ly bằng 120 nghìn, trả 150 là boa thẳng cho quán."
+  },
+  {
+    "id": "v8_mh_0692",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Sắp mua máy mới, bạn cày 50 bài đánh giá dù chẳng giúp chọn đúng hơn, đó là thiên kiến nào?",
+    "options": [
+      "Thiên kiến xác nhận",
+      "Thiên kiến sống sót",
+      "Thiên kiến hiện trạng",
+      "Thiên kiến thông tin"
+    ],
+    "answer": 3,
+    "explain": "Thiên kiến thông tin khiến ta thích gom dữ liệu thừa cho yên tâm, xem xong vẫn chốt bừa theo màu đẹp."
+  },
+  {
+    "id": "v8_mh_0693",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Rót nước nóng và nước lạnh vào hai cốc y hệt nhau nghe tiếng khác hẳn, nguyên nhân chính do đâu?",
+    "options": [
+      "Độ nhớt nước thay đổi",
+      "Áp suất khí quyển đổi",
+      "Khối lượng cốc biến đổi",
+      "Trọng lực tác động khác"
+    ],
+    "answer": 0,
+    "explain": "Nước nóng có độ nhớt thấp hơn nước lạnh nên tạo bọt và âm thanh khác, tai thính là phân biệt ngay."
+  },
+  {
+    "id": "v8_mh_0694",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Giả sử có bể nước siêu lớn, hành tinh nào trong Hệ Mặt Trời thả vào vẫn nổi trên mặt nước?",
+    "options": [
+      "Hành tinh Sao Thổ",
+      "Hành tinh Sao Mộc",
+      "Hành tinh Sao Thủy",
+      "Hành tinh Sao Hỏa"
+    ],
+    "answer": 0,
+    "explain": "Sao Thổ cấu tạo chủ yếu từ khí nhẹ, khối lượng riêng nhỏ hơn nước nên nổi ngon ơ dù to xác."
+  },
+  {
+    "id": "v8_mh_0695",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nhìn bầy côn trùng nhỏ xíu tha mồi suốt ngày đêm, thực tế loài kiến thợ ngủ nghỉ theo cách nào?",
+    "options": [
+      "Thức trắng suốt cả đời",
+      "Ngủ liền mạch ban đêm",
+      "Chợp mắt hàng trăm lần",
+      "Ngủ đông trọn nửa năm"
+    ],
+    "answer": 2,
+    "explain": "Kiến thợ ngủ hàng trăm giấc siêu ngắn khoảng một phút mỗi ngày, cày KPI kiểu này dân văn phòng chào thua."
+  },
+  {
+    "id": "v8_mh_0696",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lướt app hẹn hò thấy cả nghìn người đẹp nhưng càng khó chọn ai, đó là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng sợ bỏ lỡ",
+      "Hiệu ứng quen thuộc",
+      "Hiệu ứng kẻ ngoài cuộc",
+      "Nghịch lý của lựa chọn"
+    ],
+    "answer": 3,
+    "explain": "Nghịch lý lựa chọn khiến quá nhiều phương án lại gây tê liệt quyết định, cuối cùng vẫn ế bền vững."
+  },
+  {
+    "id": "v8_mh_0697",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Bộ phận nằm hai bên khuôn mặt người, hễ bỏ dấu sắc đi lại thành thứ ai cũng sợ ban đêm?",
+    "options": [
+      "Thành con sâu bọ",
+      "Thành con muỗi vằn",
+      "Thành bóng con ma",
+      "Thành con dơi đêm"
+    ],
+    "answer": 2,
+    "explain": "Cặp má trên mặt bỏ dấu sắc biến thành ma ngay lập tức, đi đêm nhớ đừng tự soi gương."
+  },
+  {
+    "id": "v8_mh_0698",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Hoạt động khéo tay dùng kim tạo áo len ấm, thêm dấu nặng vào bỗng hóa thứ cực nguy hiểm nào?",
+    "options": [
+      "Hóa thành cây kiếm",
+      "Hóa thành viên đạn",
+      "Hóa thành quả bom",
+      "Hóa thành mũi tên"
+    ],
+    "answer": 1,
+    "explain": "Đan len thêm dấu nặng thành đạn ngay lập tức, tặng áo kiểu này người yêu chạy mất dép."
+  },
+  {
+    "id": "v8_mh_0699",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tiệc tất niên 5 người hết 1 triệu, một người góp 100 nghìn về sớm, 4 bạn còn lại đóng mấy?",
+    "options": [
+      "Mỗi người 200 nghìn",
+      "Mỗi người 250 nghìn",
+      "Mỗi người 180 nghìn",
+      "Mỗi người 225 nghìn"
+    ],
+    "answer": 3,
+    "explain": "Trừ 100 nghìn còn 900 nghìn chia đều 4 người là 225 nghìn, về sớm mà khôn thế này ai chơi lại."
+  },
+  {
+    "id": "v8_mh_0700",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Đồ công nghệ tân tiến hợp thời, nói lái tính từ hai tiếng đó lại thành cụm từ than phiền nào?",
+    "options": [
+      "Cụm từ tốn nước",
+      "Cụm từ cháy túi",
+      "Cụm từ hao xăng",
+      "Cụm từ hại điện"
+    ],
+    "answer": 3,
+    "explain": "Hiện đại nói lái đổi vần thành hại điện cực chuẩn, nhà thông minh quá cuối tháng nhìn hóa đơn muốn xỉu."
+  }
+]

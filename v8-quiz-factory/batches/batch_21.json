@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0401",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bốn chảo cùng bật, mỗi chảo đúc một bánh xèo hết ba phút, đúc tám cái nhanh nhất bao lâu?",
+    "options": [
+      "Mất đúng sáu phút",
+      "Mất đúng ba phút",
+      "Mất đúng chín phút",
+      "Mất đúng mười hai phút"
+    ],
+    "answer": 0,
+    "explain": "Một mẻ bốn chảo xong bốn cái trong ba phút nên tám cái mất sáu phút, tính nhầm chỉ còn hít khói."
+  },
+  {
+    "id": "v8_mh_0402",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Loại sợi làm từ củ dong hay nấu cùng thịt gà, đổi dấu sắc sang ngã sẽ mang nghĩa gì?",
+    "options": [
+      "Sợi dây thừng bện rất to",
+      "Vùng đất rộng lớn ven sông",
+      "Không phải trả hay đóng",
+      "Hành động cắn nhỏ đồ ăn"
+    ],
+    "answer": 2,
+    "explain": "Sợi củ dong là miến, đổi sắc sang ngã thành miễn nghĩa là khỏi trả tiền, nghe miễn phí ai chẳng khoái."
+  },
+  {
+    "id": "v8_mh_0403",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Nghề thiết kế máy móc và công trình, nếu nói lái chuẩn âm vần sẽ thành người tu hành nào?",
+    "options": [
+      "Sư thầy trụ trì",
+      "Đạo sĩ ẩn danh",
+      "Tu sĩ khổ hạnh",
+      "Cư sĩ tại gia"
+    ],
+    "answer": 3,
+    "explain": "Kỹ sư đổi vần cùng thanh điệu ra cư sĩ là người tu tại gia, đổi nghề cái thành thanh tịnh luôn."
+  },
+  {
+    "id": "v8_mh_0404",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Cuối tháng cạn ví phải tìm cách vượt khó, cụm từ thuần Việt nào dưới đây viết đúng chính tả?",
+    "options": [
+      "Chật vật xoay sở",
+      "Chật vật xoay xở",
+      "Chật vật soay xở",
+      "Chật vật soay sở"
+    ],
+    "answer": 1,
+    "explain": "Chuẩn từ điển là xoay xở với hai chữ x, viết xoay sở sai bét y như cảnh cuối tháng cạn ví."
+  },
+  {
+    "id": "v8_mh_0405",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Vali du lịch giá một triệu, shop tăng 20% thành giá mới rồi giảm 20% giá đó, khách trả bao nhiêu?",
+    "options": [
+      "Đúng 1 triệu đồng",
+      "Còn 960 nghìn đồng",
+      "Còn 980 nghìn đồng",
+      "Tới 1,04 triệu đồng"
+    ],
+    "answer": 1,
+    "explain": "Tăng 20% lên 1,2 triệu, giảm 20% mức mới còn 960 nghìn đồng, ai tưởng huề vốn là bị shop dắt mũi."
+  },
+  {
+    "id": "v8_mh_0406",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Thay vì sắt chở oxy như người, sinh vật tám xúc tu dưới biển dùng đồng nên máu có màu gì?",
+    "options": [
+      "Màu xanh lam",
+      "Màu đen mực",
+      "Màu vàng đồng",
+      "Màu trắng đục"
+    ],
+    "answer": 0,
+    "explain": "Bạch tuộc dùng hemocyanin chứa đồng nên máu xanh lam khi chở oxy, đừng nhầm với mực đen lúc nó bỏ chạy."
+  },
+  {
+    "id": "v8_mh_0407",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Bà ngoại anh Khánh chỉ sinh một con gái ruột, anh Khánh gọi vợ em trai ruột người đó là gì?",
+    "options": [
+      "Là dì bên ngoại",
+      "Là mợ bên ngoại",
+      "Là thím bên nội",
+      "Là cô bên ngoại"
+    ],
+    "answer": 1,
+    "explain": "Con gái duy nhất của bà ngoại là mẹ Khánh, vợ em trai mẹ là mợ, gọi nhầm là mất lì xì."
+  },
+  {
+    "id": "v8_mh_0408",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Hành động tự động mỗi giây giúp duy trì sự sống, bỏ dấu hỏi đi liền biến thành loại hình nào?",
+    "options": [
+      "Truyện ngắn hiện đại",
+      "Kịch nói sân khấu",
+      "Thơ ca có vần điệu",
+      "Nhạc trẻ sôi động"
+    ],
+    "answer": 2,
+    "explain": "Hành động đó là thở, bỏ dấu hỏi thành thơ ca vần điệu, thiếu cả hai chắc cuộc đời khô khan lắm."
+  },
+  {
+    "id": "v8_mh_0409",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Minh trượt patin lượt đi 12 km/h rồi trượt về đúng quãng đó 6 km/h, tốc độ trung bình bao nhiêu?",
+    "options": [
+      "Đúng 8 km/h",
+      "Đúng 9 km/h",
+      "Đúng 10 km/h",
+      "Đúng 7,5 km/h"
+    ],
+    "answer": 0,
+    "explain": "Lượt về tốn giờ gấp đôi nên tổng đường chia tổng giờ ra 8 km/h, cộng chia đôi là té sấp mặt."
+  },
+  {
+    "id": "v8_mh_0410",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Đi chơi cả tuần rất vui nhưng phút cuối gặp sự cố khiến bạn chê sạch, đó là hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng đỉnh cuối",
+      "Hiệu ứng tương phản",
+      "Hiệu ứng hào quang",
+      "Hiệu ứng khan hiếm"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng đỉnh cuối khiến não nhớ nhất lúc đỉnh và lúc kết, đoạn kết tệ là bay sạch công sức."
+  },
+  {
+    "id": "v8_mh_0411",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Đầu tuần hô hào tập gym rồi tập hai hôm bỏ ngang, thành ngữ nào châm biếm thói nửa vời này?",
+    "options": [
+      "Đẽo cày giữa đường",
+      "Thả mồi bắt bóng",
+      "Múa rìu qua mắt thợ",
+      "Đánh trống bỏ dùi"
+    ],
+    "answer": 3,
+    "explain": "Đánh trống bỏ dùi chỉ thói khởi đầu rầm rộ rồi bỏ ngang, nghe xong nhìn tấm thẻ gym mà cay mắt."
+  },
+  {
+    "id": "v8_mh_0412",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Thấy một người khổ liền xót giúp ngay, nghe nghìn người lại thờ ơ lướt qua, đó là hiện tượng gì?",
+    "options": [
+      "Hiệu ứng người ngoài cuộc",
+      "Hiệu ứng lan truyền cảm xúc",
+      "Thiên kiến sống sót số liệu",
+      "Mất cảm giác theo số lượng"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng mất cảm giác theo số lượng khiến não thương một người hơn nghìn người, nhìn thống kê là trơ ngay."
+  },
+  {
+    "id": "v8_mh_0413",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Đồng hồ cát 4 và 7 phút cùng lật, hết lật ngay, xong hai lượt nhỏ cái lớn còn mấy phút?",
+    "options": [
+      "Còn đúng 6 phút",
+      "Còn đúng 1 phút",
+      "Còn đúng 3 phút",
+      "Còn đúng 4 phút"
+    ],
+    "answer": 0,
+    "explain": "Phút 8 cái nhỏ xong hai lượt, cái lớn vừa lật phút 7 nên còn 6 phút, chốt 1 phút là toang."
+  },
+  {
+    "id": "v8_mh_0414",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Bạn khuyên bớt ăn ngọt, cư dân mạng bẻ sang bạn ghét thợ làm bánh, đây là lỗi tranh luận gì?",
+    "options": [
+      "Ngụy biện công kích",
+      "Ngụy biện người rơm",
+      "Ngụy biện dốc trượt",
+      "Ngụy biện vòng tròn"
+    ],
+    "answer": 1,
+    "explain": "Ngụy biện người rơm là bóp méo ý đối phương để công kích, chiêu tủ của bàn phím thủ lúc đuối lý."
+  },
+  {
+    "id": "v8_mh_0415",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Gọi hai ly trà sữa full topping cùng giá, ly sau giảm 50%, tính ra tổng đơn giảm bao nhiêu?",
+    "options": [
+      "Giảm đúng 50%",
+      "Giảm đúng 25%",
+      "Giảm đúng 30%",
+      "Giảm đúng 20%"
+    ],
+    "answer": 1,
+    "explain": "Ly đầu nguyên giá, ly sau giảm nửa nên tổng đơn chỉ giảm 25%, thấy biển 50% mà chốt vội dễ hố."
+  },
+  {
+    "id": "v8_mh_0416",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Bảy đội đá vòng tròn một lượt rồi hai đội nhất nhì đá thêm chung kết, tổng cộng có mấy trận?",
+    "options": [
+      "Tổng 21 trận đấu",
+      "Tổng 43 trận đấu",
+      "Tổng 28 trận đấu",
+      "Tổng 22 trận đấu"
+    ],
+    "answer": 3,
+    "explain": "Vòng tròn 7 đội có 21 trận, cộng thêm 1 trận chung kết thành 22 trận, bỏ quên là khỏi trao cúp."
+  },
+  {
+    "id": "v8_mh_0417",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Phòng trọ chia 450 nghìn điện theo ngày ở, Hùng ở 30 ngày còn Quân 15 ngày, Quân đóng bao nhiêu?",
+    "options": [
+      "Đóng 112,5 nghìn",
+      "Đóng 225 nghìn",
+      "Đóng 150 nghìn",
+      "Đóng 180 nghìn"
+    ],
+    "answer": 2,
+    "explain": "Tổng 45 ngày ở nên Quân gánh một phần ba tức 150 nghìn, chia đôi hai lần là cãi nhau vỡ phòng."
+  },
+  {
+    "id": "v8_mh_0418",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Đạp xe xuôi gió thì rất nhẹ, nhưng lúc chạy đà cất cánh, phi công lại ưu tiên hướng gió nào?",
+    "options": [
+      "Chạy xuôi chiều gió",
+      "Đón gió tạt ngang cánh",
+      "Chờ trời lặng hẳn gió",
+      "Chạy ngược chiều gió"
+    ],
+    "answer": 3,
+    "explain": "Ngược gió tăng luồng khí qua cánh theo nguyên lý Bernoulli giúp nâng sớm hơn, đừng mang kiểu đạp xe lên trời."
+  },
+  {
+    "id": "v8_mh_0419",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Xét cả các vùng lãnh thổ hải ngoại, quốc gia nào đang sở hữu nhiều múi giờ nhất trên thế giới?",
+    "options": [
+      "Liên bang Nga",
+      "Vương quốc Anh",
+      "Cộng hòa Pháp",
+      "Hợp chúng quốc Mỹ"
+    ],
+    "answer": 2,
+    "explain": "Nhờ lãnh thổ hải ngoại, Pháp có 12 múi giờ vượt Nga 11 múi, đừng thấy to xác mà chốt vội nhé."
+  },
+  {
+    "id": "v8_mh_0420",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Loại quả mọc thành từng nải, chín vỏ vàng ruột mềm, đổi dấu sắc thành dấu ngã sẽ ra thứ gì?",
+    "options": [
+      "Vùng đất khô cằn",
+      "Con suối chảy xiết",
+      "Dãy hạt nối tiếp",
+      "Cây chổi quét nhà"
+    ],
+    "answer": 2,
+    "explain": "Quả mọc thành nải là chuối, đổi sắc sang ngã thành chuỗi là dãy nối tiếp, nhắc chuỗi thua game lại cay."
+  }
+]

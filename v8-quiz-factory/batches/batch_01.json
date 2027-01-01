@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0001",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Món bánh nóng gói lá chuối nhân thịt mộc nhĩ, đổi dấu huyền thành sắc sẽ ra tên gì?",
+    "options": [
+      "Bánh giòn",
+      "Bánh giỏ",
+      "Bánh gió",
+      "Bánh béo"
+    ],
+    "answer": 2,
+    "explain": "Đó là bánh giò, đổi huyền thành sắc ra bánh gió. Ăn món này chắc no nhờ hít khí trời!"
+  },
+  {
+    "id": "v8_mh_0002",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nhỏ giọt nước vào chảo 130 độ C và chảo 250 độ C, giọt nào lâu bay hơi hơn?",
+    "options": [
+      "Chảo nóng 250 độ C",
+      "Chảo nóng 130 độ C",
+      "Bay hơi nhanh như nhau",
+      "Giọt 250 độ nổ tan"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng Leidenfrost tạo lớp đệm hơi cách nhiệt ở 250 độ C. Chảo càng nóng gắt nước càng sống dai!"
+  },
+  {
+    "id": "v8_mh_0003",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Thứ hay đeo cổ tay để xem giờ, đem tên nó nói lái chuẩn vần sẽ ra cụm nào?",
+    "options": [
+      "Hồ đồng",
+      "Đồi hồng",
+      "Hồng đò",
+      "Đồ hồng"
+    ],
+    "answer": 3,
+    "explain": "Đồng hồ tráo vần ông và ô thành đồ hồng. Chưa kịp xem giờ đã hóa tín đồ màu hường!"
+  },
+  {
+    "id": "v8_mh_0004",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Vuốt màn hình đúng nhịp khi quay gacha để tăng tỷ lệ ra tướng hiếm là biểu hiện tâm lý nào?",
+    "options": [
+      "Ngụy biện con bạc",
+      "Thiên kiến xác nhận",
+      "Ảo giác kiểm soát",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 2,
+    "explain": "Ảo giác kiểm soát khiến ta tưởng thao tác tay đổi được xác suất. Vuốt cháy màn hình vẫn lệch thôi!"
+  },
+  {
+    "id": "v8_mh_0005",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Chúc bạn bè có tương lai tươi sáng rực rỡ, cụm từ nào dưới đây viết đúng chính tả?",
+    "options": [
+      "Sáng lạn",
+      "Xán lạn",
+      "Sán lạn",
+      "Xáng lạn"
+    ],
+    "answer": 1,
+    "explain": "Chuẩn từ điển là xán lạn nghĩa là rực rỡ, chẳng dính chữ sáng. Viết sai hoài tương lai hơi tối đấy!"
+  },
+  {
+    "id": "v8_mh_0006",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Loài thân mềm ba tim dưới biển thích bò hơn bơi, vì hễ bơi là tim chính sẽ ra sao?",
+    "options": [
+      "Đập nhanh gấp ba lần",
+      "Đảo ngược chiều bơm máu",
+      "Tạm ngừng đập gây mệt",
+      "Co nhỏ lại giảm áp suất"
+    ],
+    "answer": 2,
+    "explain": "Khi bơi, tim hệ thống của bạch tuộc ngừng đập khiến nó nhanh mệt. Bởi vậy nó chọn bò cho nhàn!"
+  },
+  {
+    "id": "v8_mh_0007",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tô phở 80 nghìn tăng 25% dịp lễ, qua lễ giảm 25% theo giá mới thì giờ bán bao nhiêu?",
+    "options": [
+      "Đúng 80 nghìn đồng",
+      "Còn 75 nghìn đồng",
+      "Còn 70 nghìn đồng",
+      "Lên 85 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Tăng 25% thành 100 nghìn, giảm 25% của 100 nghìn còn 75 nghìn. Chủ quán tính kiểu này lỗ sấp mặt!"
+  },
+  {
+    "id": "v8_mh_0008",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Đi ăn chỗ lạ, bạn bỏ qua quán vắng để chen vào quán xếp hàng dài là dính bẫy gì?",
+    "options": [
+      "Hiệu ứng đám đông",
+      "Hiệu ứng chim mồi",
+      "Hiệu ứng quen thuộc",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 0,
+    "explain": "Hiệu ứng đám đông khiến ta tin cứ đông là ngon. Ăn dở ẹc mới biết cả lũ đều đi lạc!"
+  },
+  {
+    "id": "v8_mh_0009",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bàn nhậu hết 600 nghìn, Tùng rủ thêm 4 bạn cùng uống rồi chia đều, vậy mỗi người góp bao nhiêu?",
+    "options": [
+      "Góp 150 nghìn đồng",
+      "Góp 100 nghìn đồng",
+      "Góp 120 nghìn đồng",
+      "Góp 200 nghìn đồng"
+    ],
+    "answer": 2,
+    "explain": "Tùng cộng 4 bạn là 5 người, chia đều ra 120 nghìn. Ai chia 4 là tính bỏ quên Tùng rồi!"
+  },
+  {
+    "id": "v8_mh_0010",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Nạp thẻ game bị trừ 20% phí mệnh giá, muốn nhận đủ 120 nghìn trong ví phải nạp thẻ bao nhiêu?",
+    "options": [
+      "Thẻ 140 nghìn đồng",
+      "Thẻ 144 nghìn đồng",
+      "Thẻ 160 nghìn đồng",
+      "Thẻ 150 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Thẻ 150 nghìn trừ 20% phí còn đúng 120 nghìn. Chọn 144 nghìn là nạp thiếu lại tốn thêm thẻ nữa!"
+  },
+  {
+    "id": "v8_mh_0011",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Long và Minh là hai con trai ruột duy nhất, Tí gọi Long là chú ruột, vậy gọi Minh là gì?",
+    "options": [
+      "Gọi là bố ruột",
+      "Gọi là bác ruột",
+      "Gọi là cậu ruột",
+      "Gọi là ông nội"
+    ],
+    "answer": 0,
+    "explain": "Chỉ hai anh em trai, Long là chú ruột thì Minh chính là bố ruột. Suýt nữa gọi bố bằng bác!"
+  },
+  {
+    "id": "v8_mh_0012",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Vật bằng đá lõm lòng dùng giã gạo ngày xưa, đem tên nó nói lái chuẩn vần sẽ ra loài gì?",
+    "options": [
+      "Con cá đối",
+      "Con cá đồi",
+      "Con cá đuối",
+      "Con cá đói"
+    ],
+    "answer": 0,
+    "explain": "Cối đá tráo vần ôi và a thành cá đối. Chọn cá đuối là tự chế thêm chữ u rồi nhé!"
+  },
+  {
+    "id": "v8_mh_0013",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Vật lưỡi sắc dùng thái thịt trên thớt, bỏ chữ cái đầu thì tên nó chỉ chỗ nào?",
+    "options": [
+      "Khu rừng rậm rạp",
+      "Nơi đào nuôi cá",
+      "Sân phơi thóc lúa",
+      "Góc tủ đựng chén"
+    ],
+    "answer": 1,
+    "explain": "Vật đó là dao, bỏ chữ d thành ao nuôi cá. Thái thịt xong mà nghĩ ra góc tủ là toang!"
+  },
+  {
+    "id": "v8_mh_0014",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Mua thêm món đồ thừa 200 nghìn để được miễn ship 15 nghìn, kiểu khôn vặt này đúng thành ngữ nào?",
+    "options": [
+      "Đục nước béo cò",
+      "Khôn nhà dại chợ",
+      "Tham bát bỏ mâm",
+      "Ném đá giấu tay"
+    ],
+    "answer": 2,
+    "explain": "Tham bát bỏ mâm là ham lợi nhỏ mà mất lớn. Săn mã miễn ship kiểu này ví bay màu sớm!"
+  },
+  {
+    "id": "v8_mh_0015",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Hàng mua vé 15 người, Lan thứ 10 từ đầu, Hùng thứ 11 từ cuối, hỏi giữa họ có mấy người?",
+    "options": [
+      "Có 6 người đứng giữa",
+      "Có 4 người đứng giữa",
+      "Có 5 người đứng giữa",
+      "Có 3 người đứng giữa"
+    ],
+    "answer": 1,
+    "explain": "Hùng đứng số 5, Lan đứng số 10 nên kẹp giữa có 4 người. Quên trừ hai người này là toang!"
+  },
+  {
+    "id": "v8_mh_0016",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Tung đồng xu chuẩn liên tục, đua xem Sấp-Ngửa-Ngửa hay Ngửa-Ngửa-Sấp ra trước thì bên nào dễ thắng hơn?",
+    "options": [
+      "Hai chuỗi ngang nhau 50%",
+      "Ngửa-Ngửa-Sấp thắng tới 75%",
+      "Tùy lực tay người tung",
+      "Sấp-Ngửa-Ngửa thắng tới 75%"
+    ],
+    "answer": 3,
+    "explain": "Theo nghịch lý Penney, Sấp-Ngửa-Ngửa thắng 75% vì chặn đầu trừ khi mở màn hai Ngửa. Cược 50-50 là bay ví!"
+  },
+  {
+    "id": "v8_mh_0017",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Shipper đi 6 km với 30 km/h, về đúng đường đó 20 km/h, vận tốc trung bình cả chặng bao nhiêu?",
+    "options": [
+      "Đạt đúng 24 km/h",
+      "Đạt đúng 25 km/h",
+      "Đạt đúng 26 km/h",
+      "Đạt đúng 22 km/h"
+    ],
+    "answer": 0,
+    "explain": "Tổng 12 km đi mất 30 phút nên đạt 24 km/h. Ai chọn 25 là bị kẹt xe đánh lừa rồi!"
+  },
+  {
+    "id": "v8_mh_0018",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Shop đẩy giá gốc lên 1 triệu rồi gạch ngang bán 499 nghìn khiến khách tưởng hời là chiêu gì?",
+    "options": [
+      "Hiệu ứng chim mồi",
+      "Hiệu ứng khan hiếm",
+      "Hiệu ứng sở hữu",
+      "Hiệu ứng mỏ neo"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng mỏ neo ghim giá 1 triệu làm chuẩn để 499 nghìn thấy rẻ. Tưởng hời hóa ra bị úp bô!"
+  },
+  {
+    "id": "v8_mh_0019",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Cầu thang đều nhau, từ tầng 1 lên 3 mất 36 bậc, hỏi từ tầng 1 lên 6 mất mấy bậc?",
+    "options": [
+      "Mất đúng 72 bậc thang",
+      "Mất đúng 90 bậc thang",
+      "Mất đúng 108 bậc thang",
+      "Mất đúng 84 bậc thang"
+    ],
+    "answer": 1,
+    "explain": "Hai nhịp hết 36 bậc tức 18 bậc mỗi nhịp, năm nhịp lên tầng 6 ra 90 bậc. Nhân đôi là toang!"
+  },
+  {
+    "id": "v8_mh_0020",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Mua vé xe Tết 500k bán 600k, xong mua lại 700k bán tiếp 800k, hỏi cuối cùng lãi bao nhiêu?",
+    "options": [
+      "Lãi đúng 100 nghìn",
+      "Hòa vốn không lãi",
+      "Lãi đúng 300 nghìn",
+      "Lãi đúng 200 nghìn"
+    ],
+    "answer": 3,
+    "explain": "Tổng chi 1,2 triệu, tổng thu 1,4 triệu nên lãi đúng 200 nghìn. Ai tính hòa vốn đừng đi buôn vé!"
+  }
+]

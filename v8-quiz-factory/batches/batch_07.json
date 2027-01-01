@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0121",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Cô bán cá cười ngất khi khách định mua đầu cá lại lỡ nói lái thành môn thể thao nào?",
+    "options": [
+      "Bộ môn đấu vật",
+      "Bộ môn cầu lông",
+      "Bộ môn bóng đá",
+      "Bộ môn đá cầu"
+    ],
+    "answer": 3,
+    "explain": "Đầu cá nói lái đổi vần thành đá cầu chuẩn xác; ra chợ kiểu này khéo xách cầu về nấu canh."
+  },
+  {
+    "id": "v8_mh_0122",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Tiệm giặt là có 3 máy khóa trọn 30 phút mỗi mẻ, sấy 4 mẻ tốn tối thiểu bao lâu?",
+    "options": [
+      "Mất đúng 40 phút",
+      "Mất đúng 60 phút",
+      "Mất đúng 30 phút",
+      "Mất đúng 120 phút"
+    ],
+    "answer": 1,
+    "explain": "Ba mẻ đầu 30 phút, mẻ tư chạy lượt hai thành 60 phút; ai nhân tam suất ra 40 phút toang."
+  },
+  {
+    "id": "v8_mh_0123",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Bố mẹ anh Minh sinh 5 con ruột chỉ 2 gái, vậy cậu con trai út có mấy anh trai ruột?",
+    "options": [
+      "Có ba anh trai",
+      "Có bốn anh trai",
+      "Có một anh trai",
+      "Có hai anh trai"
+    ],
+    "answer": 3,
+    "explain": "Năm con trừ hai gái còn ba trai, trừ cậu út ra còn hai anh; quên trừ chính mình là sập bẫy."
+  },
+  {
+    "id": "v8_mh_0124",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Bật đèn pin sáng tức thì nhưng hạt điện tử chạy dọc dây đồng thực ra di chuyển nhanh cỡ nào?",
+    "options": [
+      "Nhanh bằng tia chớp",
+      "Chậm hơn con ốc sên",
+      "Nhanh ngang máy bay",
+      "Nhanh bằng vận tốc âm"
+    ],
+    "answer": 1,
+    "explain": "Đèn sáng nhờ sóng điện trường, còn vận tốc trôi điện tử chậm hơn ốc sên; đừng tưởng chạy vèo vèo nha."
+  },
+  {
+    "id": "v8_mh_0125",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Quán ăn ép xóa bài chê nhưng lại khiến cả mạng tò mò chia sẻ rầm rộ là hiệu ứng gì?",
+    "options": [
+      "Hiệu ứng Streisand",
+      "Hiệu ứng đám đông",
+      "Hiệu ứng hào quang",
+      "Hiệu ứng cánh bướm"
+    ],
+    "answer": 0,
+    "explain": "Càng cấm đoán càng gây tò mò bùng nổ là hiệu ứng Streisand; xử lý khủng hoảng kiểu đổ dầu vào lửa."
+  },
+  {
+    "id": "v8_mh_0126",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Để biến thành cơ quan đập liên tục trong lồng ngực, bạn phải bỏ dấu sắc khỏi từ chỉ màu nào?",
+    "options": [
+      "Chính là màu trắng",
+      "Chính là màu vàng",
+      "Chính là màu tím",
+      "Chính là màu xám"
+    ],
+    "answer": 2,
+    "explain": "Màu tím bỏ dấu sắc liền thành trái tim đập trong ngực; ai chọn màu trắng chắc đang mơ ngắm trăng."
+  },
+  {
+    "id": "v8_mh_0127",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Hành tinh sáng nhất trời đêm tự quay một vòng quanh trục lâu cỡ nào so với một năm của nó?",
+    "options": [
+      "Ngắn hơn cả trăm lần",
+      "Bằng đúng nửa năm",
+      "Dài hơn cả một năm",
+      "Bằng đúng một năm"
+    ],
+    "answer": 2,
+    "explain": "Sao Kim tự quay mất 243 ngày Trái Đất, dài hơn năm 225 ngày; chưa hết ngày đã đón Tết rồi."
+  },
+  {
+    "id": "v8_mh_0128",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Khi Hùng 10 tuổi, em gái bằng nửa tuổi anh; 10 năm nữa Hùng 40 tuổi, hiện nay em mấy tuổi?",
+    "options": [
+      "Đúng 35 tuổi",
+      "Đúng 20 tuổi",
+      "Đúng 15 tuổi",
+      "Đúng 25 tuổi"
+    ],
+    "answer": 3,
+    "explain": "Hùng hơn em 5 tuổi, hiện Hùng 30 nên em 25 tuổi; chia đôi hay quên trừ 10 năm là sập bẫy."
+  },
+  {
+    "id": "v8_mh_0129",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Địa điểm đón tàu thuyền cập bến nếu đổi dấu hỏi sang dấu sắc sẽ biến thành đồ vật gì?",
+    "options": [
+      "Cái cáng cứu thương",
+      "Chiếc phao cứu sinh",
+      "Tấm ván lướt sóng",
+      "Cây sào chống thuyền"
+    ],
+    "answer": 0,
+    "explain": "Bến cảng đổi dấu hỏi sang dấu sắc thành cái cáng; mới ghé cảng đã gọi cáng nghe hơi sai sai."
+  },
+  {
+    "id": "v8_mh_0130",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Sở hữu đôi mắt to tròn nhìn đêm cực nét nhưng loài cú phải xoay đầu để nhìn ngang vì sao?",
+    "options": [
+      "Vì chúng bị cận thị nặng",
+      "Vì chúng chỉ nhìn trắng đen",
+      "Vì mắt không có tuyến lệ",
+      "Vì mắt không thể đảo được"
+    ],
+    "answer": 3,
+    "explain": "Mắt cú có dạng ống cố định trong hốc xương nên không đảo được; gặp người ghét cũng đành quay cả cổ."
+  },
+  {
+    "id": "v8_mh_0131",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Khi tả cảnh bị hành hạ quá cực nhọc, cụm từ nào sau đây viết đúng chính tả chuẩn từ điển?",
+    "options": [
+      "Sống cảnh đài ải",
+      "Sống cảnh đày ảy",
+      "Sống cảnh đày ải",
+      "Sống cảnh đài ảy"
+    ],
+    "answer": 2,
+    "explain": "Đày là đầy đọa, ải là cửa ải biên cương nên đày ải mới chuẩn; nhầm i và y là trừ lương."
+  },
+  {
+    "id": "v8_mh_0132",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lời phán chung chung ai cũng hợp nhưng vẫn tin bói cung hoàng đạo nói riêng mình là hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng giả dược",
+      "Hiệu ứng Barnum",
+      "Hiệu ứng mỏ neo",
+      "Hiệu ứng Pygmalion"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng Barnum khiến ta tin lời mô tả mập mờ là dành riêng cho mình; bảo sao xem tarot toàn thấy đúng."
+  },
+  {
+    "id": "v8_mh_0133",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Đi chơi khuya về, mẹ lạnh giọng bảo 'đi luôn đi chứ về làm gì', hàm ý thật sự là gì?",
+    "options": [
+      "Mẹ cho phép đi chơi tiếp",
+      "Mẹ nhờ con chạy đi mua đồ",
+      "Mẹ rất giận vì con về muộn",
+      "Mẹ khen con biết tự lập sớm"
+    ],
+    "answer": 2,
+    "explain": "Nói ngược kiểu phụ huynh Việt là trách mắng chuyện về khuya; ai nghe nghĩa đen đi tiếp là ngủ ngoài sân."
+  },
+  {
+    "id": "v8_mh_0134",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Ngày mưa rửa xe 30k giảm 10k, tặng xịt gầm miễn phí trị giá 10k, đưa 50k được thối bao nhiêu?",
+    "options": [
+      "Thối lại 20 nghìn",
+      "Thối lại 40 nghìn",
+      "Thối lại 10 nghìn",
+      "Thối lại 30 nghìn"
+    ],
+    "answer": 3,
+    "explain": "Tiền rửa còn 20k, xịt gầm miễn phí nên đưa 50k thối 30k; ai cộng trừ quà tặng là rối não."
+  },
+  {
+    "id": "v8_mh_0135",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Thầy thể dục hô học trò tập môn điền kinh nhưng lỡ nói lái thành 'vào rượt', thầy định hô gì?",
+    "options": [
+      "Chạy vượt rào",
+      "Chạy tiếp sức",
+      "Chạy việt dã",
+      "Chạy nước rút"
+    ],
+    "answer": 0,
+    "explain": "Vào rượt nói lái đổi vần chuẩn xác thành vượt rào; hô nhầm kiểu này cả lớp chạy tán loạn luôn."
+  },
+  {
+    "id": "v8_mh_0136",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Trà chanh vỉa hè 15k một cốc, cứ mua 3 tặng thêm 1, lấy đủ 8 cốc phải trả bao nhiêu?",
+    "options": [
+      "Trả 90 nghìn đồng",
+      "Trả 105 nghìn đồng",
+      "Trả 120 nghìn đồng",
+      "Trả 75 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Mua 6 cốc tặng thêm 2 cốc là đủ 8 cốc nên chỉ trả 90 nghìn; ai tính 105 nghìn lỗ ngay."
+  },
+  {
+    "id": "v8_mh_0137",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Dự án chưa sập thì im re, lúc toang rồi đồng nghiệp mới phán biết ngay mà là thiên kiến gì?",
+    "options": [
+      "Thiên kiến xác nhận niềm tin",
+      "Thiên kiến nhận thức muộn",
+      "Thiên kiến lạc quan thái quá",
+      "Thiên kiến người sống sót"
+    ],
+    "answer": 1,
+    "explain": "Chuyện xảy ra rồi mới tưởng mình đoán trước là thiên kiến nhận thức muộn; công ty nào cũng có thánh phán."
+  },
+  {
+    "id": "v8_mh_0138",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Cùng hàng rạp phim, Minh ghế 7 từ trái, Lan ghế 7 từ phải sát bên trái Minh, hàng mấy ghế?",
+    "options": [
+      "Tổng có 14 ghế",
+      "Tổng có 13 ghế",
+      "Tổng có 12 ghế",
+      "Tổng có 11 ghế"
+    ],
+    "answer": 2,
+    "explain": "Lan sát trái Minh nên Lan ghế 6 từ trái và 7 từ phải, tổng 12 ghế; cộng 14 là toang."
+  },
+  {
+    "id": "v8_mh_0139",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Lớp 30 bạn góp quỹ 20k mỗi người, cả lớp đóng đủ trừ thủ quỹ được miễn, tổng thu bao nhiêu?",
+    "options": [
+      "Thu được 580 nghìn",
+      "Thu được 600 nghìn",
+      "Thu được 560 nghìn",
+      "Thu được 620 nghìn"
+    ],
+    "answer": 0,
+    "explain": "Trừ thủ quỹ ra còn 29 người đóng 20k nên tổng 580 nghìn; nhân vội 30 ra 600 nghìn là sập bẫy."
+  },
+  {
+    "id": "v8_mh_0140",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Chung cư bỏ số tầng 4 và 13, thang máy từ tầng 2 lên thêm 11 tầng dừng ở số mấy?",
+    "options": [
+      "Tầng ghi số 14",
+      "Tầng ghi số 15",
+      "Tầng ghi số 13",
+      "Tầng ghi số 16"
+    ],
+    "answer": 1,
+    "explain": "Cộng 2 với 11 ra 13, nhảy cóc qua cả 4 và 13 nên thành 15; chỉ né 13 là dính bẫy."
+  }
+]

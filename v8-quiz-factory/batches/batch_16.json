@@ -1,0 +1,282 @@
+[
+  {
+    "id": "v8_mh_0301",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Dự án nào cũng thắng lớn nhưng tối về vẫn sợ bị bóc phốt ăn may là tâm lý gì?",
+    "options": [
+      "Hội chứng sợ đám đông",
+      "Hội chứng thích cầu toàn",
+      "Hội chứng nghiện làm việc",
+      "Hội chứng kẻ mạo danh"
+    ],
+    "answer": 3,
+    "explain": "Hội chứng kẻ mạo danh khiến người giỏi luôn sợ bị lộ, nhận thưởng to mà tim vẫn run."
+  },
+  {
+    "id": "v8_mh_0302",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Nếu đi du lịch ngoài không gian, nơi nào tự quay một vòng trục còn lâu hơn một năm?",
+    "options": [
+      "Sao Thủy",
+      "Sao Hỏa",
+      "Sao Kim",
+      "Sao Thổ"
+    ],
+    "answer": 2,
+    "explain": "Sao Kim xoay trục hết 243 ngày Trái Đất nhưng một năm chỉ 225 ngày, lề mề ăn đứt bạn."
+  },
+  {
+    "id": "v8_mh_0303",
+    "level": "medium",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Viết báo cáo gửi sếp mà lỡ sai chính tả thì mất điểm, cụm từ nào viết đúng?",
+    "options": [
+      "Giấu giếm lỗi sai",
+      "Dành giật quyền lợi",
+      "Giữ dìn sức khỏe",
+      "Vội dàng chạy trốn"
+    ],
+    "answer": 0,
+    "explain": "Chỉ giấu giếm đúng chuẩn, còn lại phải là giành giật, giữ gìn, vội vàng; gõ sai quê lắm."
+  },
+  {
+    "id": "v8_mh_0304",
+    "level": "hard",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Khoản nợ nhỏ xíu nhưng càng để lâu càng tự bồi đắp phình to mất kiểm soát gọi là gì?",
+    "options": [
+      "Hiệu ứng cánh bướm",
+      "Hiệu ứng quân bài domino",
+      "Hiệu ứng mỏ neo tâm lý",
+      "Hiệu ứng quả cầu tuyết"
+    ],
+    "answer": 3,
+    "explain": "Hiệu ứng quả cầu tuyết chỉ việc nhỏ tự tích tụ lớn dần, nợ thẻ cứ lăn là bay lương."
+  },
+  {
+    "id": "v8_mh_0305",
+    "level": "hard",
+    "topic": "Ngữ dụng & Đời thực",
+    "q": "Hẹn đi chơi nhưng bạn xin hủy để đi nhậu, người yêu nhắn 'tùy bạn thôi' mang hàm ý gì?",
+    "options": [
+      "Ủng hộ nhiệt tình luôn",
+      "Không vui và cảnh báo",
+      "Nhường bạn toàn quyền chọn",
+      "Muốn đi nhậu cùng bạn"
+    ],
+    "answer": 1,
+    "explain": "Khi vừa hủy hẹn, câu tùy bạn thôi là lời cảnh báo đầy giận dỗi, cứ đi thật là ngủ sofa."
+  },
+  {
+    "id": "v8_mh_0306",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "An, Bình, Chi trực lần lượt từng ngày từ thứ Hai và nghỉ Chủ nhật, thứ Ba tuần sau ai trực?",
+    "options": [
+      "Bạn Chi trực ca đó",
+      "Bạn Bình trực ca đó",
+      "Bạn An trực ca đó",
+      "Cả nhóm được nghỉ trực"
+    ],
+    "answer": 1,
+    "explain": "Sáu ngày tròn hai vòng nên thứ Hai sau là An, thứ Ba là Bình; quên nghỉ Chủ nhật là hố."
+  },
+  {
+    "id": "v8_mh_0307",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Ngồi quán nhậu cả tối mà anh bạn cứ đòi đi đá cầu, nói lái ra món lẩu nào?",
+    "options": [
+      "Nồi lẩu đậu cà",
+      "Nồi lẩu cầu đá",
+      "Nồi lẩu đầu cá",
+      "Nồi lẩu cá đuối"
+    ],
+    "answer": 2,
+    "explain": "Đổi vần kèm thanh của đá cầu thành đầu cá, ra quán nhậu mà rủ thể thao dễ bị phạt ly."
+  },
+  {
+    "id": "v8_mh_0308",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Chiếc mũ bảo hiểm 200 nghìn được giảm 20%, hôm sau tăng 20% theo giá mới thì bán bao nhiêu?",
+    "options": [
+      "Tròn 200 nghìn đồng",
+      "Còn 192 nghìn đồng",
+      "Còn 180 nghìn đồng",
+      "Lên 208 nghìn đồng"
+    ],
+    "answer": 1,
+    "explain": "Giảm 20% còn 160 nghìn, tăng 20% thêm 32 nghìn thành 192 nghìn; tưởng về giá cũ là sập bẫy."
+  },
+  {
+    "id": "v8_mh_0309",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Động từ bếp núc nào không dấu, thêm dấu ngã vào liền biến thành hành động suy tư sâu xa?",
+    "options": [
+      "Động từ ngâm",
+      "Động từ chưng",
+      "Động từ chiên",
+      "Động từ rang"
+    ],
+    "answer": 0,
+    "explain": "Chữ ngâm thêm dấu ngã thành ngẫm nghĩa là suy tư, nấu ăn mà cứ đứng ngẫm là cháy sạch nồi."
+  },
+  {
+    "id": "v8_mh_0310",
+    "level": "hard",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Bún riêu cua 35 nghìn một tô, cứ mua 3 tặng 1; nhận đủ 10 tô cần trả bao nhiêu?",
+    "options": [
+      "Chỉ 245 nghìn đồng",
+      "Phải 315 nghìn đồng",
+      "Đúng 350 nghìn đồng",
+      "Hết 280 nghìn đồng"
+    ],
+    "answer": 3,
+    "explain": "Trả 8 tô được tặng 2 tô vừa đủ 10 tô là 280 nghìn; nhẩm tặng 3 tô là thiếu bún."
+  },
+  {
+    "id": "v8_mh_0311",
+    "level": "hard",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Đồ gia dụng nào trong nhà, đổi dấu sắc sang dấu huyền liền thành hành động lấn làn chen ngang?",
+    "options": [
+      "Chữ chén",
+      "Chữ chiếu",
+      "Chữ kính",
+      "Chữ kéo"
+    ],
+    "answer": 0,
+    "explain": "Chữ chén đổi dấu sắc sang huyền thành chèn, ra đường gặp người thích chèn đầu xe là tụt hứng liền."
+  },
+  {
+    "id": "v8_mh_0312",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Sân bóng 600 nghìn chia đều 12 người, 2 bạn bùng kèo thì mỗi người đi đá góp thêm bao nhiêu?",
+    "options": [
+      "Thêm 10 nghìn đồng",
+      "Tổng 60 nghìn đồng",
+      "Thêm 20 nghìn đồng",
+      "Thêm 100 nghìn đồng"
+    ],
+    "answer": 0,
+    "explain": "Cũ là 50 nghìn, còn 10 người thành 60 nghìn nên góp thêm 10 nghìn; đứa bùng kèo phải khao nước."
+  },
+  {
+    "id": "v8_mh_0313",
+    "level": "medium",
+    "topic": "Tâm lý & Kinh tế cà khịa",
+    "q": "Lúc gõ máy một mình rất nhanh nhưng hễ sếp đứng sau nhìn là bấm sai liên tục, hiệu ứng nào?",
+    "options": [
+      "Hiệu ứng bàng quan",
+      "Hiệu ứng khán giả",
+      "Hiệu ứng đám đông",
+      "Hiệu ứng hào quang"
+    ],
+    "answer": 1,
+    "explain": "Hiệu ứng khán giả làm hiệu suất đổi khác khi có người xem, sếp đứng sau là quên luôn cách gõ."
+  },
+  {
+    "id": "v8_mh_0314",
+    "level": "medium",
+    "topic": "Suy luận xoắn não",
+    "q": "Bốn bạn xếp hàng ngang chụp ảnh: Lan mép phải, Mai sát Lan, Nga giữa Mai và Vy; ai mép trái?",
+    "options": [
+      "Bạn Nga đứng mép trái",
+      "Bạn Vy đứng mép trái",
+      "Bạn Mai đứng mép trái",
+      "Bạn Lan đứng mép trái"
+    ],
+    "answer": 1,
+    "explain": "Thứ tự trái sang phải là Vy, Nga, Mai, Lan nên Vy ở mép trái; đứng rìa dễ bị cắt ảnh."
+  },
+  {
+    "id": "v8_mh_0315",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Hoa quả sấy 90k mỗi gói, ship 30k, đơn 180k miễn ship; mua 2 gói tốn hơn 1 gói bao nhiêu?",
+    "options": [
+      "Tốn hơn 60 nghìn",
+      "Tốn hơn 90 nghìn",
+      "Tốn hơn 180 nghìn",
+      "Tốn hơn 120 nghìn"
+    ],
+    "answer": 0,
+    "explain": "Một gói cả ship 120k, hai gói miễn ship 180k nên chỉ thêm 60k; bẫy miễn ship chốt đơn đỉnh thật."
+  },
+  {
+    "id": "v8_mh_0316",
+    "level": "medium",
+    "topic": "Bẫy phản xạ biến thể",
+    "q": "Đưa 500k đổi tiền lẻ đi lễ, trừ 10% phí rồi nhận toàn tờ 5k thì được mấy tờ?",
+    "options": [
+      "Tròn 100 tờ tiền",
+      "Chỉ 45 tờ tiền",
+      "Đúng 80 tờ tiền",
+      "Đúng 90 tờ tiền"
+    ],
+    "answer": 3,
+    "explain": "Trừ 10% phí còn 450k, chia tờ 5k được 90 tờ; chưa kịp cầu tài đã bay ngay năm chục."
+  },
+  {
+    "id": "v8_mh_0317",
+    "level": "medium",
+    "topic": "Kiến thức ngược đời",
+    "q": "Viên đá cứng nhất tự nhiên và chất đen mềm làm ruột bút chì chung nhau sự thật nào?",
+    "options": [
+      "Đều dẫn điện rất mạnh",
+      "Đều chứa kim loại chì",
+      "Đều cấu tạo từ carbon",
+      "Đều tan nhanh trong nước"
+    ],
+    "answer": 2,
+    "explain": "Kim cương và than chì đều là thù hình carbon, chỉ khác cách xếp nguyên tử mà giá chênh trời vực."
+  },
+  {
+    "id": "v8_mh_0318",
+    "level": "hard",
+    "topic": "Suy luận xoắn não",
+    "q": "Mỗi thang cuốn nối hai tầng liền kề; từ tầng 1 lên 4, xuống 2 rồi lên 5 hết mấy lượt?",
+    "options": [
+      "Mất đúng 10 lượt đi",
+      "Mất đúng 11 lượt đi",
+      "Mất đúng 9 lượt đi",
+      "Mất đúng 8 lượt đi"
+    ],
+    "answer": 3,
+    "explain": "Chặng đầu 3 lượt, đi xuống 2 lượt, lên tiếp 3 lượt, tổng đúng 8 lượt; đếm nhầm là mỏi chân."
+  },
+  {
+    "id": "v8_mh_0319",
+    "level": "hard",
+    "topic": "Kiến thức ngược đời",
+    "q": "Loài chim biết bơi siêu đỉnh nhưng không bay được có bộ xương tiến hóa ngược đời ra sao?",
+    "options": [
+      "Xương rỗng xốp siêu nhẹ",
+      "Xương sụn mềm như cá",
+      "Xương đặc nặng dễ lặn",
+      "Không hề có xương sườn"
+    ],
+    "answer": 2,
+    "explain": "Chim cánh cụt có xương đặc để giảm lực nổi khi lặn sâu, bỏ bay chuyển hẳn sang hệ kình ngư."
+  },
+  {
+    "id": "v8_mh_0320",
+    "level": "medium",
+    "topic": "Chơi chữ & Nói lái",
+    "q": "Vào bếp định giã tỏi ớt mà lỡ nói lái hai chữ 'cối đá', hóa ra tên con cá nào?",
+    "options": [
+      "Con cá đuối",
+      "Con cá đói",
+      "Con cá đối",
+      "Con cá đồi"
+    ],
+    "answer": 2,
+    "explain": "Đổi vần của cối đá giữ nguyên dấu sắc sẽ thành cá đối, lỡ nói nhầm là tưởng sắp ăn cối."
+  }
+]
